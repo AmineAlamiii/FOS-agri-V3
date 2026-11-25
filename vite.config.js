@@ -24,6 +24,10 @@ function staticRoutesPlugin() {
         const file = join(dist, `${path}.html`);
         mkdirSync(join(file, '..'), { recursive: true });
         copyFileSync(join(dist, 'index.html'), file);
+        // Nginx peut servir /contact/ via un dossier, même sans règle SPA.
+        const directory = join(dist, path);
+        mkdirSync(directory, { recursive: true });
+        copyFileSync(join(dist, 'index.html'), join(directory, 'index.html'));
       });
       copyFileSync(join(dist, 'index.html'), join(dist, '404.html'));
     }
