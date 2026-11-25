@@ -21,6 +21,15 @@ BASE_PATH=/FOS-agri-V3/ npm run build
 
 Le workflow `.github/workflows/deploy.yml` fait ce build et publie `dist/` automatiquement.
 
+## Déployer sur le VPS
+
+Le VPS sert les fichiers statiques compilés. Sur macOS/Linux, configurer l'accès SSH
+`vps1451411`, puis lancer `./deploy-vps.sh` depuis la branche publique commitée.
+Sur Windows, utiliser `deploy-vps.bat`. Les deux scripts construisent le site avec
+`BASE_PATH=/`, envoient uniquement `dist/` et basculent le lien `current` vers une
+nouvelle version. `VPS_HOST` et `VPS_APP` permettent de remplacer l'hôte et le dossier
+par défaut dans le script shell.
+
 ## Organisation des dossiers
 
 ```text

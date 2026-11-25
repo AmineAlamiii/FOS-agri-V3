@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions EnableDelayedExpansion
 
-REM FOS-Agri helper: deploy the current committed Git version to Hostinger VPS.
+REM FOS-Agri helper: build and deploy the current committed Git version to Hostinger VPS.
 REM Usage:
 REM   deploy-vps.bat
 REM
@@ -27,6 +27,12 @@ if errorlevel 1 goto :missing_ssh
 
 where scp >nul 2>nul
 if errorlevel 1 goto :missing_scp
+
+where npm >nul 2>nul
+if errorlevel 1 goto :missing_npm
+
+where tar >nul 2>nul
+if errorlevel 1 goto :missing_tar
 
 git rev-parse --is-inside-work-tree >nul 2>nul
 if errorlevel 1 goto :not_repo
@@ -64,8 +70,15 @@ echo.
 
 if exist "%ARCHIVE%" del "%ARCHIVE%" >nul 2>nul
 
-echo [INFO] Creating deployment archive from Git HEAD...
-git archive --format=tar -o "%ARCHIVE%" HEAD
+echo [INFO] Building the public React site...
+call npm ci
+if errorlevel 1 goto :build_failed
+set "BASE_PATH=/"
+call npm run build
+if errorlevel 1 goto :build_failed
+
+echo [INFO] Creating deployment archive from dist...
+tar -cf "%ARCHIVE%" -C dist .
 if errorlevel 1 goto :archive_failed
 
 echo [INFO] Uploading archive to VPS...
@@ -73,7 +86,7 @@ scp "%ARCHIVE%" "%VPS_HOST%:/tmp/fos-agri-%RELEASE%.tar"
 if errorlevel 1 goto :upload_failed
 
 echo [INFO] Creating release and switching live website...
-ssh "%VPS_HOST%" "set -e; release='%RELEASE%'; app='%VPS_APP%'; rm -rf $app/releases/$release; mkdir -p $app/releases/$release; tar -xf /tmp/fos-agri-$release.tar -C $app/releases/$release; chown -R www-data:www-data $app/releases/$release; ln -sfn $app/releases/$release $app/current; rm -f /tmp/fos-agri-$release.tar; nginx -t; systemctl reload nginx; readlink -f $app/current"
+ssh "%VPS_HOST%" "set -e; release='%RELEASE%'; app='%VPS_APP%'; mkdir -p $app/releases/$release; tar -xf /tmp/fos-agri-$release.tar -C $app/releases/$release; test -f $app/releases/$release/index.html; ln -sfn $app/releases/$release $app/current; rm -f /tmp/fos-agri-$release.tar; readlink -f $app/current"
 if errorlevel 1 goto :remote_failed
 
 del "%ARCHIVE%" >nul 2>nul
@@ -98,6 +111,14 @@ goto :fail
 echo [ERROR] SCP is not installed or not available in PATH.
 goto :fail
 
+:missing_npm
+echo [ERROR] npm is not installed or not available in PATH.
+goto :fail
+
+:missing_tar
+echo [ERROR] tar is not installed or not available in PATH.
+goto :fail
+
 :not_repo
 echo [ERROR] This folder is not a Git repository.
 goto :fail
@@ -108,6 +129,10 @@ goto :fail
 
 :archive_failed
 echo [ERROR] Could not create the deployment archive.
+goto :fail_cleanup
+
+:build_failed
+echo [ERROR] Could not build the React site.
 goto :fail_cleanup
 
 :upload_failed
