@@ -399,11 +399,17 @@ html[dir='rtl'] .adhesion-catalog-media span {
 
 .adhesion-doc-list li {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 0.75rem;
-  align-items: center;
-  padding: 0.75rem 0;
-  border-top: 1px solid rgba(28, 82, 55, 0.1);
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.6rem;
+  align-items: start;
+  padding: 0.1rem 0;
+}
+
+/* Liste à tirets : pas de filet de séparation entre les pièces à fournir. */
+.adhesion-doc-list li::before {
+  content: '–';
+  color: #17683f;
+  font-weight: 700;
 }
 
 .adhesion-download {
@@ -571,8 +577,12 @@ html[dir='rtl'] .adhesion-fee-card {
   }
 
   .adhesion-doc-list li {
-    grid-template-columns: 1fr;
+    grid-template-columns: auto minmax(0, 1fr);
     align-items: start;
+  }
+
+  .adhesion-doc-list .adhesion-download {
+    grid-column: 2;
   }
 }
 
