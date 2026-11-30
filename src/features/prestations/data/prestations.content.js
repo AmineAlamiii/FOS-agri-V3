@@ -75,7 +75,7 @@ const prevoyanceMenuItems = [
 
 const subIcons = {
   prevoyance: prevoyanceMenuItems.map((item) => item.icon),
-  culture: ['fa-circle-info', 'fa-umbrella-beach', 'fa-child-reaching', 'fa-language', 'fa-campground', 'fa-bus', 'fa-kaaba', 'fa-place-of-worship', 'fa-award', 'fa-handshake', 'fa-suitcase-medical'],
+  culture: ['fa-circle-info', 'fa-umbrella-beach', 'fa-child-reaching', 'fa-language', 'fa-campground', 'fa-bus', 'fa-kaaba', 'fa-place-of-worship', 'fa-award', 'fa-handshake'],
   formation: ['fa-circle-info', 'fa-chalkboard-user', 'fa-medal', 'fa-hand-holding-heart', 'fa-sack-dollar', 'fa-handshake'],
   logement: ['fa-circle-info', 'fa-hand-holding-heart', 'fa-building-columns', 'fa-building', 'fa-helmet-safety'],
   projets: ['fa-circle-info', 'fa-hand-holding-dollar', 'fa-credit-card', 'fa-car-burst', 'fa-couch', 'fa-route'],
@@ -2108,8 +2108,7 @@ const cultureMenuItems = [
   { id: 'omra',              icon: 'fa-kaaba',            labels: { fr: 'Organisation des séjours de Omra', ar: 'تنظيم إقامات العمرة', zgh: 'ⴰⵙⵓⴷⴷⵙ ⵏ ⵜⵉⵖⵔⵎⵉⵏ ⵏ ⵓⵎⵔⴰ' } },
   { id: 'pelerinage',        icon: 'fa-place-of-worship', labels: { fr: 'Contribution aux frais de pèlerinage', ar: 'المساهمة في مصاريف الحج', zgh: 'ⴰⵜⵜⴽⵉ ⴳ ⵎⴰⵙⴰⵔⵉⴼ ⵏ ⵓⵃⵊⵊ' } },
   { id: 'celebrations',      icon: 'fa-award',            labels: { fr: 'Célébrations et cérémonies', ar: 'احتفالات ومراسيم', zgh: 'ⵜⵉⵎⵍⵉⵍⵉⵏ ⴷ ⵜⵎⵖⵔⵉⵡⵉⵏ' } },
-  { id: 'partenariats',      icon: 'fa-handshake',        labels: { fr: 'Partenariats', ar: 'الشراكات', zgh: 'ⵉⵣⴷⵡⵉⵢⵏ' } },
-  { id: 'assurances-voyage', icon: 'fa-suitcase-medical', labels: { fr: 'Assurances voyage', ar: 'تأمين السفر', zgh: 'ⵜⴰⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵓⵙⵉⴽⵍ' } }
+  { id: 'partenariats',      icon: 'fa-handshake',        labels: { fr: 'Partenariats', ar: 'الشراكات', zgh: 'ⵉⵣⴷⵡⵉⵢⵏ' } }
 ];
 function localizedCultureMenu(currentLang = 'fr') {
   return cultureMenuItems.map((i) => ({ id: i.id, icon: i.icon, label: i.labels[currentLang] || i.labels.fr }));
@@ -2121,7 +2120,7 @@ const cultureCenter = {
   items: [
     { navIndex: 91, icon: 'fa-users', title: 'Bénéficiaires', body: 'Tous les adhérents de la FOS-Agri' },
     { navIndex: 92, icon: 'fa-clipboard-check', title: 'Inscription et modalités', bullets: [
-      "L'inscription à cette prestation s'effectue à travers l'Espace Adhérent de la FOS-Agri, avec signature en ligne d'un engagement sur l'honneur attestant le respect des conditions d'octroi de la prestation.",
+      "L'inscription aux prestations s'effectue à travers l'Espace Adhérent de la FOS-Agri, avec signature en ligne d'un engagement sur l'honneur attestant le respect des conditions d'octroi de la prestation.",
       "La sélection des bénéficiaires est réalisée selon un système de scoring reposant sur des critères objectifs et transparents définis par la Fondation, garantissant l'équité dans l'attribution de la prestation.",
       "Les adhérents retenus sont informés des résultats de la sélection via leur Espace Adhérent ainsi que par les canaux de communication de la Fondation"
     ] }
@@ -2142,7 +2141,8 @@ const cultureExtra = [
     beneficiaires: 'Tous les enfants éligibles des adhérents de la FOS-Agri.',
     inscription: ["L'inscription à cette prestation s'effectue à travers l'Espace Adhérent de la FOS-Agri.", "La sélection des bénéficiaires est réalisée selon un système de scoring reposant sur des critères objectifs et transparents définis par la Fondation, garantissant l'équité dans l'attribution de la prestation.", "Les adhérents retenus sont informés des résultats de la sélection via leur Espace Adhérent ainsi que par les canaux de communication de la Fondation."] },
   { navIndex: 3, type: 'cultureRubrique', icon: 'fa-language', badge: 'Séjours culturels', title: 'Séjours culturels',
-    apercu: ["Le séjour linguistique, culturel et éducatif est une prestation destinée aux enfants des adhérent(e)s, leur offrant l'opportunité de vivre une expérience nationale et internationale enrichissante alliant l'apprentissage d'une langue étrangère, la découverte d'un nouveau patrimoine culturel et la participation à des activités éducatives et de développement personnel. À travers ce programme, la Fondation contribue à l'ouverture sur le monde, au renforcement des compétences linguistiques et à l'épanouissement personnel des jeunes bénéficiaires."],
+    intro: ["Le séjour linguistique, culturel et éducatif est une prestation destinée aux enfants des adhérent(e)s, leur offrant l'opportunité de vivre une expérience nationale et internationale enrichissante alliant l'apprentissage d'une langue étrangère, la découverte d'un nouveau patrimoine culturel et la participation à des activités éducatives et de développement personnel. À travers ce programme, la Fondation contribue à l'ouverture sur le monde, au renforcement des compétences linguistiques et à l'épanouissement personnel des jeunes bénéficiaires."],
+    apercu: [],
     beneficiaires: 'Les enfants des adhérent(e)s',
     inscription: ['Inscription en ligne.'],
     pieces: [] },
@@ -2162,7 +2162,8 @@ const cultureExtra = [
     beneficiaires: 'Tous les adhérents de la FOS-Agri.',
     inscription: ['Inscription en ligne.', 'La sélection des bénéficiaires de la subvention ou du prêt se fait par le système de scoring.', 'Les tarifs préférentiels bénéficient à tous les adhérents.'] },
   { navIndex: 7, type: 'cultureRubrique', icon: 'fa-place-of-worship', badge: 'Contribution aux frais de pèlerinage', title: 'Contribution aux frais de pèlerinage',
-    apercu: ["La FOS-Agri organise annuellement au profit de ses adhérents l'opération « aide au pèlerinage » en contribuant aux frais de pèlerinage moyennant des aides financières au profit des adhérents ayant effectué ce rite religieux durant l'année en cours."],
+    intro: ["La FOS-Agri organise annuellement au profit de ses adhérents l'opération « aide au pèlerinage » en contribuant aux frais de pèlerinage moyennant des aides financières au profit des adhérents ayant effectué ce rite religieux durant l'année en cours."],
+    apercu: [],
     beneficiaires: 'Tous les adhérents de la FOS-Agri.',
     inscription: ['Inscription en ligne.', 'Toutes les demandes éligibles sont acceptées.', 'Le montant de la contribution est déterminé selon Le nombre des pèlerins.'],
     pieces: ['Demande en ligne', "Copie de l'attestation de sélection pour l'Haj délivrée par les autorités, (en cas de besoin)", 'Copie du reçu de paiement des frais des pèlerinages', 'Copie de la CIN', "Copie de passeport justifiant l'accomplissement de pèlerinage après retour des lieux saints"] },
@@ -2188,6 +2189,9 @@ const cultureExtra = [
   { navIndex: 9, type: 'culturePartners', icon: 'fa-handshake', badge: 'Partenariats', title: 'Partenariats',
     intro: ['Pour les prestations : Veuillez consulter le fichier joint.'],
     groups: [
+      { title: 'Assurances voyage', items: [
+        { name: 'Wafa IMA Assistance', logo: 'assets/partenaires/wafainjad.png', pdf: 'assets/culture/partenariats/assurance-voyage-wafa-ima.pdf' }
+      ] },
       { title: 'Hôtels et complexes touristiques', items: [
         { name: 'Agence Location et Vacances', logo: 'assets/images/Partenariats/Location et Vacances.png', pdf: 'assets/culture/partenariats/agence-location-vacances.pdf' }
       ] },
@@ -2197,13 +2201,6 @@ const cultureExtra = [
         { name: 'Club Lixus Move Larache',logo: 'assets/images/Partenariats/Club-Lixus-Move-Larache.png', pdf: 'assets/culture/partenariats/club-lixus.pdf' },
         { name: 'Sonarges',               logo: 'assets/images/Partenariats/sonarges.png', pdf: 'assets/culture/partenariats/sonarges.pdf' }
       ] }
-    ] },
-  { navIndex: 10, type: 'culturePartners', icon: 'fa-suitcase-medical', badge: 'Assurances voyage', title: 'Assurances voyage',
-    intro: ["Afin de permettre à ses adhérents de voyager en toute sérénité, la FOS-Agri met à leur disposition des offres d'assurance voyage à des conditions préférentielles, négociées auprès de compagnies partenaires."],
-    beneficiaries: [{ number: '01', text: 'Tous les adhérents de la FOS-Agri, leurs conjoints et leurs enfants.' }],
-    groups: [
-      /* Format d'une future carte : { name, logo, pdf } */
-      { title: "Compagnies d'assurance partenaires", items: [] }
     ] }
 ];
 
@@ -2247,7 +2244,7 @@ const cultureTranslations = {
       items: [
         { navIndex: 91, icon: 'fa-users', title: 'Bénéficiaires', body: 'Tous les adhérents de la FOS-Agri' },
         { navIndex: 92, icon: 'fa-clipboard-check', title: 'Inscription et modalités', bullets: [
-          "L'inscription à cette prestation s'effectue à travers l'Espace Adhérent de la FOS-Agri, avec signature en ligne d'un engagement sur l'honneur attestant le respect des conditions d'octroi de la prestation.",
+          "L'inscription aux prestations s'effectue à travers l'Espace Adhérent de la FOS-Agri, avec signature en ligne d'un engagement sur l'honneur attestant le respect des conditions d'octroi de la prestation.",
           "La sélection des bénéficiaires est réalisée selon un système de scoring reposant sur des critères objectifs et transparents définis par la Fondation, garantissant l'équité dans l'attribution de la prestation.",
           "Les adhérents retenus sont informés des résultats de la sélection via leur Espace Adhérent ainsi que par les canaux de communication de la Fondation."
         ] }
@@ -2277,7 +2274,8 @@ const cultureTranslations = {
       'sejours-culturels': {
         badge: 'Séjours culturels',
         title: 'Séjours culturels',
-        apercu: ["Le séjour linguistique, culturel et éducatif est une prestation destinée aux enfants des adhérent(e)s, leur offrant l'opportunité de vivre une expérience nationale et internationale enrichissante alliant l'apprentissage d'une langue étrangère, la découverte d'un nouveau patrimoine culturel et la participation à des activités éducatives et de développement personnel. À travers ce programme, la Fondation contribue à l'ouverture sur le monde, au renforcement des compétences linguistiques et à l'épanouissement personnel des jeunes bénéficiaires."],
+        intro: ["Le séjour linguistique, culturel et éducatif est une prestation destinée aux enfants des adhérent(e)s, leur offrant l'opportunité de vivre une expérience nationale et internationale enrichissante alliant l'apprentissage d'une langue étrangère, la découverte d'un nouveau patrimoine culturel et la participation à des activités éducatives et de développement personnel. À travers ce programme, la Fondation contribue à l'ouverture sur le monde, au renforcement des compétences linguistiques et à l'épanouissement personnel des jeunes bénéficiaires."],
+        apercu: [],
         beneficiaires: 'Les enfants des adhérent(e)s',
         inscription: ['Inscription en ligne.'],
         pieces: []
@@ -2312,7 +2310,8 @@ const cultureTranslations = {
       pelerinage: {
         badge: 'Contribution aux frais de pèlerinage',
         title: 'Contribution aux frais de pèlerinage',
-        apercu: ["La FOS-Agri organise annuellement au profit de ses adhérents l'opération « aide au pèlerinage » en contribuant aux frais de pèlerinage moyennant des aides financières au profit des adhérents ayant effectué ce rite religieux durant l'année en cours."],
+        intro: ["La FOS-Agri organise annuellement au profit de ses adhérents l'opération « aide au pèlerinage » en contribuant aux frais de pèlerinage moyennant des aides financières au profit des adhérents ayant effectué ce rite religieux durant l'année en cours."],
+        apercu: [],
         beneficiaires: 'Tous les adhérents de la FOS-Agri.',
         inscription: ['Inscription en ligne.', 'Toutes les demandes éligibles sont acceptées.', 'Le montant de la contribution est déterminé selon le nombre des pèlerins.'],
         pieces: ['Demande en ligne', "Copie de l'attestation de sélection pour l'Haj délivrée par les autorités, en cas de besoin", 'Copie du reçu de paiement des frais des pèlerinages', 'Copie de la CIN', "Copie de passeport justifiant l'accomplissement du pèlerinage après retour des lieux saints"]
@@ -2337,14 +2336,7 @@ const cultureTranslations = {
         badge: 'Partenariats',
         title: 'Partenariats',
         intro: ['Pour les prestations : Veuillez consulter le fichier joint.'],
-        groupTitles: ['Hôtels et complexes touristiques', 'Établissements de loisirs conventionnés']
-      },
-      'assurances-voyage': {
-        badge: 'Assurances voyage',
-        title: 'Assurances voyage',
-        intro: ["Afin de permettre à ses adhérents de voyager en toute sérénité, la FOS-Agri met à leur disposition des offres d'assurance voyage à des conditions préférentielles, négociées auprès de compagnies partenaires."],
-        beneficiaries: [{ number: '01', text: 'Tous les adhérents de la FOS-Agri, leurs conjoints et leurs enfants.' }],
-        groupTitles: ["Compagnies d'assurance partenaires"]
+        groupTitles: ['Assurances voyage', 'Hôtels et complexes touristiques', 'Établissements de loisirs conventionnés']
       }
     }
   },
@@ -2357,7 +2349,7 @@ const cultureTranslations = {
       items: [
         { navIndex: 91, icon: 'fa-users', title: 'المستفيدون', body: 'جميع منخرطي FOS-Agri' },
         { navIndex: 92, icon: 'fa-clipboard-check', title: 'التسجيل والكيفيات', bullets: [
-          'يتم التسجيل في هذه الخدمة عبر فضاء المنخرط لدى FOS-Agri، مع توقيع التزام إلكتروني بالشرف يؤكد احترام شروط الاستفادة.',
+          'يتم التسجيل في الخدمات عبر فضاء المنخرط لدى FOS-Agri، مع توقيع التزام إلكتروني بالشرف يؤكد احترام شروط الاستفادة.',
           'تتم عملية انتقاء المستفيدين وفق نظام تنقيط مبني على معايير موضوعية وشفافة تحددها المؤسسة، بما يضمن الإنصاف في منح الخدمة.',
           'يتم إخبار المنخرطين المقبولين بنتائج الانتقاء عبر فضاء المنخرط ومن خلال قنوات التواصل التابعة للمؤسسة.'
         ] }
@@ -2387,7 +2379,8 @@ const cultureTranslations = {
       'sejours-culturels': {
         badge: 'إقامات ثقافية',
         title: 'إقامات ثقافية',
-        apercu: ['الإقامة اللغوية والثقافية والتربوية خدمة موجهة لأبناء المنخرطين، تمنحهم فرصة عيش تجربة وطنية ودولية غنية تجمع بين تعلم لغة أجنبية، واكتشاف تراث ثقافي جديد، والمشاركة في أنشطة تربوية وتنمية شخصية. ومن خلال هذا البرنامج تساهم المؤسسة في الانفتاح على العالم وتعزيز الكفاءات اللغوية وازدهار الشباب المستفيدين.'],
+        intro: ['الإقامة اللغوية والثقافية والتربوية خدمة موجهة لأبناء المنخرطين، تمنحهم فرصة عيش تجربة وطنية ودولية غنية تجمع بين تعلم لغة أجنبية، واكتشاف تراث ثقافي جديد، والمشاركة في أنشطة تربوية وتنمية شخصية. ومن خلال هذا البرنامج تساهم المؤسسة في الانفتاح على العالم وتعزيز الكفاءات اللغوية وازدهار الشباب المستفيدين.'],
+        apercu: [],
         beneficiaires: 'أبناء المنخرطين',
         inscription: ['التسجيل عبر الإنترنت.'],
         pieces: []
@@ -2419,7 +2412,8 @@ const cultureTranslations = {
       pelerinage: {
         badge: 'المساهمة في مصاريف الحج',
         title: 'المساهمة في مصاريف الحج',
-        apercu: ['تنظم FOS-Agri سنويا لفائدة منخرطيها عملية «دعم الحج» عبر المساهمة في مصاريف الحج بمنح مساعدات مالية لفائدة المنخرطين الذين أدوا هذه الشعيرة خلال السنة الجارية.'],
+        intro: ['تنظم FOS-Agri سنويا لفائدة منخرطيها عملية «دعم الحج» عبر المساهمة في مصاريف الحج بمنح مساعدات مالية لفائدة المنخرطين الذين أدوا هذه الشعيرة خلال السنة الجارية.'],
+        apercu: [],
         beneficiaires: 'جميع منخرطي FOS-Agri.',
         inscription: ['التسجيل عبر الإنترنت.', 'تقبل جميع الطلبات المستوفية للشروط.', 'يحدد مبلغ المساهمة حسب عدد الحجاج.'],
         pieces: ['طلب عبر الإنترنت', 'نسخة من شهادة الانتقاء للحج المسلمة من طرف السلطات، عند الاقتضاء', 'نسخة من وصل أداء مصاريف الحج', 'نسخة من البطاقة الوطنية', 'نسخة من جواز السفر تثبت أداء مناسك الحج بعد العودة من الديار المقدسة']
@@ -2444,14 +2438,7 @@ const cultureTranslations = {
         badge: 'الشراكات',
         title: 'الشراكات',
         intro: ['للاطلاع على الخدمات: يرجى الرجوع إلى الملف المرفق.'],
-        groupTitles: ['فنادق ومركبات سياحية', 'مؤسسات ترفيهية متعاقدة']
-      },
-      'assurances-voyage': {
-        badge: 'تأمين السفر',
-        title: 'تأمين السفر',
-        intro: ['حرصا على تمكين منخرطيها من السفر بكل اطمئنان، تضع FOS-Agri رهن إشارتهم عروضا لتأمين السفر بشروط تفضيلية، متفاوض بشأنها مع شركات شريكة.'],
-        beneficiaries: [{ number: '01', text: 'جميع منخرطي FOS-Agri وأزواجهم وأبناؤهم.' }],
-        groupTitles: ['شركات التأمين الشريكة']
+        groupTitles: ['تأمين السفر', 'فنادق ومركبات سياحية', 'مؤسسات ترفيهية متعاقدة']
       }
     }
   },
@@ -2464,7 +2451,7 @@ const cultureTranslations = {
       items: [
         { navIndex: 91, icon: 'fa-users', title: 'ⵉⵎⵙⵜⴼⴰⴷⵏ', body: 'ⴽⵓⵍⵍⵓ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ FOS-Agri' },
         { navIndex: 92, icon: 'fa-clipboard-check', title: 'ⴰⵙⵙⴼⵜⵔ ⴷ ⵜⴳⴳⵓⵔⵉⵏ', bullets: [
-          'ⴰⵙⵙⴼⵜⵔ ⵉ ⵜⵏⴼⵍⵉⵜ ⴰⴷ ⵉⵜⵜⴳ ⵙ ⵓⵙⵉⵜ ⵏ ⵓⵎⵏⵅⵔⴰⵟ ⵏ FOS-Agri, ⵙ ⵓⵙⵖⵏ ⴰⵍⵉⴽⵜⵔⵓⵏⵉ ⵏ ⵓⵏⴳⴳⵉⴷ ⵅⴼ ⵓⵛⵔⴼ.',
+          'ⴰⵙⵙⴼⵜⵔ ⵉ ⵜⵏⴼⴰⵙ ⵉⵜⵜⴳ ⵙ ⵓⵙⵉⵜ ⵏ ⵓⵎⵏⵅⵔⴰⵟ ⵏ FOS-Agri, ⵙ ⵓⵙⵖⵏ ⴰⵍⵉⴽⵜⵔⵓⵏⵉ ⵏ ⵓⵏⴳⴳⵉⴷ ⵅⴼ ⵓⵛⵔⴼ.',
           'ⵜⴰⵙⵜⴰⵢⵜ ⵏ ⵉⵎⵙⵜⴼⴰⴷⵏ ⵜⵜⴳ ⵙ ⵓⵙⵎⵉⵍ ⵏ ⵓⵙⴽⵓⵔ ⵉⵙⵙⴰⵙⵏ ⴷ ⵉⴼⵔⴰⵔⵏ ⵉⵜⵜⵓⵙⴷⴷⵉⵏ ⵙⴳ ⵜⵙⴷⴰⵡⵉⵜ, ⴰⴼⴰⴷ ⴰⴷ ⵉⵍⵉ ⵓⵏⴱⴰⴹ ⵉⵎⵥⵍⵉ.',
           'ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵜⵜⵓⵙⵜⴰⵢⵏ ⵜⵜⵓⵙⵙⵏⵏ ⵙ ⵉⵎⴽⴽⵉⵏ ⵏ ⵜⵙⵜⴰⵢⵜ ⵙ ⵓⵙⵉⵜ ⵏ ⵓⵎⵏⵅⵔⴰⵟ ⴷ ⵉⵎⵙⴰⵡⴰⴹⵏ ⵏ ⵜⵙⴷⴰⵡⵉⵜ.'
         ] }
@@ -2490,7 +2477,8 @@ const cultureTranslations = {
       'sejours-culturels': {
         badge: 'ⵜⵉⵖⵔⵎⵉⵏ ⵜⵉⴷⵍⵙⴰⵏⵉⵏ',
         title: 'ⵜⵉⵖⵔⵎⵉⵏ ⵜⵉⴷⵍⵙⴰⵏⵉⵏ',
-        apercu: ['ⵜⵉⵖⵔⵎⵜ ⵜⴰⵍⵙⴰⵏⵜ, ⵜⴰⴷⵍⵙⴰⵏⵜ ⴷ ⵜⴰⵙⴳⵎⴰⵏⵜ ⵜⴳⴰ ⵜⵏⴼⵍⵉⵜ ⵉ ⵡⴰⵔⵔⴰⵡ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵜⵙⵙⵓⴼⵖ ⴰⵎⴽⴰⵏ ⴰⴷ ⵙⵙⴽⵔⵏ ⵜⴰⵔⵎⵉⵜ ⵜⴰⵎⵓⵔⴰⵏⵜ ⴷ ⵜⴰⴳⵔⴰⵡⴰⵏⵜ ⵜⵉⵖⵏⴰⵏⵜ, ⵙ ⵓⵙⵙⵏⵜⵉ ⵏ ⵢⴰⵜ ⵜⵓⵜⵍⴰⵢⵜ ⵜⴰⴱⵕⵕⴰⵏⵉⵜ ⴷ ⵓⵙⵙⵏ ⵏ ⵓⴷⵍⵙ ⴰⵎⴰⵢⵏⵓ.'],
+        intro: ['ⵜⵉⵖⵔⵎⵜ ⵜⴰⵍⵙⴰⵏⵜ, ⵜⴰⴷⵍⵙⴰⵏⵜ ⴷ ⵜⴰⵙⴳⵎⴰⵏⵜ ⵜⴳⴰ ⵜⵏⴼⵍⵉⵜ ⵉ ⵡⴰⵔⵔⴰⵡ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵜⵙⵙⵓⴼⵖ ⴰⵎⴽⴰⵏ ⴰⴷ ⵙⵙⴽⵔⵏ ⵜⴰⵔⵎⵉⵜ ⵜⴰⵎⵓⵔⴰⵏⵜ ⴷ ⵜⴰⴳⵔⴰⵡⴰⵏⵜ ⵜⵉⵖⵏⴰⵏⵜ, ⵙ ⵓⵙⵙⵏⵜⵉ ⵏ ⵢⴰⵜ ⵜⵓⵜⵍⴰⵢⵜ ⵜⴰⴱⵕⵕⴰⵏⵉⵜ ⴷ ⵓⵙⵙⵏ ⵏ ⵓⴷⵍⵙ ⴰⵎⴰⵢⵏⵓ.'],
+        apercu: [],
         beneficiaires: 'ⴰⵔⵔⴰⵡ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ',
         inscription: ['ⴰⵙⵙⴼⵜⵔ ⵙ ⵓⵏⵜⵉⵔⵏⵉⵜ.'],
         pieces: []
@@ -2522,7 +2510,8 @@ const cultureTranslations = {
       pelerinage: {
         badge: 'ⴰⵜⵜⴽⵉ ⴳ ⵎⴰⵙⴰⵔⵉⴼ ⵏ ⵓⵃⵊⵊ',
         title: 'ⴰⵜⵜⴽⵉ ⴳ ⵎⴰⵙⴰⵔⵉⴼ ⵏ ⵓⵃⵊⵊ',
-        apercu: ['FOS-Agri ⵜⵙⵙⵓⴷⵓⵙ ⴽⵓ ⴰⵙⴳⴳⵯⴰⵙ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵜⴰⵎⴰⴷⵔⴰⵡⵜ « ⴰⴼⵓⵙ ⵉ ⵓⵃⵊⵊ » ⵙ ⵓⵜⵜⴽⵉ ⴳ ⵎⴰⵙⴰⵔⵉⴼ ⵏ ⵓⵃⵊⵊ ⵙ ⵜⴰⵙⴷⵔⵉⵎⵜ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵙⴽⵔⵏ ⴰⵛⵄⴰⵔ ⴰⴷ ⴳ ⵓⵙⴳⴳⵯⴰⵙ ⵉⵍⵍⴰⵏ.'],
+        intro: ['FOS-Agri ⵜⵙⵙⵓⴷⵓⵙ ⴽⵓ ⴰⵙⴳⴳⵯⴰⵙ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵜⴰⵎⴰⴷⵔⴰⵡⵜ « ⴰⴼⵓⵙ ⵉ ⵓⵃⵊⵊ » ⵙ ⵓⵜⵜⴽⵉ ⴳ ⵎⴰⵙⴰⵔⵉⴼ ⵏ ⵓⵃⵊⵊ ⵙ ⵜⴰⵙⴷⵔⵉⵎⵜ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵙⴽⵔⵏ ⴰⵛⵄⴰⵔ ⴰⴷ ⴳ ⵓⵙⴳⴳⵯⴰⵙ ⵉⵍⵍⴰⵏ.'],
+        apercu: [],
         beneficiaires: 'ⴽⵓⵍⵍⵓ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ FOS-Agri.',
         inscription: ['ⴰⵙⵙⴼⵜⵔ ⵙ ⵓⵏⵜⵉⵔⵏⵉⵜ.', 'ⴽⵓⵍⵍⵓ ⵉⵙⵓⵜⴰⵔ ⵉⵙⵜⴼⴰⴷⵏ ⵜⵜⵓⵇⴱⴰⵍⵏ.', 'ⴰⵎⵓⵔ ⵏ ⵓⵜⵜⴽⵉ ⵉⵜⵜⵓⵙⴷⴷⴰ ⵙ ⵓⵎⵢⴰ ⵏ ⵉⵃⵊⵊⴰⵊⵏ.'],
         pieces: ['ⴰⵙⵓⵜⵔ ⵙ ⵓⵏⵜⵉⵔⵏⵉⵜ', 'ⵜⴰⵏⵖⵍⵜ ⵏ ⵜⵛⵔⴰⴹⵜ ⵏ ⵜⵙⵜⴰⵢⵜ ⵏ Haj', 'ⵜⴰⵏⵖⵍⵜ ⵏ ⵓⵡⵚⵍ ⵏ ⵓⴼⵔⵓ ⵏ ⵎⴰⵙⴰⵔⵉⴼ ⵏ ⵓⵃⵊⵊ', 'ⵜⴰⵏⵖⵍⵜ ⵏ CIN', 'ⵜⴰⵏⵖⵍⵜ ⵏ ⵓⵙⴰⴼⴰⵔ ⵉⵙⵙⴽⵏⵏ ⴰⵙⴽⴰⵔ ⵏ ⵓⵃⵊⵊ ⴷⴼⴼⵉⵔ ⵜⵓⵖⴰⵍⵉⵏ']
@@ -2547,14 +2536,7 @@ const cultureTranslations = {
         badge: 'ⵉⵣⴷⵡⵉⵢⵏ',
         title: 'ⵉⵣⴷⵡⵉⵢⵏ',
         intro: ['ⵉ ⵜⵏⴼⴰⵙ: ⵔⵥⵎ ⴰⴼⴰⵢⵍⵓ ⵉⵍⵍⴰⵏ ⴳ ⵓⵙⴰⴷⵓ.'],
-        groupTitles: ['ⵉⵙⵏⵙⴰ ⴷ ⵉⵎⵙⵔⴰⵢⵏ ⵏ ⵜⵣⵓⵔⵉⵙⵜ', 'ⵜⵉⵎⵙⵙⵓⵔⵜⵉⵏ ⵏ ⵓⵔⴰⵔ ⵉⵣⴷⵉⵏ']
-      },
-      'assurances-voyage': {
-        badge: 'ⵜⴰⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵓⵙⵉⴽⵍ',
-        title: 'ⵜⴰⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵓⵙⵉⴽⵍ',
-        intro: ['ⴰⴼⴰⴷ ⴰⴷ ⵙⵉⴽⵍⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵙ ⵓⵏⵣⴳⵓⵎ ⴰⵎⴰⵏ, FOS-Agri ⵜⵙⵙⵓⴼⵓⵖ ⴰⵙⵏ ⵉⴼⵔⴰⵏ ⵏ ⵜⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵓⵙⵉⴽⵍ ⵙ ⵜⵙⴰⴳⴰⵡⵉⵏ ⵉⵎⵥⵍⵉⵢⵏ, ⵉⵜⵜⵓⵙⵎⵙⴰⵙⴰⵏ ⴷ ⵜⴽⵓⵎⴱⴰⵏⵉⵢⵉⵏ ⵉⵣⴷⵉⵏ.'],
-        beneficiaries: [{ number: '01', text: 'ⴽⵓⵍⵍⵓ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ FOS-Agri, ⵉⵡⵜⵎⴰⵏ ⵏⵏⵙⵏ ⴷ ⵜⴰⵔⵡⴰ ⵏⵏⵙⵏ.' }],
-        groupTitles: ['ⵜⵉⴽⵓⵎⴱⴰⵏⵉⵢⵉⵏ ⵏ ⵜⵏⴰⵎⵎⴰⵍⵜ ⵉⵣⴷⵉⵏ']
+        groupTitles: ['ⵜⴰⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵓⵙⵉⴽⵍ', 'ⵉⵙⵏⵙⴰ ⴷ ⵉⵎⵙⵔⴰⵢⵏ ⵏ ⵜⵣⵓⵔⵉⵙⵜ', 'ⵜⵉⵎⵙⵙⵓⵔⵜⵉⵏ ⵏ ⵓⵔⴰⵔ ⵉⵣⴷⵉⵏ']
       }
     }
   }
