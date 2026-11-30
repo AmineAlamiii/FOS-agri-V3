@@ -1,4 +1,4 @@
-import { CONTACT, SOCIAL_LINKS } from '@/config/navigation';
+import { CONTACT, FOOTER_SOCIAL_LINKS } from '@/config/navigation';
 import { useSecondaryT } from '@/i18n/useSecondaryT';
 import { url } from '@/lib/paths';
 
@@ -47,7 +47,7 @@ export default function SiteFooter() {
           <p className="footer-credit">Powered by <a href="https://neonovia.com/" target="_blank" rel="noopener noreferrer">NEONOVIA</a></p>
         </div>
         <div className="footer-social">
-          {SOCIAL_LINKS.map((link) => (
+          {FOOTER_SOCIAL_LINKS.map((link) => (
             <a key={link.label} href={link.href} target="_blank" rel="noopener" className="footer-social-link" aria-label={link.label}><i className={`fa-brands ${link.icon}`}></i></a>
           ))}
         </div>

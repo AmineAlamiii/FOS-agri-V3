@@ -59,6 +59,9 @@ export const SOCIAL_LINKS = [
   { label: 'YouTube', href: 'https://www.youtube.com/@FOSAgri', icon: 'fa-youtube' }
 ];
 
+/** Réseaux affichés dans les pieds de page (LinkedIn retiré à la demande du client). */
+export const FOOTER_SOCIAL_LINKS = SOCIAL_LINKS.filter((link) => link.label !== 'LinkedIn');
+
 export const CONTACT = {
   email: 'fos-agri@fos-agri.ma',
   phoneHref: 'tel:+212537665540',
