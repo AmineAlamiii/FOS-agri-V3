@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import { siteData } from '@/data/siteData';
 import { getRelayByRegionName } from '@/data/regionalRelays';
 import { localizedEntry } from '@/i18n/useSiteT';
-import { url } from '@/lib/paths';
 import { MOROCCO_MAP_SVG } from '../data/moroccoMap';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
@@ -72,28 +71,58 @@ function paintMap(mount, pathMap, centers, activeKey, hoverKey, lang) {
   });
 }
 
-/** Relais régional d'une région + téléphone cliquable (rien si la région est inconnue). */
-function RegionRelay({ relay, t }) {
-  if (!relay) return null;
+/** Fenêtre « Contacter » : relais régional de la région affichée + appel direct. */
+function RegionContactDialog({ region, relay, t, onClose }) {
+  useEffect(() => {
+    const onKey = (event) => { if (event.key === 'Escape') onClose(); };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
   return (
-    <p className="region-relay" style={{ marginTop: '0.6rem', fontSize: '0.92rem', lineHeight: 1.6 }}>
-      <span style={{ fontWeight: 700 }}>{t('region.relay')} : </span>
-      {relay.relay ? (
-        <>
-          <span>{relay.relay}</span>
-          <a
-            href={relay.phoneHref}
-            aria-label={t('region.relayCall')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginInlineStart: '0.5rem', color: 'inherit', textDecoration: 'none', fontWeight: 600, whiteSpace: 'nowrap' }}
+    <div
+      className="region-contact-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-label={region}
+      onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}
+      style={{ position: 'fixed', inset: 0, zIndex: 60, display: 'grid', placeItems: 'center', padding: '1.25rem', background: 'rgba(16, 55, 35, 0.45)' }}
+    >
+      <div
+        className="region-contact-box"
+        style={{ width: 'min(26rem, 100%)', padding: '1.6rem', borderRadius: '1.25rem', background: '#fff', boxShadow: '0 24px 60px rgba(16, 55, 35, 0.28)', textAlign: 'start' }}
+      >
+        <h3 style={{ margin: 0, color: 'var(--green-deep)', fontSize: '1.15rem' }}>{region}</h3>
+        <p style={{ margin: '0.9rem 0 0', lineHeight: 1.7 }}>
+          <span style={{ fontWeight: 700 }}>{t('region.relay')} : </span>
+          <span>{relay?.relay || t('region.relayPending')}</span>
+        </p>
+        {relay?.phone && (
+          <p style={{ margin: '0.35rem 0 0', fontWeight: 600 }}>
+            <i className="fa-solid fa-phone" aria-hidden="true"></i>{` ${relay.phone}`}
+          </p>
+        )}
+        <div style={{ display: 'flex', gap: '0.6rem', marginTop: '1.4rem', flexWrap: 'wrap' }}>
+          {relay?.phoneHref && (
+            <a
+              className="btn btn-primary"
+              href={relay.phoneHref}
+              aria-label={t('region.relayCall')}
+              style={{ flex: '1 1 9rem', borderRadius: '999px', padding: '0.7rem 1.25rem', textAlign: 'center', textDecoration: 'none' }}
+            >
+              <i className="fa-solid fa-phone" aria-hidden="true"></i>{` ${t('region.call')}`}
+            </a>
+          )}
+          <button
+            type="button"
+            onClick={onClose}
+            style={{ flex: '1 1 7rem', borderRadius: '999px', padding: '0.7rem 1.25rem', border: '1px solid rgba(31, 106, 67, 0.25)', background: '#fff', color: 'var(--green-deep)', fontWeight: 700, cursor: 'pointer' }}
           >
-            <i className="fa-solid fa-phone" aria-hidden="true"></i>
-            <span>{relay.phone}</span>
-          </a>
-        </>
-      ) : (
-        <span>{t('region.relayPending')}</span>
-      )}
-    </p>
+            {t('region.close')}
+          </button>
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -104,6 +133,7 @@ export default function MapSection({ t, lang }) {
   const centersRef = useRef(new Map());
   const [activeKey, setActiveKey] = useState(DEFAULT_REGION);
   const [hoverKey, setHoverKey] = useState(null);
+  const [contactOpen, setContactOpen] = useState(false);
   const currentRegion = getRegion(hoverKey || activeKey);
   const shown = localizedEntry(currentRegion, lang);
   const relay = getRelayByRegionName(currentRegion.fr?.name);
@@ -146,8 +176,7 @@ export default function MapSection({ t, lang }) {
               <p id="region-title">{shown.name}</p>
             </div>
             <p id="region-text">{shown.details}</p>
-            <RegionRelay relay={relay} t={t} />
-            <a href={url('contact.html')} className="btn btn-primary" style={{ marginTop: '1rem', width: '100%', borderRadius: '999px', fontSize: '0.95rem', padding: '0.75rem 1.5rem', textAlign: 'center', textDecoration: 'none', display: 'inline-block' }}>{t('region.contact')}</a>
+            <button type="button" className="btn btn-primary" onClick={() => setContactOpen(true)} style={{ marginTop: '1rem', width: '100%', borderRadius: '999px', fontSize: '0.95rem', padding: '0.75rem 1.5rem', textAlign: 'center', border: 0, cursor: 'pointer' }}>{t('region.contactShort')}</button>
           </div>
         </div>
         <div className="map-stage">
@@ -160,10 +189,10 @@ export default function MapSection({ t, lang }) {
             <h3>{shown.name}</h3>
             <p className="region-subtitle">{shown.delegate}</p>
             <p>{shown.details}</p>
-            <RegionRelay relay={relay} t={t} />
           </article>
         </div>
       </div>
+      {contactOpen && <RegionContactDialog region={shown.name} relay={relay} t={t} onClose={() => setContactOpen(false)} />}
     </section>
   );
 }

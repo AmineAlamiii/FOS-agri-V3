@@ -91,7 +91,10 @@ export const siteData = {
         contact: "Contacter la délégation",
         relay: "Relais régional",
         relayPending: "en cours de désignation",
-        relayCall: "Appeler le relais régional"
+        relayCall: "Appeler le relais régional",
+        contactShort: "Contacter",
+        call: "Appeler",
+        close: "Fermer"
       },
       member: {
         memberTag: "Espace adhérent",
@@ -249,7 +252,10 @@ export const siteData = {
         contact: "اتصل بالمندوبية",
         relay: "المنسق الجهوي",
         relayPending: "قيد التعيين",
-        relayCall: "الاتصال بالمنسق الجهوي"
+        relayCall: "الاتصال بالمنسق الجهوي",
+        contactShort: "اتصل",
+        call: "اتصل هاتفيا",
+        close: "إغلاق"
       },
       member: {
         memberTag: "فضاء المنخرط",
@@ -407,7 +413,10 @@ export const siteData = {
         contact: "ⴰⵎⵢⴰⵡⴰⴹ ⴷ ⵜⵎⵏⵉⴹⵜ",
         relay: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵜⵎⵏⴰⴹⵜ",
         relayPending: "ⴳ ⵓⵙⵏⴼⵍ",
-        relayCall: "ⵖⵔ ⵉ ⵓⵎⵙⵏⴰⵡ ⵏ ⵜⵎⵏⴰⴹⵜ"
+        relayCall: "ⵖⵔ ⵉ ⵓⵎⵙⵏⴰⵡ ⵏ ⵜⵎⵏⴰⴹⵜ",
+        contactShort: "ⵎⵢⴰⵡⴰⵍ",
+        call: "ⵖⵔ ⵙ ⵜⵉⵍⵉⴼⵓⵏ",
+        close: "ⵙⵏⵙ"
       },
       member: {
         memberTag: "ⴰⵙⴰⵢⵍⴰ ⵏ ⵓⵎⵣⵔⴰⵢ",
