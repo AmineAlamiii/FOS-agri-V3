@@ -591,8 +591,8 @@ html[dir='rtl'] .prestation-floating-icons {
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  gap: 0.9rem;
-  padding: 1rem 1rem;
+  gap: 0.65rem;
+  padding: 1rem 0.75rem;
   border: 1px solid rgba(28, 82, 55, 0.1);
   border-radius: 0.9rem;
   background: #fff;
@@ -613,10 +613,10 @@ html[dir='rtl'] .prestation-floating-icons {
 }
 
 .prestation-nav-chip i {
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 2.8rem;
+  height: 2.8rem;
   display: inline-grid;
-  flex: 0 0 3.25rem;
+  flex: 0 0 2.8rem;
   place-items: center;
   border-radius: 999px;
   background: #eef5ea;
@@ -637,9 +637,9 @@ html[dir='rtl'] .prestation-floating-icons {
   max-width: none;
   display: block;
   overflow: visible;
-  overflow-wrap: normal;
+  overflow-wrap: break-word;
   word-break: normal;
-  hyphens: none;
+  hyphens: auto;
   white-space: normal;
   text-transform: none;
 }
