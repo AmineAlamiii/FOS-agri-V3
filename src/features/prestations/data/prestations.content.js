@@ -2152,7 +2152,8 @@ const cultureExtra = [
     inscription: ['Inscription en ligne.'],
     pieces: [] },
   { navIndex: 5, type: 'cultureRubrique', icon: 'fa-bus', badge: 'Excursions récréatives et éducatives', title: 'Excursions récréatives et éducatives',
-    apercu: ["La FOS-Agri programme des visites éducatives, culturelles et de loisirs au profit des enfants des adhérents notamment, à l'occasion du salon international de l'agriculture de Meknès, du salon du cheval d'El Jadida.... afin de leur permettre de prendre connaissance des nouveautés du secteur agricole, de découvrir la filière équine sous toutes ses facettes ainsi que la culture locale des différentes villes marocaines."],
+    intro: ["La FOS-Agri programme des visites éducatives, culturelles et de loisirs au profit des enfants des adhérents notamment, à l'occasion du salon international de l'agriculture de Meknès, du salon du cheval d'El Jadida.... afin de leur permettre de prendre connaissance des nouveautés du secteur agricole, de découvrir la filière équine sous toutes ses facettes ainsi que la culture locale des différentes villes marocaines."],
+    apercu: [],
     beneficiaires: 'Tous les enfants éligibles des adhérents de la FOS-Agri.',
     inscription: ['Inscription en ligne.'],
     pieces: ["Demande en ligne", "Copie de l'acte de naissance de l'enfant", "Photo d'identité de l'enfant"],
@@ -2291,7 +2292,8 @@ const cultureTranslations = {
       excursions: {
         badge: 'Excursions récréatives et éducatives',
         title: 'Excursions récréatives et éducatives',
-        apercu: ["La FOS-Agri programme des visites éducatives, culturelles et de loisirs au profit des enfants des adhérents notamment, à l'occasion du salon international de l'agriculture de Meknès, du salon du cheval d'El Jadida, afin de leur permettre de prendre connaissance des nouveautés du secteur agricole, de découvrir la filière équine sous toutes ses facettes ainsi que la culture locale des différentes villes marocaines."],
+        intro: ["La FOS-Agri programme des visites éducatives, culturelles et de loisirs au profit des enfants des adhérents notamment, à l'occasion du salon international de l'agriculture de Meknès, du salon du cheval d'El Jadida, afin de leur permettre de prendre connaissance des nouveautés du secteur agricole, de découvrir la filière équine sous toutes ses facettes ainsi que la culture locale des différentes villes marocaines."],
+        apercu: [],
         beneficiaires: 'Tous les enfants éligibles des adhérents de la FOS-Agri.',
         inscription: ['Inscription en ligne.'],
         pieces: ["Demande en ligne", "Copie de l'acte de naissance de l'enfant", "Photo d'identité de l'enfant"],
@@ -2319,12 +2321,13 @@ const cultureTranslations = {
       celebrations: {
         badge: 'Célébrations et cérémonies',
         title: 'Célébrations et cérémonies',
-        apercu: [
+        intro: [
           "À l'occasion du 8 mars, la FOS-Agri célèbre la Journée internationale des droits des femmes. Cette journée consacre les efforts déployés par les femmes pour promouvoir le secteur agricole et reconnaît leur professionnalisme et leur dévouement. Conformément aux orientations du Comité de direction, cet événement est organisé chaque année, à tour de rôle, dans différentes régions du Royaume. Des prix symboliques sont remis aux femmes qui ont fait preuve d’engagement et de professionnalisme au sein du Département.",
           "En hommage aux retraités du département, la FOS-Agri organise des cérémonies en guise de remerciement et de reconnaissance de leurs apports et de leur dévouement à la réussite de l'action du Département. Cette célébration marquée généralement par la présence des familles, amis et collègues des retraités est une consécration pour leurs efforts inlassables, les sacrifices consentis et leur loyauté durant leur carrière administrative.",
           "Étant convaincue que les moments importants de la vie s'accompagnent d'occasions de célébration, la Fondation célèbre le retour des pèlerins avec la remise des chèques aux adhérents bénéficiaires après avoir effectué leur pèlerinage.",
           "Cette cérémonie permet à la Fondation de récompenser les enfants d'adhérents qui se sont distingués à l'examen national du baccalauréat et de renforcer leur motivation à poursuivre des études supérieures grâce à la remise de bourses d'excellence et de prix d'encouragement."
         ],
+        apercu: [],
         celebrations: [
           { title: 'Journée des droits des femmes', body: ['Célébration de la Journée internationale des droits des femmes', "À l'occasion du 8 mars, la FOS-Agri célèbre la Journée internationale des droits des femmes. Cette journée consacre les efforts déployés par les femmes pour promouvoir le secteur agricole et reconnaît leur professionnalisme et leur dévouement. Conformément aux orientations du Comité de direction, cet événement est organisé chaque année, à tour de rôle, dans différentes régions du Royaume, autour d’une thématique particulière. Des prix sont remis aux femmes qui ont fait preuve d’engagement et de professionnalisme au fil du temps au sein du Département."] },
           { title: 'Cérémonie des retraités', body: ["Cérémonie des retraités", "Pour exprimer sa reconnaissance aux retraités du département, la FOS-Agri organise une cérémonie en leur honneur, afin de leur témoigner ses remerciements pour leurs efforts inlassables, les sacrifices consentis et leur dévouement durant leur carrière administrative."] },
@@ -2396,7 +2399,8 @@ const cultureTranslations = {
       excursions: {
         badge: 'رحلات ترفيهية وتربوية',
         title: 'رحلات ترفيهية وتربوية',
-        apercu: ['تبرمج FOS-Agri زيارات تربوية وثقافية وترفيهية لفائدة أبناء المنخرطين، ولا سيما بمناسبة المعرض الدولي للفلاحة بمكناس ومعرض الفرس بالجديدة، حتى يتعرفوا على مستجدات القطاع الفلاحي ويكتشفوا سلسلة الخيول بمختلف جوانبها والثقافة المحلية للمدن المغربية.'],
+        intro: ['تبرمج FOS-Agri زيارات تربوية وثقافية وترفيهية لفائدة أبناء المنخرطين، ولا سيما بمناسبة المعرض الدولي للفلاحة بمكناس ومعرض الفرس بالجديدة، حتى يتعرفوا على مستجدات القطاع الفلاحي ويكتشفوا سلسلة الخيول بمختلف جوانبها والثقافة المحلية للمدن المغربية.'],
+        apercu: [],
         beneficiaires: 'جميع أبناء منخرطي FOS-Agri المؤهلين.',
         inscription: ['التسجيل عبر الإنترنت.'],
         pieces: ['طلب عبر الإنترنت', 'نسخة من عقد ازدياد الطفل', 'صورة تعريفية للطفل'],
@@ -2421,12 +2425,13 @@ const cultureTranslations = {
       celebrations: {
         badge: 'احتفالات ومراسيم',
         title: 'احتفالات ومراسيم',
-        apercu: [
+        intro: [
           'تحتفي FOS-Agri، بمناسبة 8 مارس، باليوم العالمي لحقوق المرأة تقديرا لجهود المرأة في النهوض بالقطاع الفلاحي واعترافا بمهنيتها وتفانيها. ووفق توجيهات لجنة الإدارة وإرادة المؤسسة، ينظم هذا الحدث سنويا بالتناوب في مختلف جهات المملكة مع تسليم جوائز رمزية للنساء اللواتي برهن على التزامهن ومهنيتهن داخل القطاع.',
           'تكريما لمتقاعدي القطاع، تنظم FOS-Agri حفلات شكر واعتراف بعطائهم وتفانيهم في إنجاح عمل القطاع. ويشكل هذا الاحتفاء، الذي يعرف عادة حضور أسرهم وأصدقائهم وزملائهم، تقديرا لجهودهم المتواصلة وتضحياتهم ووفائهم خلال مسارهم الإداري.',
           'وانطلاقا من قناعة المؤسسة بأن اللحظات المهمة في الحياة ترافقها مناسبات للاحتفال، تحتفي المؤسسة بعودة الحجاج عبر تسليم الشيكات للمنخرطين المستفيدين بعد أدائهم مناسك الحج.',
           'وتعتبر المؤسسة حفل تكريم أبناء المنخرطين المستفيدين من برنامج منح التميز فرصة لمكافأة الذين تميزوا في امتحان البكالوريا الوطني وتعزيز دافعيتهم لمتابعة دراساتهم العليا من خلال تسليم منح التميز وجوائز التشجيع.'
         ],
+        apercu: [],
         celebrations: [
           { title: 'يوم المرأة', body: ['الاحتفال باليوم العالمي لحقوق المرأة', 'بمناسبة 8 مارس، تحتفي FOS-Agri باليوم العالمي لحقوق المرأة تقديرا للجهود المبذولة من طرف المرأة للنهوض بالقطاع الفلاحي واعترافا بمهنيتها وتفانيها. ووفق توجيهات لجنة الإدارة وإرادة المؤسسة، ينظم هذا الحدث سنويا بالتناوب في مختلف جهات المملكة مع اختيار موضوع محدد، وتتميز هذه المناسبة بتسليم جوائز للنساء اللواتي أثبتن التزامهن ومهنيتهن عبر الزمن داخل القطاع.'] },
           { title: 'حفل المتقاعدين', body: ['حفل المتقاعدين', 'تعبيرا عن اعترافها بمتقاعدي القطاع، تنظم FOS-Agri حفلا على شرفهم لتقديم الشكر لهم على جهودهم المتواصلة وتضحياتهم وتفانيهم خلال مسارهم الإداري.'] },
@@ -2494,7 +2499,8 @@ const cultureTranslations = {
       excursions: {
         badge: 'ⵜⵉⵔⵣⴰ ⵏ ⵓⵔⴰⵔ ⴷ ⵓⵙⴳⵎⵉ',
         title: 'ⵜⵉⵔⵣⴰ ⵏ ⵓⵔⴰⵔ ⴷ ⵓⵙⴳⵎⵉ',
-        apercu: ['FOS-Agri ⵜⵙⵙⵓⴷⵓⵙ ⵜⵉⵔⵣⴰ ⵜⵉⵙⴳⵎⴰⵏⵉⵏ, ⵜⵉⴷⵍⵙⴰⵏⵉⵏ ⴷ ⵏ ⵓⵔⴰⵔ ⵉ ⵡⴰⵔⵔⴰⵡ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵣⵓⵏ ⴳ ⵓⵙⴰⵔⴰⴳ ⴰⴳⵔⴰⵡⴰⵏ ⵏ ⵜⴼⵍⴰⵃⵜ ⴳ ⵎⴽⵏⴰⵙ ⴷ ⵓⵙⴰⵔⴰⴳ ⵏ ⴰⵢⵢⵉⵙ ⴳ ⵍⵊⴷⵉⴷⴰ.'],
+        intro: ['FOS-Agri ⵜⵙⵙⵓⴷⵓⵙ ⵜⵉⵔⵣⴰ ⵜⵉⵙⴳⵎⴰⵏⵉⵏ, ⵜⵉⴷⵍⵙⴰⵏⵉⵏ ⴷ ⵏ ⵓⵔⴰⵔ ⵉ ⵡⴰⵔⵔⴰⵡ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵣⵓⵏ ⴳ ⵓⵙⴰⵔⴰⴳ ⴰⴳⵔⴰⵡⴰⵏ ⵏ ⵜⴼⵍⴰⵃⵜ ⴳ ⵎⴽⵏⴰⵙ ⴷ ⵓⵙⴰⵔⴰⴳ ⵏ ⴰⵢⵢⵉⵙ ⴳ ⵍⵊⴷⵉⴷⴰ.'],
+        apercu: [],
         beneficiaires: 'ⴽⵓⵍⵍⵓ ⵡⴰⵔⵔⴰⵡ ⵉⵙⵜⴼⴰⴷⵏ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ FOS-Agri.',
         inscription: ['ⴰⵙⵙⴼⵜⵔ ⵙ ⵓⵏⵜⵉⵔⵏⵉⵜ.'],
         pieces: ['ⴰⵙⵓⵜⵔ ⵙ ⵓⵏⵜⵉⵔⵏⵉⵜ', 'ⵜⴰⵏⵖⵍⵜ ⵏ ⵜⴰⵍⴰⵍⵉⵜ ⵏ ⵓⴼⵔⵓⵅ', 'ⵜⴰⵡⵍⴰⴼⵜ ⵏ ⵓⴼⵔⵓⵅ'],
@@ -2519,12 +2525,13 @@ const cultureTranslations = {
       celebrations: {
         badge: 'ⵜⵉⵎⵍⵉⵍⵉⵏ ⴷ ⵜⵎⵖⵔⵉⵡⵉⵏ',
         title: 'ⵜⵉⵎⵍⵉⵍⵉⵏ ⴷ ⵜⵎⵖⵔⵉⵡⵉⵏ',
-        apercu: [
+        intro: [
           'ⴳ 8 ⵎⴰⵕⵚ, FOS-Agri ⵜⵙⵙⴼⵍⴷ ⴰⵙⵙ ⴰⴳⵔⴰⵡⴰⵏ ⵏ ⵉⵣⵔⴼⴰⵏ ⵏ ⵜⵎⵖⴰⵔⵜ, ⵙ ⵓⵙⵎⵖⵔ ⵏ ⵉⵎⴰⵙⵙⵏ ⵏ ⵜⵎⵖⴰⵔⵜ ⴳ ⵓⵙⵙⵎⵖⵔ ⵏ ⵜⴼⵍⴰⵃⵜ ⴷ ⵓⵙⵎⵓⵖⵔ ⵏ ⵜⵎⵙⵙⵏⵜ ⴷ ⵓⵎⵢⴰⵡⴰⵙ ⵏⵙ.',
           'ⵉ ⵓⵙⵎⵖⵔ ⵏ ⵉⵎⵖⵔⴰⵏ ⵏ ⵓⵙⴰⵜⵉ, FOS-Agri ⵜⵙⵙⵓⴷⵓⵙ ⵜⵉⵎⵖⵔⵉⵡⵉⵏ ⵏ ⵓⵙⵏⵎⵎⵔ ⴷ ⵓⵙⵎⵓⵖⵔ ⵅⴼ ⵉⵎⵓⵔⵙⵏ ⴷ ⵓⵎⵢⴰⵡⴰⵙ ⵏⵙⵏ.',
           'ⵜⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⴼⵍⴷ ⵜⵓⵖⴰⵍⵉⵏ ⵏ ⵉⵃⵊⵊⴰⵊⵏ ⵙ ⵓⵎⵓⵛⵛ ⵏ ⵜⵛⵉⴽⵉⵏ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵎⵙⵜⴼⴰⴷⵏ.',
           'ⵜⴰⵎⵖⵔⵉⵡⵜ ⵏ ⵡⴰⵔⵔⴰⵡ ⵉⴼⴰⵡⵏ ⴳ ⵓⴱⴰⴽⴰⵍⵓⵔⵢⴰ ⵜⴳⴰ ⵜⴰⵙⵓⵔⵉⴼⵜ ⵉ ⵓⵙⵎⵖⵔ ⴷ ⵓⵙⴼⵔⴽ ⵏ ⵓⵙⵙⵎⴷ ⵏ ⵜⵉⵖⵔⵉ ⵜⴰⵏⴰⵎⵓⵔⵜ.'
         ],
+        apercu: [],
         celebrations: [
           { title: 'ⴰⵙⵙ ⵏ ⵜⵎⵖⴰⵔⵜ', body: ['ⴰⵙⵙⴼⵍⴷ ⵏ ⵓⵙⵙ ⴰⴳⵔⴰⵡⴰⵏ ⵏ ⵉⵣⵔⴼⴰⵏ ⵏ ⵜⵎⵖⴰⵔⵜ', 'ⴳ 8 ⵎⴰⵕⵚ, FOS-Agri ⵜⵙⵙⴼⵍⴷ ⴰⵙⵙ ⴰⴳⵔⴰⵡⴰⵏ ⵏ ⵉⵣⵔⴼⴰⵏ ⵏ ⵜⵎⵖⴰⵔⵜ, ⵙ ⵓⵙⵎⵖⵔ ⵏ ⵜⵎⵙⵙⵏⵜ ⴷ ⵓⵎⵢⴰⵡⴰⵙ ⵏ ⵜⵎⵖⴰⵔⵜ ⴳ ⵜⴼⵍⴰⵃⵜ.'] },
           { title: 'ⵜⴰⵎⵖⵔⵉⵡⵜ ⵏ ⵉⵎⵖⵔⴰⵏ', body: ['ⵜⴰⵎⵖⵔⵉⵡⵜ ⵏ ⵉⵎⵖⵔⴰⵏ', 'FOS-Agri ⵜⵙⵙⵓⴷⵓⵙ ⵜⴰⵎⵖⵔⵉⵡⵜ ⵙ ⵓⵙⵏⵎⵎⵔ ⵏ ⵉⵎⵖⵔⴰⵏ ⵅⴼ ⵉⵎⴰⵙⵙⵏ, ⵜⴰⴼⴳⵓⵔⵉⵏ ⴷ ⵓⵎⵢⴰⵡⴰⵙ ⴳ ⵓⵙⵓⵔⵉⴼ ⵏⵙⵏ.'] },
