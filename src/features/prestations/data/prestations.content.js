@@ -1694,11 +1694,11 @@ const formationCenter = {
     badge: 'À PROPOS', title: 'Appui à la scolarisation et à la formation',
     intro: 'La FOS-Agri accompagne les familles dans les étapes importantes de la scolarité, de l’orientation et de la formation, avec des dispositifs dédiés aux enfants des adhérents et à leurs parents.',
     items: [
-      { navIndex: 1, icon: 'fa-chalkboard-user', title: 'Coaching scolaire et parental', body: 'Ateliers et accompagnement pour mieux orienter les enfants, renforcer leurs méthodes de travail et soutenir les parents dans leur rôle éducatif.' },
-      { navIndex: 2, icon: 'fa-medal', title: 'Bourse d’excellence', body: 'Valorisation des parcours scolaires remarquables et encouragement des bacheliers ayant obtenu de bons résultats.' },
-      { navIndex: 3, icon: 'fa-hand-holding-heart', title: 'Bourse sociale', body: 'Appui social aux bacheliers éligibles afin de soutenir la poursuite de leurs études dans de bonnes conditions.' },
-      { navIndex: 4, icon: 'fa-sack-dollar', title: 'Prime de rentrée scolaire', body: 'Aide financière accordée aux familles concernées afin de faire face aux dépenses de la rentrée scolaire.' },
-      { navIndex: 5, icon: 'fa-handshake', title: 'Conventions éducatives', body: 'Accès à des centres culturels et de langues partenaires selon les conventions validées.' }
+      { navIndex: 1, icon: 'fa-chalkboard-user', title: 'Coaching scolaire et parental', body: 'Ateliers et accompagnement pour mieux orienter les enfants, renforcer leurs méthodes de travail et soutenir les parents dans leur rôle éducatif.', seeMore: true },
+      { navIndex: 2, icon: 'fa-medal', title: 'Bourse d’excellence', body: 'Valorisation des parcours scolaires remarquables et encouragement des bacheliers ayant obtenu de bons résultats.', seeMore: true },
+      { navIndex: 3, icon: 'fa-hand-holding-heart', title: 'Bourse sociale', body: 'Appui social aux bacheliers éligibles afin de soutenir la poursuite de leurs études dans de bonnes conditions.', seeMore: true },
+      { navIndex: 4, icon: 'fa-sack-dollar', title: 'Prime de rentrée scolaire', body: 'Aide financière accordée aux familles concernées afin de faire face aux dépenses de la rentrée scolaire.', seeMore: true },
+      { navIndex: 5, icon: 'fa-handshake', title: 'Conventions éducatives', body: 'Accès à des centres culturels et de langues partenaires selon les conventions validées.', seeMore: true }
     ]
   },
   ar: {
@@ -1706,11 +1706,11 @@ const formationCenter = {
     badge: 'حول الخدمة', title: 'دعم التمدرس والتكوين',
     intro: 'تواكب FOS-Agri الأسر في المراحل الأساسية للتمدرس والتوجيه والتكوين، عبر آليات موجهة لأبناء المنخرطين وآبائهم.',
     items: [
-      { navIndex: 1, icon: 'fa-chalkboard-user', title: 'المواكبة الدراسية والأسرية', body: 'ورشات ومواكبة لتوجيه الأبناء وتعزيز طرق العمل ودعم الآباء في دورهم التربوي.' },
-      { navIndex: 2, icon: 'fa-medal', title: 'منحة التميز', body: 'تثمين المسارات الدراسية المتميزة وتشجيع الحاصلين على نتائج جيدة.' },
-      { navIndex: 3, icon: 'fa-hand-holding-heart', title: 'المنحة الاجتماعية', body: 'دعم اجتماعي للبكالوريين المؤهلين لمواصلة دراستهم في ظروف مناسبة.' },
-      { navIndex: 4, icon: 'fa-sack-dollar', title: 'منحة الدخول المدرسي', body: 'دعم مالي للأسر المعنية لمواجهة مصاريف الدخول المدرسي.' },
-      { navIndex: 5, icon: 'fa-handshake', title: 'الاتفاقيات التربوية', body: 'ولوج إلى مراكز ثقافية ولغوية شريكة حسب الاتفاقيات المصادق عليها.' }
+      { navIndex: 1, icon: 'fa-chalkboard-user', title: 'المواكبة الدراسية والأسرية', body: 'ورشات ومواكبة لتوجيه الأبناء وتعزيز طرق العمل ودعم الآباء في دورهم التربوي.', seeMore: true },
+      { navIndex: 2, icon: 'fa-medal', title: 'منحة التميز', body: 'تثمين المسارات الدراسية المتميزة وتشجيع الحاصلين على نتائج جيدة.', seeMore: true },
+      { navIndex: 3, icon: 'fa-hand-holding-heart', title: 'المنحة الاجتماعية', body: 'دعم اجتماعي للبكالوريين المؤهلين لمواصلة دراستهم في ظروف مناسبة.', seeMore: true },
+      { navIndex: 4, icon: 'fa-sack-dollar', title: 'منحة الدخول المدرسي', body: 'دعم مالي للأسر المعنية لمواجهة مصاريف الدخول المدرسي.', seeMore: true },
+      { navIndex: 5, icon: 'fa-handshake', title: 'الاتفاقيات التربوية', body: 'ولوج إلى مراكز ثقافية ولغوية شريكة حسب الاتفاقيات المصادق عليها.', seeMore: true }
     ]
   },
   zgh: {
@@ -1718,11 +1718,11 @@ const formationCenter = {
     badge: 'ⵅⴼ ⵜⵏⴼⵍⵉⵜ', title: 'ⴰⵙⴷⵓ ⵏ ⵓⵙⵍⵎⴷ ⴷ ⵓⵙⴼⵙⵔ',
     intro: 'FOS-Agri ⵜⵜⵎⵓⴷⴷⵓ ⵜⵉⵡⵉⵙⵉ ⵉ ⵜⵡⴰⵛⵓⵍⵉⵏ ⴳ ⵜⵎⵙⴽⵔⵉⵏ ⵏ ⵓⵙⵍⵎⴷ, ⴰⵙⵏⵓⴱⴳ ⴷ ⵓⵙⴼⵙⵔ, ⵙ ⵜⵎⵙⵙⵓⵜⴰⵍ ⵉ ⵜⴰⵔⵡⴰ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵉⵎⴰⵡⵍⴰⵏ.',
     items: [
-      { navIndex: 1, icon: 'fa-chalkboard-user', title: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ ⴷ ⵏ ⵜⵡⴰⵛⵓⵍⵜ', body: 'ⵜⵉⵡⵉⵙⵉ ⴷ ⵜⵎⵙⵙⵓⵜⴰⵍ ⵉ ⵓⵙⵏⵓⴱⴳ ⵏ ⵜⴰⵔⵡⴰ ⴷ ⵓⵙⴷⵓ ⵏ ⵉⵎⴰⵡⵍⴰⵏ.' },
-      { navIndex: 2, icon: 'fa-medal', title: 'ⵜⴰⵎⵓⴷⴰ ⵏ ⵜⵎⵥⵉ', body: 'ⴰⵙⵎⵓⵙⵙⵓ ⵏ ⵉⵎⴰⵏⵏ ⵉⴱⵔⵉⴷⵏ ⴳ ⵓⵙⵍⵎⴷ.' },
-      { navIndex: 3, icon: 'fa-hand-holding-heart', title: 'ⵜⴰⵎⵓⴷⴰ ⵜⴰⵏⴰⵎⵓⵏⵜ', body: 'ⵜⵉⵡⵉⵙⵉ ⵜⴰⵏⴰⵎⵓⵏⵜ ⵉ ⵉⵎⵙⵜⴰⵢⵏ ⵉⵍⵍⴰⵏ ⴷ ⵓⵣⵔⴼ.' },
-      { navIndex: 4, icon: 'fa-sack-dollar', title: 'ⵜⴰⵎⵓⴷⴰ ⵏ ⵜⴰⵣⵡⴰⵔⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ ⴰⵙⵍⵎⴰⴷ', body: 'ⵜⵉⵡⵉⵙⵉ ⵜⴰⴷⵔⵉⵎⴰⵏⵜ ⵉ ⵜⵡⴰⵛⵓⵍⵉⵏ ⴳ ⵜⴰⵣⵡⴰⵔⵜ ⵏ ⵓⵙⵍⵎⴷ.' },
-      { navIndex: 5, icon: 'fa-handshake', title: 'ⵉⵎⵙⴰⵡⴰⴹⵏ ⵏ ⵓⵙⵍⵎⴷ', body: 'ⴰⴽⵛⵓⵎ ⵖⵔ ⵉⵣⴷⴰⵢⵏ ⵏ ⵜⵖⴰⵔⵉⵡⵉⵏ ⴷ ⵜⵓⵜⵍⴰⵢⵉⵏ ⵙ ⵉⵎⵙⴰⵡⴰⴹⵏ.' }
+      { navIndex: 1, icon: 'fa-chalkboard-user', title: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ ⴷ ⵏ ⵜⵡⴰⵛⵓⵍⵜ', body: 'ⵜⵉⵡⵉⵙⵉ ⴷ ⵜⵎⵙⵙⵓⵜⴰⵍ ⵉ ⵓⵙⵏⵓⴱⴳ ⵏ ⵜⴰⵔⵡⴰ ⴷ ⵓⵙⴷⵓ ⵏ ⵉⵎⴰⵡⵍⴰⵏ.', seeMore: true },
+      { navIndex: 2, icon: 'fa-medal', title: 'ⵜⴰⵎⵓⴷⴰ ⵏ ⵜⵎⵥⵉ', body: 'ⴰⵙⵎⵓⵙⵙⵓ ⵏ ⵉⵎⴰⵏⵏ ⵉⴱⵔⵉⴷⵏ ⴳ ⵓⵙⵍⵎⴷ.', seeMore: true },
+      { navIndex: 3, icon: 'fa-hand-holding-heart', title: 'ⵜⴰⵎⵓⴷⴰ ⵜⴰⵏⴰⵎⵓⵏⵜ', body: 'ⵜⵉⵡⵉⵙⵉ ⵜⴰⵏⴰⵎⵓⵏⵜ ⵉ ⵉⵎⵙⵜⴰⵢⵏ ⵉⵍⵍⴰⵏ ⴷ ⵓⵣⵔⴼ.', seeMore: true },
+      { navIndex: 4, icon: 'fa-sack-dollar', title: 'ⵜⴰⵎⵓⴷⴰ ⵏ ⵜⴰⵣⵡⴰⵔⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ ⴰⵙⵍⵎⴰⴷ', body: 'ⵜⵉⵡⵉⵙⵉ ⵜⴰⴷⵔⵉⵎⴰⵏⵜ ⵉ ⵜⵡⴰⵛⵓⵍⵉⵏ ⴳ ⵜⴰⵣⵡⴰⵔⵜ ⵏ ⵓⵙⵍⵎⴷ.', seeMore: true },
+      { navIndex: 5, icon: 'fa-handshake', title: 'ⵉⵎⵙⴰⵡⴰⴹⵏ ⵏ ⵓⵙⵍⵎⴷ', body: 'ⴰⴽⵛⵓⵎ ⵖⵔ ⵉⵣⴷⴰⵢⵏ ⵏ ⵜⵖⴰⵔⵉⵡⵉⵏ ⴷ ⵜⵓⵜⵍⴰⵢⵉⵏ ⵙ ⵉⵎⵙⴰⵡⴰⴹⵏ.', seeMore: true }
     ]
   }
 };
@@ -1730,27 +1730,27 @@ const formationCenter = {
 const formationCoachingSection = {
   fr: {
     navIndex: 1, icon: 'fa-chalkboard-user', badge: 'Coaching scolaire et parental', title: 'Coaching scolaire et parental',
-    intro: ['La FOS-Agri contribue au développement et à l’épanouissement des enfants de ses adhérents à travers l’organisation de programmes ayant trait à leur développement personnel.'],
+    intro: ['La FOS-Agri contribue au développement et à l’épanouissement des enfants de ses adhérent(e)s à travers l’organisation de programmes ayant trait à leur développement personnel.'],
     blocks: [
-      { icon: 'fa-graduation-cap', title: 'Coaching scolaire', items: [{ title: 'Accompagnement scolaire', body: 'Le Coaching scolaire accompagne les élèves de la 2ème année baccalauréat, toutes options confondues, dans le développement du savoir-faire (méthodes de travail, organisation, concentration et mémorisation), et du savoir-être (gestion du stress et des émotions).' }] },
+      { icon: 'fa-graduation-cap', title: 'Coaching scolaire', items: [{ title: 'Accompagnement scolaire', body: 'Le Coaching scolaire accompagne les élèves de la 1ère et la 2ème année baccalauréat, toutes options confondues, dans le développement du savoir-faire (méthodes de travail, organisation, concentration et mémorisation), et du savoir-être (gestion du stress et des émotions).' }] },
       { icon: 'fa-people-roof', title: 'Coaching parental', items: [{ title: 'Accompagnement parental', body: 'La FOS-Agri met en place un programme de coaching parental au profit des adhérents afin de favoriser une relation positive parent-enfant et de leur permettre d’acquérir les outils de communication adaptés à chacun de leurs enfants, de mieux saisir leur rôle dans la sphère familiale et de développer leur leadership éducatif au sein de leurs foyers.' }] },
       { icon: 'fa-clipboard-list', title: '', items: [{ title: "Inscription et modalités", icon: 'fa-clipboard-check', bullets: ["L'inscription à cette prestation s'effectue à travers l'Espace Adhérent de la FOS-Agri.", "La sélection des bénéficiaires est réalisée selon un système de scoring reposant sur des critères objectifs et transparents définis par la Fondation, garantissant l'équité dans l'attribution de la prestation.", "Les adhérents retenus sont informés des résultats de la sélection via leur Espace Adhérent ainsi que par les canaux de communication de la Fondation."] }] }
     ]
   },
   ar: {
     navIndex: 1, icon: 'fa-chalkboard-user', badge: 'المواكبة الدراسية والأسرية', title: 'المواكبة الدراسية والأسرية',
-    intro: ['تساهم FOS-Agri في نماء وازدهار أبناء منخرطيها من خلال تنظيم برامج تتعلق بتنميتهم الشخصية.'],
+    intro: ['تساهم FOS-Agri في نماء وازدهار أبناء المنخرطين والمنخرطات من خلال تنظيم برامج تتعلق بتنميتهم الشخصية.'],
     blocks: [
-      { icon: 'fa-graduation-cap', title: 'المواكبة الدراسية', items: [{ title: 'مواكبة دراسية', body: 'يواكب التوجيه المدرسي تلاميذ السنة الثانية من سلك البكالوريا، بجميع الشعب، في تطوير المهارات العملية (طرق العمل والتنظيم والتركيز والحفظ) والمهارات السلوكية (التحكم في التوتر والانفعالات).' }] },
+      { icon: 'fa-graduation-cap', title: 'المواكبة الدراسية', items: [{ title: 'مواكبة دراسية', body: 'يواكب التوجيه المدرسي تلاميذ السنتين الأولى والثانية من سلك البكالوريا، بجميع الشعب، في تطوير المهارات العملية (طرق العمل والتنظيم والتركيز والحفظ) والمهارات السلوكية (التحكم في التوتر والانفعالات).' }] },
       { icon: 'fa-people-roof', title: 'المواكبة الأسرية', items: [{ title: 'مواكبة أسرية', body: 'تضع FOS-Agri برنامجا للمواكبة الأسرية لفائدة المنخرطين بهدف تعزيز علاقة إيجابية بين الآباء والأبناء وتمكينهم من اكتساب أدوات التواصل الملائمة لكل طفل، وفهم دورهم داخل الأسرة بشكل أفضل، وتطوير قيادتهم التربوية داخل بيوتهم.' }] },
       { icon: 'fa-clipboard-list', title: '', items: [{ title: "التسجيل والكيفيات", icon: 'fa-clipboard-check', bullets: ["يتم التسجيل في هذه الخدمة عبر فضاء المنخرط لدى FOS-Agri.", "تتم عملية انتقاء المستفيدين وفق نظام تنقيط مبني على معايير موضوعية وشفافة تحددها المؤسسة، بما يضمن الإنصاف في منح الخدمة.", "يتم إخبار المنخرطين المقبولين بنتائج الانتقاء عبر فضاء المنخرط ومن خلال قنوات التواصل التابعة للمؤسسة."] }] }
     ]
   },
   zgh: {
     navIndex: 1, icon: 'fa-chalkboard-user', badge: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ ⴷ ⵏ ⵜⵡⴰⵛⵓⵍⵜ', title: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ ⴷ ⵏ ⵜⵡⴰⵛⵓⵍⵜ',
-    intro: ['ⵜⵙⴽⴰ FOS-Agri ⴰⵙⵏⴼⵍ ⴷ ⵓⵎⵥⵉⵢ ⵏ ⵜⴰⵔⵡⴰ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵙ ⵉⵙⵏⴼⴰⵔⵏ ⵏ ⵓⵙⵏⴼⵍ ⵓⵙⵍⵉⴳ.'],
+    intro: ['ⵜⵙⴽⴰ FOS-Agri ⴰⵙⵏⴼⵍ ⴷ ⵓⵎⵥⵉⵢ ⵏ ⵜⴰⵔⵡⴰ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵜⵎⵏⵅⵔⴰⵟⵉⵏ ⵙ ⵉⵙⵏⴼⴰⵔⵏ ⵏ ⵓⵙⵏⴼⵍ ⵓⵙⵍⵉⴳ.'],
     blocks: [
-      { icon: 'fa-graduation-cap', title: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ', items: [{ title: 'ⴰⵙⴷⵓ ⴰⵙⵍⵎⴰⴷ', body: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ ⵉⵜⵜⵓⵎⵓⴷⴷⵓ ⵉ ⵉⵏⵍⵎⴰⴷⵏ ⵏ ⵓⵙⴳⴳⵯⴰⵙ ⵡⵉⵙⵙ ⵙⵉⵏ ⵏ ⵍⴱⴰⴽ ⴳ ⵓⵙⵏⴼⵍ ⵏ ⵜⵣⵎⵎⴰⵔ (ⵜⵉⵔⵔⴰⵢⵉⵏ ⵏ ⵓⵅⴷⴷⵉⵎ, ⴰⵙⵎⴽⵜⵉ) ⴷ ⵓⵏⵥⴰⴹ ⵏ ⵢⵉⴹ.' }] },
+      { icon: 'fa-graduation-cap', title: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ', items: [{ title: 'ⴰⵙⴷⵓ ⴰⵙⵍⵎⴰⴷ', body: 'ⴰⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ ⵉⵜⵜⵓⵎⵓⴷⴷⵓ ⵉ ⵉⵏⵍⵎⴰⴷⵏ ⵏ ⵉⵙⴳⴳⵯⴰⵙ ⵡⵉⵙⵙ ⵢⴰⵏ ⴷ ⵡⵉⵙⵙ ⵙⵉⵏ ⵏ ⵍⴱⴰⴽ ⴳ ⵓⵙⵏⴼⵍ ⵏ ⵜⵣⵎⵎⴰⵔ (ⵜⵉⵔⵔⴰⵢⵉⵏ ⵏ ⵓⵅⴷⴷⵉⵎ, ⴰⵙⵎⴽⵜⵉ) ⴷ ⵓⵏⵥⴰⴹ ⵏ ⵢⵉⴹ.' }] },
       { icon: 'fa-people-roof', title: 'ⴰⵎⵓⴷⴷⵓ ⵏ ⵜⵡⴰⵛⵓⵍⵜ', items: [{ title: 'ⴰⵙⴷⵓ ⵏ ⵜⵡⴰⵛⵓⵍⵜ', body: 'ⵜⵙⴽⴰ FOS-Agri ⴰⵎⵓⴷⴷⵓ ⵉ ⵉⵎⴰⵡⴰⵙⵏ ⵉ ⵓⵙⵎⵓⵜⵜⵉ ⵏ ⵜⵎⵢⴰⵡⴰⴹⵜ ⴳⵔ ⵉⵎⴰⵡⴰⵙⵏ ⴷ ⵜⴰⵔⵡⴰ ⵏⵏⵙⵏ.' }] },
       { icon: 'fa-clipboard-list', title: '', items: [{ title: "ⴰⵙⵙⴼⵜⵔ ⴷ ⵜⴳⴳⵓⵔⵉⵏ", icon: 'fa-clipboard-check', bullets: ["ⴰⵙⵙⴼⵜⵔ ⵉ ⵜⵏⴼⵍⵉⵜ ⴰⴷ ⵉⵜⵜⴳ ⵙ ⵓⵙⵉⵜ ⵏ ⵓⵎⵏⵅⵔⴰⵟ ⵏ FOS-Agri.", "ⵜⴰⵙⵜⴰⵢⵜ ⵏ ⵉⵎⵙⵜⴼⴰⴷⵏ ⵜⵜⴳ ⵙ ⵓⵙⵎⵉⵍ ⵏ ⵓⵙⴽⵓⵔ ⵉⵙⵙⴰⵙⵏ ⴷ ⵉⴼⵔⴰⵔⵏ ⵉⵜⵜⵓⵙⴷⴷⵉⵏ ⵙⴳ ⵜⵙⴷⴰⵡⵉⵜ, ⴰⴼⴰⴷ ⴰⴷ ⵉⵍⵉ ⵓⵏⴱⴰⴹ ⵉⵎⵥⵍⵉ.", "ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵜⵜⵓⵙⵜⴰⵢⵏ ⵜⵜⵓⵙⵙⵏⵏ ⵙ ⵉⵎⴽⴽⵉⵏ ⵏ ⵜⵙⵜⴰⵢⵜ ⵙ ⵓⵙⵉⵜ ⵏ ⵓⵎⵏⵅⵔⴰⵟ ⴷ ⵉⵎⵙⴰⵡⴰⴹⵏ ⵏ ⵜⵙⴷⴰⵡⵉⵜ."] }] }
     ]
