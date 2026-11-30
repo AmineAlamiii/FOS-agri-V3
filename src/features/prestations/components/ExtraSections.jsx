@@ -144,6 +144,7 @@ function CulturePartners({ section, lang }) {
         {section.intro?.length > 0 && <Paragraphs value={section.intro} />}
       </article>
       <Beneficiaries title={section.beneficiariesTitle || labels.beneficiaires} items={section.beneficiaries} />
+      {(section.blocks || []).map((block, blockIndex) => <ExtraBlock key={blockIndex} block={block} />)}
       {(section.groups || []).map((group, groupIndex) => (
         <div key={groupIndex} className="culture-partner-group">
           <h3 className="culture-partner-group-title"><i className="fa-solid fa-layer-group" aria-hidden="true"></i>{` ${group.title}`}</h3>

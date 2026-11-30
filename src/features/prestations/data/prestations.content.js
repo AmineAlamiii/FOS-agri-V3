@@ -1944,25 +1944,25 @@ const projetsExtra = {
     { navIndex: 2, type: 'bankOffers', category: 'consommation', icon: 'fa-credit-card', badge: 'Crédits à la consommation', title: 'Offres bancaires — crédits à la consommation', intro: 'Crédits à la consommation à conditions préférentielles auprès des banques et sociétés de financement partenaires.' },
     { navIndex: 3, type: 'culturePartners', icon: 'fa-car-burst', badge: 'Assurance automobile', title: 'Assurance automobile',
       intro: [
-        'Afin de permettre à ses adhérents de bénéficier d’une assurance auto à des tarifs préférentiels, la FOS-Agri a conclu des conventions avec la Mutuelle Agricole Marocaine d’Assurances (MAMDA) et la Société Nationale de Transport et de Logistique (SNTL), offrant une panoplie de garanties avantageuses.',
-        'Bénéficiaires : les adhérents, leurs conjoints et leurs enfants.',
-        'Modalités et pièces à fournir : se présenter directement auprès de l’organisme d’assurances conventionné, muni de la carte d’adhésion à la FOS-Agri.'
+        'Afin de permettre à ses adhérents de bénéficier d’une assurance auto à des tarifs préférentiels, la FOS-Agri a conclu des conventions avec la Mutuelle Agricole Marocaine d’Assurances (MAMDA) et la Société Nationale de Transport et de Logistique (SNTL), offrant une panoplie de garanties avantageuses.'
       ],
+      beneficiaries: [{ number: '01', text: 'Les adhérents, leurs conjoints et leurs enfants.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'Modalités et pièces à fournir', icon: 'fa-clipboard-check', body: 'Se présenter directement auprès de l’organisme d’assurances conventionné, muni de la carte d’adhésion à la FOS-Agri.' }] }],
       groups: [{ title: 'Organismes d’assurances partenaires', items: projetsAssurancesItemsFor('Télécharger l’offre', 'Avantages de l’offre', 'Conseils pratiques') }] },
     { navIndex: 4, type: 'culturePartners', icon: 'fa-couch', badge: 'Organismes d’ameublement', title: 'Organismes d’ameublement',
       intro: [
         'La FOS-Agri a conclu des conventions de partenariat avec des organismes d’ameublement, offrant à ses adhérents des taux de remise avantageux sur leurs achats.',
-        'Bénéficiaires : tous les adhérents de la FOS-Agri.',
-        'Modalités et pièces à fournir : se présenter directement auprès de l’organisme d’ameublement conventionné, muni de la carte d’adhésion à la FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'Tous les adhérents de la FOS-Agri.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'Modalités et pièces à fournir', icon: 'fa-clipboard-check', body: 'Se présenter directement auprès de l’organisme d’ameublement conventionné, muni de la carte d’adhésion à la FOS-Agri.' }] }],
       groups: [{ title: 'Organismes d’ameublement partenaires', items: projetsAmeublementItemsFor('Télécharger l’offre') }] },
     { navIndex: 5, type: 'culturePartners', icon: 'fa-route', badge: 'Organismes de transport', title: 'Organismes de transport',
       intro: [
         'La FOS-Agri a conclu deux conventions avec l’ONCF et la compagnie Supratours, afin de faire bénéficier ses adhérents d’une offre tarifaire préférentielle.',
         'Une réduction de 30 %, dont 15 % est prise en charge par la FOS-Agri, est offerte sur les tickets de première et deuxième classe pour les trains à grande vitesse (Al Boraq), les trains de ligne, les trains de navette (à l’exception de l’axe Casablanca-Rabat-Kénitra en période de pointe) et les couchettes, sous réserve de réservation à l’avance. Une réduction de 30 %, totalement prise en charge par la FOS-Agri, s’applique par ailleurs sur les bus Supratours à l’échelle nationale.',
-        'Bénéficiaires : les adhérents, leurs conjoints et leurs enfants âgés de 4 à 21 ans.',
-        'Modalités et pièces à fournir : se présenter directement auprès de la compagnie de transport conventionnée, muni de la carte d’adhésion à la FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'Les adhérents, leurs conjoints et leurs enfants âgés de 4 à 21 ans.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'Modalités et pièces à fournir', icon: 'fa-clipboard-check', body: 'Se présenter directement auprès de la compagnie de transport conventionnée, muni de la carte d’adhésion à la FOS-Agri.' }] }],
       groups: [{ title: 'Organismes de transport partenaires', items: projetsTransportItemsFor('Télécharger l’offre') }] }
   ],
   ar: [
@@ -1975,24 +1975,24 @@ const projetsExtra = {
     { navIndex: 3, type: 'culturePartners', icon: 'fa-car-burst', badge: 'تأمين السيارات', title: 'تأمين السيارات',
       intro: [
         'حرصا على تمكين منخرطيها من الاستفادة من تأمين للسيارات بأسعار تفضيلية، أبرمت FOS-Agri اتفاقيات مع التعاضدية الفلاحية المغربية للتأمين (MAMDA) والشركة الوطنية للنقل واللوجستيك (SNTL)، توفر مجموعة من الضمانات المهمة.',
-        'المستفيدون: المنخرطون وأزواجهم وأبناؤهم.',
-        'كيفية الاستفادة والوثائق المطلوبة: التوجه مباشرة إلى مؤسسة التأمين المتعاقدة، مع الإدلاء ببطاقة الانخراط في FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'المنخرطون وأزواجهم وأبناؤهم.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'الكيفيات والوثائق المطلوبة', icon: 'fa-clipboard-check', body: 'التوجه مباشرة إلى مؤسسة التأمين المتعاقدة، مع الإدلاء ببطاقة الانخراط في FOS-Agri.' }] }],
       groups: [{ title: 'مؤسسات التأمين الشريكة', items: projetsAssurancesItemsFor('تحميل العرض', 'مزايا العرض', 'نصائح عملية') }] },
     { navIndex: 4, type: 'culturePartners', icon: 'fa-couch', badge: 'مؤسسات التأثيث', title: 'مؤسسات التأثيث',
       intro: [
         'أبرمت FOS-Agri اتفاقيات شراكة مع مؤسسات التأثيث، تخول لمنخرطيها نسب تخفيض مهمة على مشترياتهم.',
-        'المستفيدون: جميع منخرطي FOS-Agri.',
-        'كيفية الاستفادة والوثائق المطلوبة: التوجه مباشرة إلى مؤسسة التأثيث المتعاقدة، مع الإدلاء ببطاقة الانخراط في FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'جميع منخرطي FOS-Agri.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'الكيفيات والوثائق المطلوبة', icon: 'fa-clipboard-check', body: 'التوجه مباشرة إلى مؤسسة التأثيث المتعاقدة، مع الإدلاء ببطاقة الانخراط في FOS-Agri.' }] }],
       groups: [{ title: 'مؤسسات التأثيث الشريكة', items: projetsAmeublementItemsFor('تحميل العرض') }] },
     { navIndex: 5, type: 'culturePartners', icon: 'fa-route', badge: 'مؤسسات النقل', title: 'مؤسسات النقل',
       intro: [
         'أبرمت FOS-Agri اتفاقيتين مع المكتب الوطني للسكك الحديدية (ONCF) وشركة Supratours، لتمكين منخرطيها من الاستفادة من عروض تعريفية تفضيلية.',
         'يُمنح تخفيض بنسبة 30%، تتحمل FOS-Agri منه 15%، على تذاكر الدرجتين الأولى والثانية للقطارات فائقة السرعة (البراق)، وقطارات الخط العادي، وقطارات المكوك (باستثناء محور الدار البيضاء-الرباط-القنيطرة خلال ساعات الذروة)، وكذا العربات ذات الأسرة، وذلك رهن الحجز المسبق. كما يُطبَّق تخفيض بنسبة 30%، تتحمله FOS-Agri بالكامل، على حافلات Supratours على الصعيد الوطني.',
-        'المستفيدون: المنخرطون وأزواجهم وأبناؤهم الذين تتراوح أعمارهم بين 4 و21 سنة.',
-        'كيفية الاستفادة والوثائق المطلوبة: التوجه مباشرة إلى شركة النقل المتعاقدة، مع الإدلاء ببطاقة الانخراط في FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'المنخرطون وأزواجهم وأبناؤهم الذين تتراوح أعمارهم بين 4 و21 سنة.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'الكيفيات والوثائق المطلوبة', icon: 'fa-clipboard-check', body: 'التوجه مباشرة إلى شركة النقل المتعاقدة، مع الإدلاء ببطاقة الانخراط في FOS-Agri.' }] }],
       groups: [{ title: 'مؤسسات النقل الشريكة', items: projetsTransportItemsFor('تحميل العرض') }] }
   ],
   zgh: [
@@ -2005,23 +2005,23 @@ const projetsExtra = {
     { navIndex: 3, type: 'culturePartners', icon: 'fa-car-burst', badge: 'ⵜⴰⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵜⵓⵎⴱⵉⵍⵜ', title: 'ⵜⴰⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵜⵓⵎⴱⵉⵍⵜ',
       intro: [
         'ⵉ ⵓⵙⵎⵓⵜⵜⵉ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵙ ⵜⵏⴰⵎⵎⴰⵍⵜ ⵏ ⵜⵓⵎⴱⵉⵍⵜ ⵙ ⵜⵉⵡⵜⵜⴰⵙ ⵉⵎⵥⵍⴰⵢⵏ, ⵜⵙⴽⴰ FOS-Agri ⵉⵎⵙⴰⵡⴰⴹⵏ ⴷ MAMDA ⴷ SNTL.',
-        'ⵉⵎⵙⵜⴼⵉⴷⵏ: ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵜⵉⵔⴳⴰⵣⵉⵏ ⵏⵏⵙⵏ ⴷ ⵜⴰⵔⵡⴰ ⵏⵏⵙⵏ.',
-        'ⵜⴰⵎⴰⵎⴽⵜ ⴷ ⵉⵙⴻⵎⴹⴰⵍ: ⵙⵉⴷⵔ ⵖⵔ ⵜⵎⴳⵓⵔⵜ ⵏ ⵜⵏⴰⵎⵎⴰⵍⵜ ⵉⵣⴷⵉⵏ, ⵙ ⵜⴽⴰⵔⴹⴰ ⵏ ⵓⵎⵓⵏ ⴳ FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵜⵉⵔⴳⴰⵣⵉⵏ ⵏⵏⵙⵏ ⴷ ⵜⴰⵔⵡⴰ ⵏⵏⵙⵏ.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'ⵜⴰⴳⴳⵓⵔⵉ ⴷ ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵉⵍⴰⵇⵏ', icon: 'fa-clipboard-check', body: 'ⵙⵉⴷⵔ ⵖⵔ ⵜⵎⴳⵓⵔⵜ ⵏ ⵜⵏⴰⵎⵎⴰⵍⵜ ⵉⵣⴷⵉⵏ, ⵙ ⵜⴽⴰⵔⴹⴰ ⵏ ⵓⵎⵓⵏ ⴳ FOS-Agri.' }] }],
       groups: [{ title: 'ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵜⵏⴰⵎⵎⴰⵍⵜ ⵉⵣⴷⵉⵏ', items: projetsAssurancesItemsFor('ⵙⵉⴷⵔ ⴰⴼⵔⴰⵏ', 'ⵜⵉⵡⵜⵜⴰⵙ ⵏ ⵓⴼⵔⴰⵏ', 'ⵉⵡⵉⵙⵉⵏ') }] },
     { navIndex: 4, type: 'culturePartners', icon: 'fa-couch', badge: 'ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵓⵙⵎⵓⵜⵜⴳ', title: 'ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵓⵙⵎⵓⵜⵜⴳ',
       intro: [
         'ⵜⵙⴽⴰ FOS-Agri ⵉⵎⵙⴰⵡⴰⴹⵏ ⴷ ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵓⵙⵎⵓⵜⵜⴳ, ⵢⴰⴽⴼⵏ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵜⵉⵡⵜⵜⴰⵙ ⵉⵎⵥⵍⴰⵢⵏ.',
-        'ⵉⵎⵙⵜⴼⵉⴷⵏ: ⵎⵔⵔⴰ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ FOS-Agri.',
-        'ⵜⴰⵎⴰⵎⴽⵜ ⴷ ⵉⵙⴻⵎⴹⴰⵍ: ⵙⵉⴷⵔ ⵖⵔ ⵜⵎⴳⵓⵔⵜ ⵏ ⵓⵙⵎⵓⵜⵜⴳ ⵉⵣⴷⵉⵏ, ⵙ ⵜⴽⴰⵔⴹⴰ ⵏ ⵓⵎⵓⵏ ⴳ FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'ⵎⵔⵔⴰ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ FOS-Agri.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'ⵜⴰⴳⴳⵓⵔⵉ ⴷ ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵉⵍⴰⵇⵏ', icon: 'fa-clipboard-check', body: 'ⵙⵉⴷⵔ ⵖⵔ ⵜⵎⴳⵓⵔⵜ ⵏ ⵓⵙⵎⵓⵜⵜⴳ ⵉⵣⴷⵉⵏ, ⵙ ⵜⴽⴰⵔⴹⴰ ⵏ ⵓⵎⵓⵏ ⴳ FOS-Agri.' }] }],
       groups: [{ title: 'ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵓⵙⵎⵓⵜⵜⴳ ⵉⵣⴷⵉⵏ', items: projetsAmeublementItemsFor('ⵙⵉⴷⵔ ⴰⴼⵔⴰⵏ') }] },
     { navIndex: 5, type: 'culturePartners', icon: 'fa-route', badge: 'ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵓⵣⵣⵓⵖⵔ', title: 'ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵓⵣⵣⵓⵖⵔ',
       intro: [
         'ⵜⵙⴽⴰ FOS-Agri ⵙⵉⵏ ⵉⵎⵙⴰⵡⴰⴹⵏ ⴷ ONCF ⴷ Supratours, ⵉ ⵓⵙⵎⵓⵜⵜⵉ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵙ ⵜⵉⵡⵜⵜⴰⵙ ⵉⵎⵥⵍⴰⵢⵏ.',
-        'ⵉⵎⵙⵜⴼⵉⴷⵏ: ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵜⵉⵔⴳⴰⵣⵉⵏ ⵏⵏⵙⵏ ⴷ ⵜⴰⵔⵡⴰ ⵏⵏⵙⵏ ⵙⴳ 4 ⴰⵔ 21 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ.',
-        'ⵜⴰⵎⴰⵎⴽⵜ ⴷ ⵉⵙⴻⵎⴹⴰⵍ: ⵙⵉⴷⵔ ⵖⵔ ⵜⵎⴳⵓⵔⵜ ⵏ ⵓⵣⵣⵓⵖⵔ ⵉⵣⴷⵉⵏ, ⵙ ⵜⴽⴰⵔⴹⴰ ⵏ ⵓⵎⵓⵏ ⴳ FOS-Agri.'
       ],
+      beneficiaries: [{ number: '01', text: 'ⵉⵎⵏⵅⵔⴰⵟⵏ, ⵜⵉⵔⴳⴰⵣⵉⵏ ⵏⵏⵙⵏ ⴷ ⵜⴰⵔⵡⴰ ⵏⵏⵙⵏ ⵙⴳ 4 ⴰⵔ 21 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ.' }],
+      blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: 'ⵜⴰⴳⴳⵓⵔⵉ ⴷ ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵉⵍⴰⵇⵏ', icon: 'fa-clipboard-check', body: 'ⵙⵉⴷⵔ ⵖⵔ ⵜⵎⴳⵓⵔⵜ ⵏ ⵓⵣⵣⵓⵖⵔ ⵉⵣⴷⵉⵏ, ⵙ ⵜⴽⴰⵔⴹⴰ ⵏ ⵓⵎⵓⵏ ⴳ FOS-Agri.' }] }],
       groups: [{ title: 'ⵜⵉⵎⴳⵓⵔⵉⵡⵉⵏ ⵏ ⵓⵣⵣⵓⵖⵔ ⵉⵣⴷⵉⵏ', items: projetsTransportItemsFor('ⵙⵉⴷⵔ ⴰⴼⵔⴰⵏ') }] }
   ]
 };
