@@ -4233,6 +4233,26 @@ html[dir="rtl"] .service-layout {
     grid-template-columns: 1fr;
   }
 
+  /* Mobile : la carte du Maroc s'affiche d'abord, le détail de la région dessous.
+     `display: contents` sort les enfants de la colonne de gauche pour pouvoir
+     les ordonner ; les marges d'origine remplacent alors le `gap`. */
+  .map-layout {
+    row-gap: 0;
+  }
+
+  .map-layout > div:first-child {
+    display: contents;
+  }
+
+  .map-layout .map-stage {
+    order: 1;
+    margin-top: 1.5rem;
+  }
+
+  .map-layout .map-info-card {
+    order: 2;
+  }
+
   .floating-social {
     bottom: 1.1rem;
     right: 1.1rem;
