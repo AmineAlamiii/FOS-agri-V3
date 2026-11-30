@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useNavigate } from 'react-router-dom';
-import { quickSearch } from '@/features/search/searchEngine';
+import { getLoadedContentEntries, loadContentIndex, quickSearch } from '@/features/search/searchEngine';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { withoutNumberIsolation } from '@/lib/arabicNumbers';
 import { url } from '@/lib/paths';
@@ -12,6 +12,7 @@ export default function SearchModal({ t, index, isolateNumbers = true }) {
   const { lang } = useLanguage();
   const { searchOpen, setSearchOpen } = useLayout();
   const [query, setQuery] = useState('');
+  const [contentReady, setContentReady] = useState(false);
   const inputRef = useRef(null);
   const navigate = useNavigate();
 
@@ -28,6 +29,14 @@ export default function SearchModal({ t, index, isolateNumbers = true }) {
     };
   }, [searchOpen, setSearchOpen]);
 
+  // Index de contenu (prestations, documents, pages) : chargé à l'ouverture de la fenêtre.
+  useEffect(() => {
+    if (!searchOpen) return undefined;
+    let alive = true;
+    loadContentIndex().then(() => { if (alive) setContentReady(true); });
+    return () => { alive = false; };
+  }, [searchOpen]);
+
   const close = () => setSearchOpen(false);
   const submit = (event) => {
     event.preventDefault();
@@ -36,7 +45,7 @@ export default function SearchModal({ t, index, isolateNumbers = true }) {
     navigate(`/search${q ? `?q=${encodeURIComponent(q)}` : ''}`);
   };
 
-  const hits = quickSearch(query, lang, t, index);
+  const hits = quickSearch(query, lang, t, index, contentReady ? getLoadedContentEntries(lang) : []);
 
   const render = () => createPortal(
     <div id="site-search-modal" className="search-modal" role="dialog" aria-modal="true" aria-label={t('search') || 'Recherche'} hidden={!searchOpen}>

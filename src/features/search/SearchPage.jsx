@@ -4,8 +4,7 @@ import SecondaryLayout from '@/components/layout/SecondaryLayout';
 import PageHero from '@/components/ui/PageHero';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { url } from '@/lib/paths';
-import { normalize } from '@/lib/text';
-import { getNewsSearchEntries } from './searchEngine';
+import { getLoadedContentEntries, getLoadedPageSearchText, getNewsSearchEntries, loadContentIndex, searchEntries } from './searchEngine';
 import { SEARCH_INDEX, SEARCH_PAGE_KEYWORDS } from './searchIndex';
 import { searchPageLabels } from './searchPageLabels';
 
@@ -16,8 +15,16 @@ function SearchContent() {
   const navigate = useNavigate();
   const query = (searchParams.get('q') || '').trim();
   const [value, setValue] = useState(query);
+  const [contentReady, setContentReady] = useState(false);
 
   useEffect(() => setValue(query), [query]);
+
+  // Index de contenu (prestations, documents, pages) : chargé à l'ouverture de la page.
+  useEffect(() => {
+    let alive = true;
+    loadContentIndex().then(() => { if (alive) setContentReady(true); });
+    return () => { alive = false; };
+  }, []);
 
   const submit = (event) => {
     event.preventDefault();
@@ -25,11 +32,10 @@ function SearchContent() {
     navigate(`/search${q ? `?q=${encodeURIComponent(q)}` : ''}`);
   };
 
-  const q = normalize(query);
-  const entries = SEARCH_INDEX.concat(getNewsSearchEntries(lang));
-  const hits = q
-    ? entries.filter((entry) => normalize([entry.label || t(entry.key), entry.key, entry.url, entry.searchText || '', SEARCH_PAGE_KEYWORDS[entry.key] || ''].join(' ')).includes(q))
-    : [];
+  const entries = SEARCH_INDEX.concat(getNewsSearchEntries(lang), contentReady ? getLoadedContentEntries(lang) : []);
+  const results = query ? searchEntries(query, entries, t, SEARCH_PAGE_KEYWORDS, getLoadedPageSearchText()) : [];
+  const hits = results.map(({ entry, label }) => ({ ...entry, label }));
+  const q = query;
 
   return (
     <main>
