@@ -88,7 +88,10 @@ export const siteData = {
         subtitle: "Sélectionnez une région pour prendre connaissance de notre représentant"
       },
       region: {
-        contact: "Contacter la délégation"
+        contact: "Contacter la délégation",
+        relay: "Relais régional",
+        relayPending: "en cours de désignation",
+        relayCall: "Appeler le relais régional"
       },
       member: {
         memberTag: "Espace adhérent",
@@ -242,7 +245,10 @@ export const siteData = {
         subtitle: "اختر جهة للتعرف على ممثلنا"
       },
       region: {
-        contact: "اتصل بالمندوبية"
+        contact: "اتصل بالمندوبية",
+        relay: "المنسق الجهوي",
+        relayPending: "قيد التعيين",
+        relayCall: "الاتصال بالمنسق الجهوي"
       },
       member: {
         memberTag: "فضاء المنخرط",
@@ -396,7 +402,10 @@ export const siteData = {
         subtitle: "ⴼⵔⵏ ⵜⴰⵎⵏⴰⴹⵜ ⴰⴷ ⵜⵙⵙⵏⴷ ⴰⵎⵙⵏⴰⵡ ⵏⵏⵖ"
       },
       region: {
-        contact: "ⴰⵎⵢⴰⵡⴰⴹ ⴷ ⵜⵎⵏⵉⴹⵜ"
+        contact: "ⴰⵎⵢⴰⵡⴰⴹ ⴷ ⵜⵎⵏⵉⴹⵜ",
+        relay: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵜⵎⵏⴰⴹⵜ",
+        relayPending: "ⴳ ⵓⵙⵏⴼⵍ",
+        relayCall: "ⵖⵔ ⵉ ⵓⵎⵙⵏⴰⵡ ⵏ ⵜⵎⵏⴰⴹⵜ"
       },
       member: {
         memberTag: "ⴰⵙⴰⵢⵍⴰ ⵏ ⵓⵎⵣⵔⴰⵢ",
@@ -946,17 +955,17 @@ export const siteData = {
       fr: {
         name: "Casablanca-Settat",
         delegate: "Siège",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "الدار البيضاء - سطات",
         delegate: "المقر",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⴽⴰⵣⴰⴱⵍⴰⵏⴽⴰ-ⵙⵟⴰⵜ",
         delegate: "ⴰⵎⵇⵇⴰⵔ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -966,17 +975,17 @@ export const siteData = {
       fr: {
         name: "Marrakech-Safi",
         delegate: "Relais régional",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "مراكش - آسفي",
         delegate: "صلة جهوية",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⵎⵕⵕⴰⴽⵯⵛ-ⴰⵙⴼⵉ",
         delegate: "ⴰⵣⴷⵉ ⴰⵎⵏⴰⴹ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -986,17 +995,17 @@ export const siteData = {
       fr: {
         name: "Béni Mellal-Khénifra",
         delegate: "Présence territoriale",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "بني ملال - خنيفرة",
         delegate: "حضور ترابي",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⴱⵏⵉ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵔⴰ",
         delegate: "ⴰⵙⵉⵍⵉ ⴰⴽⴰⵍⴰⵏ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1006,17 +1015,17 @@ export const siteData = {
       fr: {
         name: "Rabat-Salé-Kénitra",
         delegate: "Relais du nord",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "الرباط - سلا - القنيطرة",
         delegate: "صلة الشمال",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⵕⵕⴱⴰⵟ-ⵙⵍⴰ-ⵇⵏⵉⵟⵕⴰ",
         delegate: "ⴰⵣⴷⵉ ⵏ ⵓⵏⴰⵎⵎⴰⵙ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1026,17 +1035,17 @@ export const siteData = {
       fr: {
         name: "Drâa-Tafilalet",
         delegate: "Relais de proximité",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "درعة - تافيلالت",
         delegate: "صلة القرب",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⴷⵔⴰⵄ-ⵜⴰⴼⵉⵍⴰⵍⵜ",
         delegate: "ⴰⵣⴷⵉ ⵏ ⵓⵣⴷⵉ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1046,17 +1055,17 @@ export const siteData = {
       fr: {
         name: "Fès-Meknès",
         delegate: "Relais de proximité",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "فاس - مكناس",
         delegate: "صلة القرب",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⴼⴰⵙ-ⵎⴽⵏⴰⵙ",
         delegate: "ⴰⵣⴷⵉ ⵏ ⵓⵣⴷⵉ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1066,17 +1075,17 @@ export const siteData = {
       fr: {
         name: "Souss-Massa",
         delegate: "Point d'écoute",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "سوس - ماسة",
         delegate: "فضاء استقبال",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⵙⵓⵙ-ⵎⴰⵙⵙⴰ",
         delegate: "ⴰⵎⴽⴰⵏ ⵏ ⵓⵙⵍⵍⵉ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1086,17 +1095,17 @@ export const siteData = {
       fr: {
         name: "Guelmim-Oued Noun",
         delegate: "Relais d'information",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "كلميم - واد نون",
         delegate: "صلة الاعلام",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⴳⵯⵍⵎⵉⵎ-ⵡⴰⴷ ⵏⵓⵏ",
         delegate: "ⴰⵣⴷⵉ ⵏ ⵓⵙⵉⵏⴼⵓ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1106,17 +1115,17 @@ export const siteData = {
       fr: {
         name: "Laâyoune-Sakia El Hamra",
         delegate: "Relais d'information",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "العيون - الساقية الحمراء",
         delegate: "صلة الاعلام",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⵍⵄⵢⵓⵏ-ⵙⴰⴽⵢⴰ ⵍⵃⵎⵔⴰ",
         delegate: "ⴰⵣⴷⵉ ⵏ ⵓⵙⵉⵏⴼⵓ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1126,17 +1135,17 @@ export const siteData = {
       fr: {
         name: "Tanger-Tétouan-Al Hoceïma",
         delegate: "Présence locale",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "طنجة - تطوان - الحسيمة",
         delegate: "حضور محلي",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⵟⵏⵊⴰ-ⵜⵉⵟⵡⴰⵏ-ⴰⵍ ⵃⵓⵙⵉⵎⴰ",
         delegate: "ⴰⵙⵉⵍⵉ ⴰⴷⴰⵖⴰⵔ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1146,17 +1155,17 @@ export const siteData = {
       fr: {
         name: "Dakhla-Oued Ed-Dahab",
         delegate: "Relais local",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "الداخلة - وادي الذهب",
         delegate: "صلة محلية",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⴷⴷⴰⵅⵍⴰ-ⵡⴰⴷⵉ ⴷⴷⴰⵀⴰⴱ",
         delegate: "ⴰⵣⴷⵉ ⴰⴷⴰⵖⴰⵔ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     },
     {
@@ -1166,17 +1175,17 @@ export const siteData = {
       fr: {
         name: "L'Oriental",
         delegate: "Antenne territoriale",
-        details: "Relais de proximité assurant le lien entre l'adhérent et la Fondation"
+        details: "Relais de proximité assurant le lien entre l'adhérent(e) et la Fondation"
       },
       ar: {
         name: "الشرق",
         delegate: "هوائي ترابي",
-        details: "صلة وصل للقرب تربط بين المنخرط والمؤسسة"
+        details: "صلة وصل للقرب تربط بين المنخرط(ة) والمؤسسة"
       },
       zgh: {
         name: "ⴰⵛⵛⵔⵇ",
         delegate: "ⴰⵙⵉⵍⵉ ⴰⴽⴰⵍⴰⵏ",
-        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
+        details: "ⴰⵎⵙⵏⴰⵡ ⵏ ⵓⵣⴷⵉ ⵉⵙⵙⵓⴷⵓⵏ ⴰⵎⵣⵔⴰⵢ/ⵜⴰⵎⵣⵔⴰⵢⵜ ⴷ ⵜⵙⴷⴰⵡⵉⵜ"
       }
     }
   ],

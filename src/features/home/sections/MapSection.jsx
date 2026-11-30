@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { siteData } from '@/data/siteData';
+import { getRelayByRegionName } from '@/data/regionalRelays';
 import { localizedEntry } from '@/i18n/useSiteT';
 import { url } from '@/lib/paths';
 import { MOROCCO_MAP_SVG } from '../data/moroccoMap';
@@ -71,6 +72,31 @@ function paintMap(mount, pathMap, centers, activeKey, hoverKey, lang) {
   });
 }
 
+/** Relais régional d'une région + téléphone cliquable (rien si la région est inconnue). */
+function RegionRelay({ relay, t }) {
+  if (!relay) return null;
+  return (
+    <p className="region-relay" style={{ marginTop: '0.6rem', fontSize: '0.92rem', lineHeight: 1.6 }}>
+      <span style={{ fontWeight: 700 }}>{t('region.relay')} : </span>
+      {relay.relay ? (
+        <>
+          <span>{relay.relay}</span>
+          <a
+            href={relay.phoneHref}
+            aria-label={t('region.relayCall')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginInlineStart: '0.5rem', color: 'inherit', textDecoration: 'none', fontWeight: 600, whiteSpace: 'nowrap' }}
+          >
+            <i className="fa-solid fa-phone" aria-hidden="true"></i>
+            <span>{relay.phone}</span>
+          </a>
+        </>
+      ) : (
+        <span>{t('region.relayPending')}</span>
+      )}
+    </p>
+  );
+}
+
 /** Présence nationale : carte interactive des régions + délégation. */
 export default function MapSection({ t, lang }) {
   const mountRef = useRef(null);
@@ -78,7 +104,9 @@ export default function MapSection({ t, lang }) {
   const centersRef = useRef(new Map());
   const [activeKey, setActiveKey] = useState(DEFAULT_REGION);
   const [hoverKey, setHoverKey] = useState(null);
-  const shown = localizedEntry(getRegion(hoverKey || activeKey), lang);
+  const currentRegion = getRegion(hoverKey || activeKey);
+  const shown = localizedEntry(currentRegion, lang);
+  const relay = getRelayByRegionName(currentRegion.fr?.name);
 
   // Préparation de la carte : association tracés → régions, événements.
   useEffect(() => {
@@ -118,6 +146,7 @@ export default function MapSection({ t, lang }) {
               <p id="region-title">{shown.name}</p>
             </div>
             <p id="region-text">{shown.details}</p>
+            <RegionRelay relay={relay} t={t} />
             <a href={url('contact.html')} className="btn btn-primary" style={{ marginTop: '1rem', width: '100%', borderRadius: '999px', fontSize: '0.95rem', padding: '0.75rem 1.5rem', textAlign: 'center', textDecoration: 'none', display: 'inline-block' }}>{t('region.contact')}</a>
           </div>
         </div>
@@ -131,6 +160,7 @@ export default function MapSection({ t, lang }) {
             <h3>{shown.name}</h3>
             <p className="region-subtitle">{shown.delegate}</p>
             <p>{shown.details}</p>
+            <RegionRelay relay={relay} t={t} />
           </article>
         </div>
       </div>
