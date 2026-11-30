@@ -1354,36 +1354,36 @@ const services = {
     fr: {
       title: "Services du quotidien",
       meta: "Restauration et transport du personnel",
-      summary: "La Fondation met à disposition des adhérents des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel.",
+      summary: "La Fondation met à disposition des adhérent(e)s des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel.",
       stats: [],
       chips: ["Restauration collective", "Transport du personnel"],
-      overview: "La Fondation met à disposition des adhérents des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel.",
+      overview: "La Fondation met à disposition des adhérent(e)s des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel.",
       highlights: ["Restauration collective.", "Transport du personnel."],
-      features: [["Restauration collective", "La Fondation met à disposition des adhérents des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel."], ["Transport du personnel", "Un service de transport collectif destiné à faciliter les déplacements quotidiens des adhérents vers leurs lieux de travail, tout en réduisant les contraintes de mobilité et les frais de transport, et en contribuant à l’amélioration de leurs conditions de vie professionnelle."]],
+      features: [["Restauration collective", "La Fondation met à disposition des adhérent(e)s des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel."], ["Transport du personnel", "Un service de transport collectif destiné à faciliter les déplacements quotidiens des adhérent(e)s vers leurs lieux de travail, tout en réduisant les contraintes de mobilité et les frais de transport, et en contribuant à l’amélioration de leurs conditions de vie professionnelle."]],
       partners: [],
       steps: []
     },
     ar: {
       title: "خدمات الحياة اليومية",
       meta: "الإطعام ونقل الموظفين",
-      summary: "تضع المؤسسة رهن إشارة المنخرطين خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين.",
+      summary: "تضع المؤسسة رهن إشارة المنخرطين والمنخرطات خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين.",
       stats: [],
       chips: ["الإطعام الجماعي", "نقل الموظفين"],
-      overview: "تضع المؤسسة رهن إشارة المنخرطين خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين.",
+      overview: "تضع المؤسسة رهن إشارة المنخرطين والمنخرطات خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين.",
       highlights: ["الإطعام الجماعي.", "نقل الموظفين."],
-      features: [["الإطعام الجماعي", "تضع المؤسسة رهن إشارة المنخرطين خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين."], ["نقل الموظفين", "خدمة للنقل الجماعي تهدف إلى تسهيل التنقلات اليومية للمنخرطين نحو أماكن عملهم، مع التقليص من إكراهات التنقل ومصاريفه، والمساهمة في تحسين ظروف حياتهم المهنية."]],
+      features: [["الإطعام الجماعي", "تضع المؤسسة رهن إشارة المنخرطين والمنخرطات خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين."], ["نقل الموظفين", "خدمة للنقل الجماعي تهدف إلى تسهيل التنقلات اليومية للمنخرطين والمنخرطات نحو أماكن عملهم، مع التقليص من إكراهات التنقل ومصاريفه، والمساهمة في تحسين ظروف حياتهم المهنية."]],
       partners: [],
       steps: []
     },
     zgh: {
       title: "ⵉⵎⴰⵍⴰⵙⵙⵏ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ",
       meta: "ⴰⵙⵓⵎⵎⵓ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ",
-      summary: "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ.",
+      summary: "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵜⵎⵏⵅⵔⴰⵟⵉⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ.",
       stats: [],
       chips: ["ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ", "ⴰⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ"],
-      overview: "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ.",
+      overview: "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵜⵎⵏⵅⵔⴰⵟⵉⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ.",
       highlights: ["ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ.", "ⴰⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ."],
-      features: [["ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ", "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ."], ["ⴰⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ", "ⵜⴰⵏⴼⵍⵉⵜ ⵏ ⵓⵙⵙⵉⵡⴹ ⴰⵎⵓⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⴰⵎⵓⵙⵙⵓ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵖⵔ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏⵏⵙⵏ, ⵙ ⵓⵙⵎⵥⵉ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⴷ ⵜⵉⵙⵉⵔⴰⴼ ⵏ ⵓⵎⵓⵙⵙⵓ, ⴷ ⵓⵙⵖⵓⴷⵓ ⵏ ⵜⵙⴰⴳⴰⵡⵉⵏ ⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ."]],
+      features: [["ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ", "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵜⵎⵏⵅⵔⴰⵟⵉⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ."], ["ⴰⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ", "ⵜⴰⵏⴼⵍⵉⵜ ⵏ ⵓⵙⵙⵉⵡⴹ ⴰⵎⵓⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⴰⵎⵓⵙⵙⵓ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵜⵎⵏⵅⵔⴰⵟⵉⵏ ⵖⵔ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏⵏⵙⵏ, ⵙ ⵓⵙⵎⵥⵉ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⴷ ⵜⵉⵙⵉⵔⴰⴼ ⵏ ⵓⵎⵓⵙⵙⵓ, ⴷ ⵓⵙⵖⵓⴷⵓ ⵏ ⵜⵙⴰⴳⴰⵡⵉⵏ ⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ."]],
       partners: [],
       steps: []
     }
@@ -2041,19 +2041,19 @@ const quotidienCenter = {
   fr: {
     icon: 'fa-circle-info',
     badge: "À propos", title: "À propos",
-    intro: "La Fondation met à disposition des adhérents des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel.",
+    intro: "La Fondation met à disposition des adhérent(e)s des services destinés à faciliter leur quotidien professionnel, notamment la restauration collective et le transport du personnel.",
     items: []
   },
   ar: {
     icon: 'fa-circle-info',
     badge: "حول الخدمة", title: "حول الخدمة",
-    intro: "تضع المؤسسة رهن إشارة المنخرطين خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين.",
+    intro: "تضع المؤسسة رهن إشارة المنخرطين والمنخرطات خدمات تهدف إلى تسهيل حياتهم المهنية اليومية، لا سيما الإطعام الجماعي ونقل الموظفين.",
     items: []
   },
   zgh: {
     icon: 'fa-circle-info',
     badge: "ⵅⴼ ⵜⵏⴼⵍⵉⵜ", title: "ⵅⴼ ⵜⵏⴼⵍⵉⵜ",
-    intro: "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ.",
+    intro: "ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⵙⵙⵓⴼⵓⵖ ⵉ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵜⵎⵏⵅⵔⴰⵟⵉⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ, ⵎⴰⵙ ⴷ ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ ⴷ ⵓⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ.",
     items: []
   }
 };
@@ -2069,7 +2069,7 @@ const quotidienExtra = {
       beneficiaries: [{ number: '01', text: 'Tous les adhérents de la FOS-Agri disposant de leur carte d’adhésion (nécessaire pour le pointage).' }],
       blocks: [{ icon: 'fa-location-dot', title: 'Restaurants disponibles', items: [{ title: 'Quatre sites à Rabat', bullets: ['Restaurant de la station Dbagh', 'Restaurant du club de l’Agriculture', 'Restaurant du siège de l’ONSSA', 'Restaurant du siège du ministère'] }] }] },
     { navIndex: 2, icon: 'fa-bus', badge: "Transport du personnel", title: "Transport du personnel",
-      intro: ["Un service de transport collectif destiné à faciliter les déplacements quotidiens des adhérents vers leurs lieux de travail, tout en réduisant les contraintes de mobilité et les frais de transport, et en contribuant à l’amélioration de leurs conditions de vie professionnelle."] }
+      intro: ["Un service de transport collectif destiné à faciliter les déplacements quotidiens des adhérent(e)s vers leurs lieux de travail, tout en réduisant les contraintes de mobilité et les frais de transport, et en contribuant à l’amélioration de leurs conditions de vie professionnelle."] }
   ],
   ar: [
     { navIndex: 1, icon: 'fa-utensils', badge: 'الإطعام الجماعي', title: 'الإطعام الجماعي',
@@ -2081,7 +2081,7 @@ const quotidienExtra = {
       beneficiaries: [{ number: '01', text: 'جميع منخرطي FOS-Agri الحاملين لبطاقة الانخراط (ضرورية لتسجيل الحضور).' }],
       blocks: [{ icon: 'fa-location-dot', title: 'المطاعم المتوفرة', items: [{ title: 'أربعة مواقع بالرباط', bullets: ['مطعم محطة الدباغ', 'مطعم نادي الفلاحة', 'مطعم مقر ONSSA', 'مطعم مقر الوزارة'] }] }] },
     { navIndex: 2, icon: 'fa-bus', badge: "نقل الموظفين", title: "نقل الموظفين",
-      intro: ["خدمة للنقل الجماعي تهدف إلى تسهيل التنقلات اليومية للمنخرطين نحو أماكن عملهم، مع التقليص من إكراهات التنقل ومصاريفه، والمساهمة في تحسين ظروف حياتهم المهنية."] }
+      intro: ["خدمة للنقل الجماعي تهدف إلى تسهيل التنقلات اليومية للمنخرطين والمنخرطات نحو أماكن عملهم، مع التقليص من إكراهات التنقل ومصاريفه، والمساهمة في تحسين ظروف حياتهم المهنية."] }
   ],
   zgh: [
     { navIndex: 1, icon: 'fa-utensils', badge: 'ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ', title: 'ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ',
@@ -2093,7 +2093,7 @@ const quotidienExtra = {
       beneficiaries: [{ number: '01', text: 'ⵎⵔⵔⴰ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ FOS-Agri ⵢⵓⵙⵏⵉⵏ ⵜⴰⴽⴰⵔⴹⴰ ⵏ ⵓⵎⵓⵏ.' }],
       blocks: [{ icon: 'fa-location-dot', title: 'ⵉⵎⴰⵜⵜⴰⵢⵏ ⵢⵍⵍⴰⵏ', items: [{ title: 'ⴽⴽⵓⵥ ⵉⴷⵖⴰⵔⵏ ⴳ ⵕⵕⴱⴰⵟ', bullets: ['ⴰⵙⵓⵎⵎⵓⵜ ⵏ ⵜⵙⵜⴰⵙⵢⵓⵏ ⵏ ⴷⴱⴰⵖ', 'ⴰⵙⵓⵎⵎⵓⵜ ⵏ ⴽⵍⵓⴱ ⵏ ⵜⴼⵍⴰⵃⵜ', 'ⴰⵙⵓⵎⵎⵓⵜ ⵏ ⵓⵙⵉⵔⴰ ⵏ ONSSA', 'ⴰⵙⵓⵎⵎⵓⵜ ⵏ ⵓⵙⵉⵔⴰ ⵏ ⵜⵎⴰⵡⴰⵙⵜ'] }] }] },
     { navIndex: 2, icon: 'fa-bus', badge: "ⴰⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ", title: "ⴰⵙⵙⵉⵡⴹ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ",
-      intro: ["ⵜⴰⵏⴼⵍⵉⵜ ⵏ ⵓⵙⵙⵉⵡⴹ ⴰⵎⵓⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⴰⵎⵓⵙⵙⵓ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵖⵔ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏⵏⵙⵏ, ⵙ ⵓⵙⵎⵥⵉ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⴷ ⵜⵉⵙⵉⵔⴰⴼ ⵏ ⵓⵎⵓⵙⵙⵓ, ⴷ ⵓⵙⵖⵓⴷⵓ ⵏ ⵜⵙⴰⴳⴰⵡⵉⵏ ⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ."] }
+      intro: ["ⵜⴰⵏⴼⵍⵉⵜ ⵏ ⵓⵙⵙⵉⵡⴹ ⴰⵎⵓⵏ ⵉⵜⵜⵙⵙⴰⵀⴰⵍⵏ ⴰⵎⵓⵙⵙⵓ ⵏ ⵓⵙⵙ ⵙ ⵡⴰⵙⵙ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ ⴷ ⵜⵎⵏⵅⵔⴰⵟⵉⵏ ⵖⵔ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏⵏⵙⵏ, ⵙ ⵓⵙⵎⵥⵉ ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⴷ ⵜⵉⵙⵉⵔⴰⴼ ⵏ ⵓⵎⵓⵙⵙⵓ, ⴷ ⵓⵙⵖⵓⴷⵓ ⵏ ⵜⵙⴰⴳⴰⵡⵉⵏ ⵏ ⵜⵓⴷⵔⵜ ⵏⵏⵙⵏ ⵏ ⵜⵡⵓⵔⵉ."] }
   ]
 };
 

@@ -23,9 +23,9 @@ export const ADHESION_SECTIONS = [
     heroIcon: 'fa-hand-holding-heart',
     image: 'assets/images/adhesion-adherents-beneficiaires.png',
     title: {
-      fr: 'Nos adhérents',
-      ar: 'منخرطونا',
-      zgh: 'ⵉⵎⵓⵏⵏ ⵏⵏⵖ'
+      fr: 'Nos adhérent(e)s',
+      ar: 'منخرطونا ومنخرطاتنا',
+      zgh: 'ⵉⵎⵓⵏⵏ ⴷ ⵜⵎⵓⵏⵉⵏ ⵏⵏⵖ'
     },
     eyebrow: {
       fr: 'Adhérent(e)s',
