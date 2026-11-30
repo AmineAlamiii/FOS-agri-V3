@@ -8,7 +8,7 @@ export const organisationI18n = {
     'breadcrumb.organization': 'Notre organisation',
 
     'hero.kicker': 'Gouvernance & organisation',
-    'hero.lead': "Découvrez la structure de la Fondation FOS-Agri : présidence, secrétariat général, directions opérationnelles et services dédiés à nos adhérents.",
+    'hero.lead': "Découvrez la structure de la Fondation FOS-Agri : présidence, secrétariat général, directions opérationnelles et services dédiés à nos adhérents.",
 
     'sections.chart.tag': 'Organigramme',
     'sections.chart.title': 'Notre organisation',

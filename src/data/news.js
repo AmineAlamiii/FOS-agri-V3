@@ -29,7 +29,7 @@ export const news = (function () {
       image: `assets/news/2026/images/${id}-cover.${coverExtension}`,
       attachments: attachmentExtensions.map((extension, index) => ({
         type: extension === "pdf" ? "pdf" : "image",
-        path: `assets/news/2026/${extension === "pdf" ? "documents" : "images"}/${id}-${extension === "pdf" ? "document" : "attachment"}-${index + 1}.${extension}`,
+        path: `assets/news/2026/${extension === "pdf" ? "documents" : "images"}/${id}-${extension === "pdf" ? "document" : "attachment"}-${index + 1}.${extension}`,
         preview: extension === "pdf" ? `assets/news/2026/previews/${id}-document-${index + 1}.jpg` : null
       })),
       fr: localized(translations.fr[0], translations.fr[1], labels.fr),
@@ -45,7 +45,7 @@ export const news = (function () {
       zgh: ["ⴰⵙⵙⵓⵜⵔ ⵏ ⵓⵣⵎⵎⴻⵎ ⴳ ⵄⵓⵎⵔⴰ 2026", "ⵜⴰⵎⵙⵙⵓⵔⵜ ⵜⵙⵙⵏⵜⵉ ⴰⵣⵎⵎⴻⵎ ⴳ ⵜⵉⵙ 8 ⵏ ⵄⵓⵎⵔⴰ, ⵙⴳ 9 ⴰⵔ 21 ⵏⵉⵖ 22 ⵏ ⵏⵓⵡⴰⵏⴱⵉⵔ 2026. ⵉⵎⵏⵖⵔⴰⴹⵏ ⴰⴷ ⵥⵕⵏ ⵜⵉⵡⵙⵉⵡⵉⵏ ⴷ ⵙⵙⵓⵜⵔⵏ ⴳ ⵓⵎⴽⴰⵏ ⵏⵏⵙⵏ."]
     }),
     entry(349, "madinat-bades-al-hoceima", "17 Août 2026", "png", "housing", ["pdf"], {
-      fr: ["Commercialisation de la nouvelle tranche « Madinat Bades » à Al Hoceïma", "Dans le cadre du partenariat avec CGI, une nouvelle tranche d’appartements F3 à F5 est commercialisée à Madinat Bades, avec une remise exceptionnelle de 5 % pour les adhérents. Contacts : 06 64 38 22 01 et 080 100 28 28."],
+      fr: ["Commercialisation de la nouvelle tranche « Madinat Bades » à Al Hoceïma", "Dans le cadre du partenariat avec CGI, une nouvelle tranche d’appartements F3 à F5 est commercialisée à Madinat Bades, avec une remise exceptionnelle de 5 % pour les adhérents. Contacts : 06 64 38 22 01 et 080 100 28 28."],
       ar: ["تسويق الشطر السكني الجديد «مدينة بادس» بالحسيمة", "في إطار الشراكة مع CGI، انطلق تسويق شطر جديد من شقق F3 إلى F5 بمشروع مدينة بادس، مع تخفيض استثنائي بنسبة 5% لفائدة المنخرطين. للمعلومات: 06 64 38 22 01 و080 100 28 28."],
       zgh: ["ⴰⵙⵙⵏⵣⵉ ⵏ ⵓⵎⵓⵔ ⴰⵎⴰⵢⵏⵓ «Madinat Bades» ⴳ Al Hoceïma", "ⴳ ⵜⵎⵙⴷⵓⴽⴽⴰⵍ ⴷ CGI, ⵜⵜⵓⵙⵙⵏⵣⴰⵏ ⵉⴳⵔⴰⵡⵏ F3 ⴰⵔ F5 ⵙ ⵜⵖⴼⵉⴹⵜ ⵏ 5% ⵉ ⵉⵎⵏⵖⵔⴰⴹⵏ. ⵉⵙⴰⵍⵏ: 06 64 38 22 01 ⴷ 080 100 28 28."]
     }),
@@ -75,7 +75,7 @@ export const news = (function () {
       zgh: ["ⵜⴰⵡⵙⴰ ⵏ ⵓⵙⴳⴳⵯⴰⵙ ⴰⵙⴽⴰⵙ 2026-2027", "ⵜⵙⵙⵏⵜⵉ ⵜⵎⵙⵙⵓⵔⵜ ⴰⵣⵎⵎⴻⵎ ⵉ ⵜⴰⵡⵙⴰ ⵏ ⵓⵙⴽⴰⵙ 2026-2027. ⵜⵉⵍⴰⵡⵜ ⴷ ⵜⵎⵙⵙⵉⵔⵜ ⵍⵍⴰⵏⵜ ⴳ ⵜⴱⵔⴰⵜ ⵉⴷⴷⴰⵏ."]
     }),
     entry(343, "actualites-whatsapp-adherents", "22 Juillet 2026", "jpg", "administrative", ["jpg"], {
-      fr: ["Avis important : recevoir les actualités de la Fondation sur WhatsApp", "La Fondation informe ses adhérents des modalités d’activation permettant de recevoir ses dernières actualités et annonces directement via WhatsApp. Consultez l’affiche officielle ci-dessous."],
+      fr: ["Avis important : recevoir les actualités de la Fondation sur WhatsApp", "La Fondation informe ses adhérents des modalités d’activation permettant de recevoir ses dernières actualités et annonces directement via WhatsApp. Consultez l’affiche officielle ci-dessous."],
       ar: ["إشعار هام إلى المنخرطين بخصوص التوصل بمستجدات المؤسسة عبر واتساب", "تخبر المؤسسة منخرطيها بطريقة تفعيل خدمة التوصل بآخر المستجدات والإعلانات مباشرة عبر واتساب. يرجى الاطلاع على الملصق الرسمي أسفله."],
       zgh: ["ⴰⵍⵖⵓ ⵉⵎⵇⵇⵓⵔⵏ: ⵉⵙⴰⵍⵏ ⵏ ⵜⵎⵙⵙⵓⵔⵜ ⴳ WhatsApp", "ⵜⵙⵙⵏ ⵜⵎⵙⵙⵓⵔⵜ ⵉⵎⵏⵖⵔⴰⴹⵏ ⵎⴰⵎⴽ ⴰⴷ ⵙⵙⵔⵎⴷⵏ ⴰⵙⴰⵍ ⵏ ⵓⵔⵎⴰⵙ ⵏ ⵉⵙⴰⵍⵏ ⴳ WhatsApp. ⵥⵕ ⵜⴰⴼⵔⴰⵜ ⵜⵓⵏⵚⵉⴱⵜ."]
     }),
@@ -105,12 +105,12 @@ export const news = (function () {
       zgh: ["ⵜⴰⵎⵙⴰⵙⴰ ⴷ SMILE ART ⴳ Rabat", "SMILE ART ⵉⵜⵜⴼⴽⴰ ⵜⵉⵖⴼⵉⴹⵉⵏ ⵉ ⵉⵎⵏⵖⵔⴰⴹⵏ ⴷ ⵜⵡⴰⵛⵓⵍⵉⵏ ⵏⵏⵙⵏ. ⵜⴱⵔⴰⵜ ⴷ ⵜⴼⵔⴰⵜ ⵏ ⵉⵙⵡⵉⵔⵏ ⵍⵍⴰⵏⵜ ⴷⴷⴰⵡ."]
     }),
     entry(337, "sejour-culturel-rabat-logistique-2026", "03 Juillet 2026", "jpg", "leisure", ["pdf", "pdf", "pdf", "pdf"], {
-      fr: ["Séjour culturel et récréatif à Rabat : dispositions logistiques", "Le programme, les modalités d’organisation, la liste des participants et le trousseau du séjour culturel et récréatif 2026 à Rabat sont publiés dans les documents joints."],
+      fr: ["Séjour culturel et récréatif à Rabat : dispositions logistiques", "Le programme, les modalités d’organisation, la liste des participants et le trousseau du séjour culturel et récréatif 2026 à Rabat sont publiés dans les documents joints."],
       ar: ["الإقامة الثقافية والترفيهية بالرباط: الترتيبات اللوجستيكية", "تنشر المؤسسة برنامج الإقامة الثقافية والترفيهية بالرباط برسم 2026، وترتيبات التنظيم ولائحة المشاركين واللوازم المطلوبة ضمن الوثائق المرفقة."],
       zgh: ["ⴰⵙⵔⴼ ⴰⴷⵍⵙⴰⵏ ⴷ ⵓⵔⴰⵔ ⴳ Rabat: ⵜⵉⵙⵖⵓⵏⵉⵏ", "ⴰⵙⵏⴰⵎⴰⵍ, ⵜⵉⵙⵖⵓⵏⵉⵏ, ⵜⴰⵍⴳⴰⵎⵜ ⵏ ⵉⵎⴷⵔⴰⵡⵏ ⴷ ⵉⵎⴰⵙⵙⵏ ⵏ ⵓⵙⵔⴼ 2026 ⴳ Rabat ⵍⵍⴰⵏ ⴳ ⵉⵙⵎⵍⵏ ⵉⴷⴷⴰⵏ."]
     }),
     entry(336, "colonie-vacances-agadir-logistique-2026", "19 Juin 2026", "jpg", "leisure", ["pdf", "pdf", "pdf", "pdf"], {
-      fr: ["Colonie de vacances 2026 à Agadir : dispositions logistiques", "Le programme du séjour, les modalités d’organisation, la liste des bénéficiaires et le trousseau de la colonie de vacances 2026 à Agadir sont disponibles dans les documents joints."],
+      fr: ["Colonie de vacances 2026 à Agadir : dispositions logistiques", "Le programme du séjour, les modalités d’organisation, la liste des bénéficiaires et le trousseau de la colonie de vacances 2026 à Agadir sont disponibles dans les documents joints."],
       ar: ["المخيم الصيفي 2026 بأكادير: الترتيبات اللوجستيكية", "تتوفر ضمن الوثائق المرفقة تفاصيل برنامج المخيم الصيفي 2026 بأكادير، وكيفية التنظيم، ولائحة المستفيدين، واللوازم المطلوبة."],
       zgh: ["ⴰⵎⵅⵉⵎ 2026 ⴳ Agadir: ⵜⵉⵙⵖⵓⵏⵉⵏ", "ⴰⵙⵏⴰⵎⴰⵍ, ⵜⵉⵙⵖⵓⵏⵉⵏ, ⵜⴰⵍⴳⴰⵎⵜ ⵏ ⵉⵎⵙⵜⴼⵉⴷⵏ ⴷ ⵉⵎⴰⵙⵙⵏ ⵏ ⵓⵎⵅⵉⵎ 2026 ⴳ Agadir ⵍⵍⴰⵏ ⴳ ⵉⵙⵎⵍⵏ."]
     }),
@@ -135,7 +135,7 @@ export const news = (function () {
       zgh: ["ⴰⵙⵔⴼ ⴰⴷⵍⵙⴰⵏ ⴷ ⵓⵔⴰⵔ ⴳ Rabat", "ⵉⵎⴰⵡⵍⴰⵏ ⵏ ⵜⴰⵔⵡⴰ ⵉⵜⵜⵓⵙⵜⴰⵢⵏ ⴰⴷ ⵙⵔⵙⵏ ⵉⵙⵎⵍⵏ ⴳ ⵓⵎⴽⴰⵏ ⵏⵏⵙⵏ ⴷⴰⵜ 15 ⵢⵓⵏⵢⵓ 2026 ⴳ 16:00. ⵜⴱⵔⴰⵜ ⵜⵙⵙⵏ ⴰⵎⵙⵉⴷ ⴷ ⵜⵉⵡⵙⵉⵡⵉⵏ."]
     }),
     entry(331, "colonie-vacances-finalisation-2026", "26 Mai 2026", "jpg", "leisure", ["pdf", "pdf", "pdf", "pdf", "pdf"], {
-      fr: ["Colonie de vacances 2026 : finalisation des démarches", "Les listes des enfants bénéficiaires sont publiées. Les adhérents concernés sont invités à finaliser l’inscription conformément aux indications de la note et aux listes jointes."],
+      fr: ["Colonie de vacances 2026 : finalisation des démarches", "Les listes des enfants bénéficiaires sont publiées. Les adhérents concernés sont invités à finaliser l’inscription conformément aux indications de la note et aux listes jointes."],
       ar: ["المخيم الصيفي 2026: استكمال إجراءات الاستفادة", "تم نشر لوائح الأطفال المستفيدين، ويُدعى المنخرطون المعنيون إلى استكمال إجراءات التسجيل وفق التفاصيل الواردة بالمذكرة واللوائح المرفقة."],
       zgh: ["ⴰⵎⵅⵉⵎ 2026: ⴰⵙⵎⴷ ⵏ ⵜⵎⵙⵙⵉⵔⵜ", "ⵜⵜⵓⵙⵙⵓⴼⵖⵏⵜ ⵜⵍⴳⴰⵎⵉⵏ ⵏ ⵜⴰⵔⵡⴰ ⵉⵎⵙⵜⴼⵉⴷⵏ. ⵉⵎⵏⵖⵔⴰⴹⵏ ⴰⴷ ⵙⵎⴷⵏ ⴰⵣⵎⵎⴻⵎ ⵙ ⵜⴱⵔⴰⵜ ⴷ ⵜⵍⴳⴰⵎⵉⵏ."]
     }),
@@ -200,17 +200,17 @@ export const news = (function () {
       zgh: ["ⵜⴰⵎⵙⴰⵙⴰ ⴷ German Syrien Dental Clinic ⴳ Rabat", "German Syrien Dental Clinic ⴳ Rabat ⵜⵜⴼⴽⴰ ⵜⵉⵖⴼⵉⴹⵉⵏ ⵉ ⵉⵎⵏⵖⵔⴰⴹⵏ ⵏ FOS-Agri ⴷ ⵜⵡⴰⵛⵓⵍⵉⵏ ⵏⵏⵙⵏ."]
     }),
     entry(318, "wafa-immobilier-taux-credits-2026", "19 Mars 2026", "png", "housing", ["pdf"], {
-      fr: ["Wafa Immobilier : baisse des taux des crédits immobiliers", "Wafa Immobilier annonce une nouvelle grille tarifaire avec des taux de crédits immobiliers revus à la baisse. Consultez la fiche détaillée."],
+      fr: ["Wafa Immobilier : baisse des taux des crédits immobiliers", "Wafa Immobilier annonce une nouvelle grille tarifaire avec des taux de crédits immobiliers revus à la baisse. Consultez la fiche détaillée."],
       ar: ["وفا العقارية: تخفيض نسب قروض السكن", "تعلن وفا العقارية عن شبكة أسعار جديدة تتضمن خفض نسب قروض السكن. يرجى الاطلاع على البطاقة التفصيلية."],
       zgh: ["Wafa Immobilier: ⴰⴷⵔⵓⵙ ⵏ ⵜⵉⵎⴷⵉ ⵏ ⵉⵙⵔⵙⵏ ⵏ ⵓⵣⴷⵓⵖ", "Wafa Immobilier ⵜⵙⵙⵏ ⵜⴰⴼⵔⴰⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵙ ⵜⵉⵎⴷⵉ ⵉⴷⵔⵓⵙⵏ ⵏ ⵉⵙⵔⵙⵏ ⵏ ⵓⵣⴷⵓⵖ. ⵥⵕ ⵜⴰⴼⵔⴰⵜ."]
     }),
     entry(317, "banque-populaire-credits-immobiliers-2026", "19 Mars 2026", "png", "housing", ["pdf"], {
-      fr: ["Banque Populaire : nouvelle grille des crédits immobiliers", "La Banque Populaire propose une nouvelle tarification à la baisse des taux de crédits immobiliers. Les conditions détaillées figurent dans la fiche jointe."],
+      fr: ["Banque Populaire : nouvelle grille des crédits immobiliers", "La Banque Populaire propose une nouvelle tarification à la baisse des taux de crédits immobiliers. Les conditions détaillées figurent dans la fiche jointe."],
       ar: ["البنك الشعبي: شبكة جديدة لقروض السكن", "يقترح البنك الشعبي تسعيرة جديدة تتضمن خفض نسب قروض السكن. وترد الشروط التفصيلية في البطاقة المرفقة."],
       zgh: ["Banque Populaire: ⵜⴰⴼⵔⴰⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵏ ⵉⵙⵔⵙⵏ ⵏ ⵓⵣⴷⵓⵖ", "Banque Populaire ⵉⵜⵜⴼⴽⴰ ⵜⵉⵎⴷⵉ ⵉⴷⵔⵓⵙⵏ ⵉ ⵉⵙⵔⵙⵏ ⵏ ⵓⵣⴷⵓⵖ. ⵜⵉⵍⴰⵡⵜ ⵍⵍⴰⵏⵜ ⴳ ⵜⴼⵔⴰⵜ."]
     }),
     entry(316, "banque-populaire-credits-consommation-2026", "19 Mars 2026", "png", "finance", ["pdf"], {
-      fr: ["Banque Populaire : nouvelle grille des crédits à la consommation", "La Banque Populaire propose une nouvelle tarification à la baisse des taux de crédits à la consommation. Les conditions détaillées figurent dans la fiche jointe."],
+      fr: ["Banque Populaire : nouvelle grille des crédits à la consommation", "La Banque Populaire propose une nouvelle tarification à la baisse des taux de crédits à la consommation. Les conditions détaillées figurent dans la fiche jointe."],
       ar: ["البنك الشعبي: شبكة جديدة لقروض الاستهلاك", "يقترح البنك الشعبي تسعيرة جديدة تتضمن خفض نسب قروض الاستهلاك. وترد الشروط التفصيلية في البطاقة المرفقة."],
       zgh: ["Banque Populaire: ⵜⴰⴼⵔⴰⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵏ ⵉⵙⵔⵙⵏ ⵏ ⵓⵙⵎⵔⵙ", "Banque Populaire ⵉⵜⵜⴼⴽⴰ ⵜⵉⵎⴷⵉ ⵉⴷⵔⵓⵙⵏ ⵉ ⵉⵙⵔⵙⵏ ⵏ ⵓⵙⵎⵔⵙ. ⵜⵉⵍⴰⵡⵜ ⵍⵍⴰⵏⵜ ⴳ ⵜⴼⵔⴰⵜ."]
     }),
@@ -225,7 +225,7 @@ export const news = (function () {
       zgh: ["ⴰⵙⵔⵔⴰⵃ ⵏ ⵜⵎⵙⴰⵙⴰ ⴷ Markoub.ma", "ⵜⵙⵙⵏ ⵜⵎⵙⵙⵓⵔⵜ ⵉⵎⵏⵖⵔⴰⴹⵏ ⵙ ⵓⵙⵔⵔⴰⵃ ⵏ ⵜⵎⵙⴰⵙⴰ ⴷ Markoub.ma. ⵉⵙⴰⵍⵏ ⵍⵍⴰⵏ ⴳ ⵜⴱⵔⴰⵜ."]
     }),
     entry(313, "bank-assafa-mourabaha-sakane-2026", "09 Mars 2026", "jpg", "housing", ["pdf"], {
-      fr: ["BANK ASSAFA : nouvelle grille Mourabaha Sakane", "BANK ASSAFA révise à la baisse les taux appliqués aux financements immobiliers Mourabaha Sakane. Consultez la fiche détaillée pour connaître les nouvelles conditions."],
+      fr: ["BANK ASSAFA : nouvelle grille Mourabaha Sakane", "BANK ASSAFA révise à la baisse les taux appliqués aux financements immobiliers Mourabaha Sakane. Consultez la fiche détaillée pour connaître les nouvelles conditions."],
       ar: ["بنك الصفاء: شبكة جديدة لمرابحة السكن", "يراجع بنك الصفاء نحو الانخفاض النسب المطبقة على تمويلات مرابحة السكن. يرجى الاطلاع على البطاقة التفصيلية لمعرفة الشروط الجديدة."],
       zgh: ["BANK ASSAFA: ⵜⴰⴼⵔⴰⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵏ Mourabaha Sakane", "BANK ASSAFA ⵉⵙⵏⴼⵍ ⵜⵉⵎⴷⵉ ⵏ Mourabaha Sakane ⵙ ⵓⴷⵔⵓⵙ. ⵥⵕ ⵜⴰⴼⵔⴰⵜ ⵉ ⵜⵉⵍⴰⵡⵜ ⵜⵉⵎⴰⵢⵏⵓⵜ."]
     }),
@@ -260,17 +260,17 @@ export const news = (function () {
       zgh: ["ⴰⵙⵔⴼ ⴰⵎⵙⵙⴰⵡⴰⴹ, ⴰⴷⵍⵙⴰⵏ ⴷ ⵓⵙⴳⵎⵉ ⴳ London – 2026", "ⴰⵙⵔⴼ ⴳ London ⵙⴳ 11 ⴰⵔ 18 ⵖⵓⵛⵜ 2026 ⵉ ⵜⴰⵔⵡⴰ ⵏ 16 ⴰⵔ 18 ⵓⵙⴳⴳⵯⴰⵙ, ⴳ ⵜⵎⵙⴷⵓⴽⴽⴰⵍ ⴷ ⵜⴰⵊⴰⵏⵙⵜ. ⵜⴱⵔⴰⵜ ⵜⵙⵙⵏ ⴰⵙⵏⴰⵎⴰⵍ ⴷ ⵓⵣⵎⵎⴻⵎ."]
     }),
     entry(306, "al-barid-bank-offre-avril-2026", "05 Février 2026", "jpg", "finance", ["pdf"], {
-      fr: ["AL BARID BANK : offre promotionnelle jusqu’au 15 avril 2026", "AL BARID BANK propose aux adhérents actifs et retraités une offre promotionnelle sur le crédit à la consommation, valable jusqu’au 15 avril 2026. La fiche jointe détaille les conditions."],
+      fr: ["AL BARID BANK : offre promotionnelle jusqu’au 15 avril 2026", "AL BARID BANK propose aux adhérents actifs et retraités une offre promotionnelle sur le crédit à la consommation, valable jusqu’au 15 avril 2026. La fiche jointe détaille les conditions."],
       ar: ["البريد بنك: عرض ترويجي إلى غاية 15 أبريل 2026", "يقدم البريد بنك للمنخرطين العاملين والمتقاعدين عرضاً ترويجياً لقروض الاستهلاك صالحاً إلى غاية 15 أبريل 2026. وتوضح البطاقة المرفقة الشروط."],
       zgh: ["AL BARID BANK: ⵜⴰⵡⵙⴰ ⵏ ⵓⵙⵙⵏⵣⵉ ⴰⵔ 15 ⵉⴱⵔⵉⵔ 2026", "AL BARID BANK ⵉⵜⵜⴼⴽⴰ ⵜⴰⵡⵙⴰ ⵏ ⵉⵙⵔⵙⵏ ⵏ ⵓⵙⵎⵔⵙ ⵉ ⵉⵎⵏⵖⵔⴰⴹⵏ ⴰⵔ 15 ⵉⴱⵔⵉⵔ 2026. ⵜⴰⴼⵔⴰⵜ ⵜⵙⵙⵏ ⵜⵉⵍⴰⵡⵜ."]
     }),
     entry(305, "cgi-the-park-iii-casa-anfa", "04 Février 2026", "png", "housing", [], {
-      fr: ["Commercialisation de « The Park III – Casa Anfa »", "CGI lance une nouvelle tranche résidentielle à Casa Anfa avec une remise exceptionnelle de 5 % pour les adhérents. Contact : 06 64 38 22 01 ou 080 100 28 28, et création d’un compte client conventionné sur cgi.ma."],
+      fr: ["Commercialisation de « The Park III – Casa Anfa »", "CGI lance une nouvelle tranche résidentielle à Casa Anfa avec une remise exceptionnelle de 5 % pour les adhérents. Contact : 06 64 38 22 01 ou 080 100 28 28, et création d’un compte client conventionné sur cgi.ma."],
       ar: ["تسويق الشطر السكني «The Park III – Casa Anfa»", "تطلق CGI شطراً سكنياً جديداً بكازا أنفا مع تخفيض استثنائي بنسبة 5% للمنخرطين. للمعلومات: 06 64 38 22 01 أو 080 100 28 28، وإنشاء حساب زبون متعاقد على cgi.ma."],
       zgh: ["ⴰⵙⵙⵏⵣⵉ ⵏ «The Park III – Casa Anfa»", "CGI ⵜⵙⵙⵏⵜⵉ ⴰⵎⵓⵔ ⴰⵎⴰⵢⵏⵓ ⴳ Casa Anfa ⵙ ⵜⵖⴼⵉⴹⵜ ⵏ 5% ⵉ ⵉⵎⵏⵖⵔⴰⴹⵏ. ⵉⵙⴰⵍⵏ: 06 64 38 22 01 ⵏⵉⵖ 080 100 28 28, ⴷ ⵓⵎⵉⴹⴰⵏ ⴳ cgi.ma."]
     }),
     entry(304, "banque-populaire-prolongation-offre-janvier-2026", "09 Janvier 2026", "png", "finance", ["pdf"], {
-      fr: ["Banque Populaire : prolongation de l’offre jusqu’à fin janvier 2026", "La Banque Populaire prolonge son offre promotionnelle jusqu’à la fin de janvier 2026. L’offre comprend plusieurs services et prestations dont le détail figure dans le document joint."],
+      fr: ["Banque Populaire : prolongation de l’offre jusqu’à fin janvier 2026", "La Banque Populaire prolonge son offre promotionnelle jusqu’à la fin de janvier 2026. L’offre comprend plusieurs services et prestations dont le détail figure dans le document joint."],
       ar: ["البنك الشعبي: تمديد العرض الترويجي إلى نهاية يناير 2026", "يمدد البنك الشعبي عرضه الترويجي إلى نهاية يناير 2026. ويشمل العرض مجموعة من الخدمات والامتيازات المفصلة في الوثيقة المرفقة."],
       zgh: ["Banque Populaire: ⴰⵙⵎⵖⵔ ⵏ ⵜⴰⵡⵙⴰ ⴰⵔ ⵜⴰⴳⴳⴰⵔⵜ ⵏ ⵉⵏⵏⴰⵢⵔ 2026", "Banque Populaire ⵉⵙⵎⵖⵔ ⵜⴰⵡⵙⴰ ⴰⵔ ⵜⴰⴳⴳⴰⵔⵜ ⵏ ⵉⵏⵏⴰⵢⵔ 2026. ⵜⴰⵡⵙⴰ ⵜⵙⴷⵓⵙ ⵉⵎⴰⵍⴰⵙⵙⵏ ⴷ ⵉⵎⵏⴼⴰⵄⵏ ⵉⵍⵍⴰⵏ ⴳ ⵓⵙⵎⵍ."]
     })

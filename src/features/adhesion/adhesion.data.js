@@ -33,9 +33,9 @@ export const ADHESION_SECTIONS = [
       zgh: 'ⵉⵎⵓⵏⵏ ⴷ ⵜⵎⵓⵏⵉⵏ'
     },
     summary: {
-      fr: "Quatre situations d'adhésion sont prévues : personnel en activité, organismes sous tutelle, retraités et détachés.",
+      fr: "Quatre situations d'adhésion sont prévues : personnel en activité, organismes sous tutelle, retraités et détachés.",
       ar: 'هناك أربع وضعيات للانخراط: الموظفون العاملون، المؤسسات تحت الوصاية، المتقاعدون والملحقون.',
-      zgh: 'ⵍⵍⴰⵏⵜ ⴽⴽⵓⵥ ⵜⵎⵙⵍⴰⵜⵉⵏ ⵏ ⵓⵎⵓⵏ : ⵉⵎⵙⵡⵓⵔⵉⵢⵏ, ⵜⵉⵎⵙⵙⵉⵡⵉⵏ ⴷⴷⴰⵡ ⵓⵙⵏⴼⵍ, ⵉⵎⴷⴽⴽⵯⴰⵍⵏ ⴷ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ ⵉⵜⵜⵓⵣⵏⵏ.'
+      zgh: 'ⵍⵍⴰⵏⵜ ⴽⴽⵓⵥ ⵜⵎⵙⵍⴰⵜⵉⵏ ⵏ ⵓⵎⵓⵏ : ⵉⵎⵙⵡⵓⵔⵉⵢⵏ, ⵜⵉⵎⵙⵙⵉⵡⵉⵏ ⴷⴷⴰⵡ ⵓⵙⵏⴼⵍ, ⵉⵎⴷⴽⴽⵯⴰⵍⵏ ⴷ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ ⵉⵜⵜⵓⵣⵏⵏ.'
     },
     cards: [
       card('active', 'fa-user-check', 'Personnel en activité', 'الموظفون العاملون', 'ⵉⵎⵙⵡⵓⵔⵉⵢⵏ',
@@ -84,14 +84,14 @@ export const ADHESION_SECTIONS = [
         icon: 'fa-user-check',
         title: { fr: 'Personnel en activité', ar: 'الموظفون العاملون', zgh: 'ⵉⵎⵙⵡⵓⵔⵉⵢⵏ' },
         intro: {
-          fr: "L’intéressé accède à l'espace adhérent afin de créer son compte, renseigne les informations requises et téléverse les pièces justificatives demandées pour constituer son dossier d’adhésion. Une fois sa demande soumise, il peut en suivre l’état d’avancement directement à travers la plateforme. Pièces à fournir :",
+          fr: "L’intéressé accède à l'espace adhérent afin de créer son compte, renseigne les informations requises et téléverse les pièces justificatives demandées pour constituer son dossier d’adhésion. Une fois sa demande soumise, il peut en suivre l’état d’avancement directement à travers la plateforme. Pièces à fournir :",
           ar: 'يلج المعني بالأمر إلى فضاء المنخرط لإنشاء حسابه، ويملأ المعلومات المطلوبة ويرفع الوثائق المثبتة اللازمة لتكوين ملف انخراطه. وبعد تقديم طلبه، يمكنه تتبع مراحل معالجته مباشرة عبر المنصة. الوثائق المطلوبة:',
-          zgh: 'ⴰⵎⵙⵍⴰⵢ ⵉⴽⵛⵛⵎ ⵖⵔ ⵓⵙⴰⵢⵍⴰ ⵏ ⵓⵎⵓⵏ ⴰⴷ ⵉⵙⵏⵓⵍⴼⵓ ⴰⵎⵉⴹⴰⵏ ⵏⵏⵙ, ⵉⵙⵙⵓⴷⵓ ⵉⵙⴰⵍⵏ ⵉⵍⴰⵇⵏ ⴷ ⵉⵙⵙⵓⵍⵢ ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵏ ⵓⵙⵙⵏⵜⵎ ⵉⵜⵜⵓⵙⵓⵜⵔⵏ ⴰⴼⴰⴷ ⴰⴷ ⵉⵙⵎⵓⵜⵜⴳ ⴰⴼⴰⵢⵍⵓ ⵏ ⵓⵎⵓⵏ ⵏⵏⵙ. ⴷⴼⴼⵉⵔ ⵓⵙⵙⴽⵛⵎ ⵏ ⵓⵙⵓⵜⵔ ⵏⵏⵙ, ⵉⵣⵎⵔ ⴰⴷ ⵉⴹⴼⵕ ⴰⵙⵏⴼⵍⵓⵍ ⵏⵏⵙ ⵙ ⵜⵖⵍⴰⵢⵜ. ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵉⵍⴰⵇⵏ :'
+          zgh: 'ⴰⵎⵙⵍⴰⵢ ⵉⴽⵛⵛⵎ ⵖⵔ ⵓⵙⴰⵢⵍⴰ ⵏ ⵓⵎⵓⵏ ⴰⴷ ⵉⵙⵏⵓⵍⴼⵓ ⴰⵎⵉⴹⴰⵏ ⵏⵏⵙ, ⵉⵙⵙⵓⴷⵓ ⵉⵙⴰⵍⵏ ⵉⵍⴰⵇⵏ ⴷ ⵉⵙⵙⵓⵍⵢ ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵏ ⵓⵙⵙⵏⵜⵎ ⵉⵜⵜⵓⵙⵓⵜⵔⵏ ⴰⴼⴰⴷ ⴰⴷ ⵉⵙⵎⵓⵜⵜⴳ ⴰⴼⴰⵢⵍⵓ ⵏ ⵓⵎⵓⵏ ⵏⵏⵙ. ⴷⴼⴼⵉⵔ ⵓⵙⵙⴽⵛⵎ ⵏ ⵓⵙⵓⵜⵔ ⵏⵏⵙ, ⵉⵣⵎⵔ ⴰⴷ ⵉⴹⴼⵕ ⴰⵙⵏⴼⵍⵓⵍ ⵏⵏⵙ ⵙ ⵜⵖⵍⴰⵢⵜ. ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵉⵍⴰⵇⵏ :'
         },
         items: [
           item('Photo de l’adhérent', 'صورة المنخرط', 'ⵜⴰⵡⵍⴰⴼⵜ ⵏ ⵓⵎⵓⵏ'),
           item('Coordonnées bancaires « Chèque barré ou RIB »', 'المعلومات البنكية « شيك مسطر أو RIB »', 'ⵉⵙⴰⵍⵏ ⵏ ⴱⴰⵏⴽ « ⵛⵉⴽ ⴰⵙⵟⵟⴰⵔ ⵏⵖ RIB »'),
-          item('Pièces justificatives des ayants droit, le cas échéant : photo ; copie du livret de famille ou de l’acte de mariage ; actes de naissance des enfants.', 'الوثائق المثبتة لذوي الحقوق، عند الاقتضاء: صورة؛ نسخة من دفتر الحالة المدنية أو عقد الزواج؛ رسوم ولادة الأبناء.', 'ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵏ ⵓⵙⵙⵏⵜⵎ ⵏ ⵡⵉⴷ ⵉⵙ ⵉⵍⴰ ⵓⵣⵔⴼ, ⵎⴽ ⵉⵍⵍⴰ ⵓⵙⵔⵓⵜ : ⵜⴰⵡⵍⴰⴼⵜ ; ⵜⴰⵏⵖⵍⵜ ⵏ ⵓⴷⵍⵉⵙ ⵏ ⵜⵡⴰⵛⵓⵍⵜ ⵏⵖ ⵏ ⵓⵙⵖⵏ ⵏ ⵓⵎⴰⵔⴰⵢ ; ⵉⵙⵖⵏⴰ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏ ⵜⴰⵔⵡⴰ.')
+          item('Pièces justificatives des ayants droit, le cas échéant : photo ; copie du livret de famille ou de l’acte de mariage ; actes de naissance des enfants.', 'الوثائق المثبتة لذوي الحقوق، عند الاقتضاء: صورة؛ نسخة من دفتر الحالة المدنية أو عقد الزواج؛ رسوم ولادة الأبناء.', 'ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵏ ⵓⵙⵙⵏⵜⵎ ⵏ ⵡⵉⴷ ⵉⵙ ⵉⵍⴰ ⵓⵣⵔⴼ, ⵎⴽ ⵉⵍⵍⴰ ⵓⵙⵔⵓⵜ : ⵜⴰⵡⵍⴰⴼⵜ ; ⵜⴰⵏⵖⵍⵜ ⵏ ⵓⴷⵍⵉⵙ ⵏ ⵜⵡⴰⵛⵓⵍⵜ ⵏⵖ ⵏ ⵓⵙⵖⵏ ⵏ ⵓⵎⴰⵔⴰⵢ ; ⵉⵙⵖⵏⴰ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏ ⵜⴰⵔⵡⴰ.')
         ]
       },
       {
@@ -130,7 +130,7 @@ export const ADHESION_SECTIONS = [
           item('Chèque barré ou une attestation de RIB', 'شيك مسطر أو شهادة RIB', 'ⵛⵉⴽ ⴰⵙⵟⵟⴰⵔ ⵏⵖ ⵜⴰⵙⴽⵉⵏⵜ ⵏ RIB'),
           item('Attestation de pension', 'شهادة التقاعد', 'ⵜⴰⵙⴽⵉⵏⵜ ⵏ ⵜⵎⴷⴽⴽⵯⴰⵍⵜ'),
           item('Autorisation de précompte en deux exemplaires', 'إذن بالاقتطاع في نسختين', 'ⴰⵙⵔⴰⴳ ⵏ ⵓⴽⴽⴰⵙ ⴳ ⵙⵏⴰⵜ ⵏ ⵜⵏⵖⵍⵉⵏ'),
-          item('Pièces justificatives relatives aux conjoints et aux enfants, le cas échéant : copie du livret de famille ou de l’acte de mariage et actes de naissance des enfants.', 'الوثائق المثبتة المتعلقة بالأزواج والأبناء، عند الاقتضاء: نسخة من دفتر الحالة المدنية أو عقد الزواج ورسوم ولادة الأبناء.', 'ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵏ ⵓⵙⵙⵏⵜⵎ ⵏ ⵉⵡⵜⵎⴰⵏ ⴷ ⵜⴰⵔⵡⴰ, ⵎⴽ ⵉⵍⵍⴰ ⵓⵙⵔⵓⵜ : ⵜⴰⵏⵖⵍⵜ ⵏ ⵓⴷⵍⵉⵙ ⵏ ⵜⵡⴰⵛⵓⵍⵜ ⵏⵖ ⵏ ⵓⵙⵖⵏ ⵏ ⵓⵎⴰⵔⴰⵢ ⴷ ⵉⵙⵖⵏⴰ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏ ⵜⴰⵔⵡⴰ.')
+          item('Pièces justificatives relatives aux conjoints et aux enfants, le cas échéant : copie du livret de famille ou de l’acte de mariage et actes de naissance des enfants.', 'الوثائق المثبتة المتعلقة بالأزواج والأبناء، عند الاقتضاء: نسخة من دفتر الحالة المدنية أو عقد الزواج ورسوم ولادة الأبناء.', 'ⵜⵉⴼⵔⴽⵉⵡⵉⵏ ⵏ ⵓⵙⵙⵏⵜⵎ ⵏ ⵉⵡⵜⵎⴰⵏ ⴷ ⵜⴰⵔⵡⴰ, ⵎⴽ ⵉⵍⵍⴰ ⵓⵙⵔⵓⵜ : ⵜⴰⵏⵖⵍⵜ ⵏ ⵓⴷⵍⵉⵙ ⵏ ⵜⵡⴰⵛⵓⵍⵜ ⵏⵖ ⵏ ⵓⵙⵖⵏ ⵏ ⵓⵎⴰⵔⴰⵢ ⴷ ⵉⵙⵖⵏⴰ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏ ⵜⴰⵔⵡⴰ.')
         ]
       }
     ]
@@ -149,12 +149,12 @@ export const ADHESION_SECTIONS = [
       zgh: 'ⴰⵎⵟⵟⵓⵏ ⵏ ⵜⴰⵡⵙⵉⵡⵜ ⵜⴰⵢⵢⵓⵔⴰⵏⵜ ⵉⵜⵜⵓⵙⵏ ⵙ ⵓⵙⴽⴰⵍⴰ ⵏⵖ ⵜⴰⴷⵔⴰⴷⵜ ⵏ ⵓⵎⵓⵏ.'
     },
     fees: [
-      fee('Catégorie 1 : échelles 6 et 7', 'الفئة 1: السلمان 6 و7', 'ⵜⴰⴳⴳⴰⵢⵜ 1: ⵉⵙⴽⴰⵍⴰⵏ 6 ⴷ 7', '20,00 DH'),
-      fee('Catégorie 2 : échelles 8 et 9', 'الفئة 2: السلمان 8 و9', 'ⵜⴰⴳⴳⴰⵢⵜ 2: ⵉⵙⴽⴰⵍⴰⵏ 8 ⴷ 9', '30,00 DH'),
-      fee('Catégorie 3 : échelle 10', 'الفئة 3: السلم 10', 'ⵜⴰⴳⴳⴰⵢⵜ 3: ⴰⵙⴽⴰⵍⴰ 10', '45,00 DH'),
-      fee('Catégorie 4 : échelle 11', 'الفئة 4: السلم 11', 'ⵜⴰⴳⴳⴰⵢⵜ 4: ⴰⵙⴽⴰⵍⴰ 11', '70,00 DH'),
-      fee('Catégorie 5 : hors échelle, premier grade', 'الفئة 5: خارج السلم الدرجة الأولى', 'ⵜⴰⴳⴳⴰⵢⵜ 5: ⴱⵕⵕⴰ ⵏ ⵓⵙⴽⴰⵍⴰ ⵜⴰⴷⵔⴰⴷⵜ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ', '100,00 DH'),
-      fee('Catégorie 6 : hors échelle, grade principal', 'الفئة 6: خارج السلم الدرجة الرئيسية', 'ⵜⴰⴳⴳⴰⵢⵜ 6: ⴱⵕⵕⴰ ⵏ ⵓⵙⴽⴰⵍⴰ ⵜⴰⴷⵔⴰⴷⵜ ⵜⴰⵎⵇⵔⴰⵏⵜ', '120,00 DH')
+      fee('Catégorie 1 : échelles 6 et 7', 'الفئة 1: السلمان 6 و7', 'ⵜⴰⴳⴳⴰⵢⵜ 1: ⵉⵙⴽⴰⵍⴰⵏ 6 ⴷ 7', '20,00 DH'),
+      fee('Catégorie 2 : échelles 8 et 9', 'الفئة 2: السلمان 8 و9', 'ⵜⴰⴳⴳⴰⵢⵜ 2: ⵉⵙⴽⴰⵍⴰⵏ 8 ⴷ 9', '30,00 DH'),
+      fee('Catégorie 3 : échelle 10', 'الفئة 3: السلم 10', 'ⵜⴰⴳⴳⴰⵢⵜ 3: ⴰⵙⴽⴰⵍⴰ 10', '45,00 DH'),
+      fee('Catégorie 4 : échelle 11', 'الفئة 4: السلم 11', 'ⵜⴰⴳⴳⴰⵢⵜ 4: ⴰⵙⴽⴰⵍⴰ 11', '70,00 DH'),
+      fee('Catégorie 5 : hors échelle, premier grade', 'الفئة 5: خارج السلم الدرجة الأولى', 'ⵜⴰⴳⴳⴰⵢⵜ 5: ⴱⵕⵕⴰ ⵏ ⵓⵙⴽⴰⵍⴰ ⵜⴰⴷⵔⴰⴷⵜ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ', '100,00 DH'),
+      fee('Catégorie 6 : hors échelle, grade principal', 'الفئة 6: خارج السلم الدرجة الرئيسية', 'ⵜⴰⴳⴳⴰⵢⵜ 6: ⴱⵕⵕⴰ ⵏ ⵓⵙⴽⴰⵍⴰ ⵜⴰⴷⵔⴰⴷⵜ ⵜⴰⵎⵇⵔⴰⵏⵜ', '120,00 DH')
     ]
   }
 ];

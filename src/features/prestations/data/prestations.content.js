@@ -101,7 +101,7 @@ const labels = {
     back: 'Toutes les prestations',
     explore: 'Voir les prestations',
     catalogueTitle: 'Prestations FOS-Agri',
-    catalogueBody: 'Découvrez les prestations sociales de la Fondation : santé, culture, scolarisation, logement et projets personnels.',
+    catalogueBody: 'Découvrez les prestations sociales de la Fondation : santé, culture, scolarisation, logement et projets personnels.',
     flowTitle: 'Choisir une prestation',
     flowBody: 'Sélectionnez une prestation pour afficher ses services et accéder à sa page dédiée.',
     flow1: 'Identifier le besoin', flow1Body: 'Santé, scolarité, logement, loisirs ou projet personnel.',
@@ -324,9 +324,9 @@ const amcDetailFr = {
     {
       icon: 'fa-people-roof',
       title: 'Bénéficiaires',
-      body: ['Option 1 : Couvre tous les adhérents de la Fondation, à savoir :'],
+      body: ['Option 1 : Couvre tous les adhérents de la Fondation, à savoir :'],
       bullets: ['L’Adhérent-Assuré (actif et retraité) sans limite d’âge.', 'Le(s) conjoint(s) sans limite d’âge.', 'Les veuves et orphelins jusqu’à l’âge de 26 ans révolus, du personnel décédé.', 'Les enfants à charge jusqu’à l’âge de 26 ans révolus.', 'Les enfants handicapés sans limite d’âge.'],
-      bodyAfter: ['Option 2 : Couvre tous les adhérents de la fondation ayant souscrit à cette option moyennant le paiement de la prime annuelle de 115 Dhs.']
+      bodyAfter: ['Option 2 : Couvre tous les adhérents de la fondation ayant souscrit à cette option moyennant le paiement de la prime annuelle de 115 Dhs.']
     },
     {
       icon: 'fa-clock',
@@ -344,27 +344,27 @@ const amcDetailFr = {
           title: 'Soins ambulatoires relatifs aux affections ALD-ALC',
           assured: 'Sont couverts les frais de santé engagés, liés à une Affection Longue Durée ALD ou une Affection Lourde et Coûteuse ALC, tels que définis par le régime AMO-CNOPS et faisant l’objet d’une intervention de la couverture AMO-CNOPS, suite à une maladie ou un accident.',
           benefits: [
-            'Consultations et visites médicales : remboursement des frais de consultations et visites de médecins effectuées le jour, la nuit, y compris les jours fériés.',
-            'Actes médicaux et actes fournis par les auxiliaires médicaux : les actes médicaux courants et ceux fournis par les auxiliaires médicaux donnent droit au remboursement.',
-            'Analyses et imageries médicales : les analyses prescrites par ordonnance médicale et les examens d’imagerie donnent droit au remboursement complémentaire.',
-            'Pharmacie : remboursement complémentaire des médicaments prescrits par ordonnance médicale et pris en charge par l’AMO-CNOPS, sur la base du prix des génériques ou des princeps.'
+            'Consultations et visites médicales : remboursement des frais de consultations et visites de médecins effectuées le jour, la nuit, y compris les jours fériés.',
+            'Actes médicaux et actes fournis par les auxiliaires médicaux : les actes médicaux courants et ceux fournis par les auxiliaires médicaux donnent droit au remboursement.',
+            'Analyses et imageries médicales : les analyses prescrites par ordonnance médicale et les examens d’imagerie donnent droit au remboursement complémentaire.',
+            'Pharmacie : remboursement complémentaire des médicaments prescrits par ordonnance médicale et pris en charge par l’AMO-CNOPS, sur la base du prix des génériques ou des princeps.'
           ]
         },
         {
           title: 'Soins ambulatoires hors ALD/ALC',
           assured: 'Soins ambulatoires ne concernant pas des affections ALD/ALC.',
           benefits: [
-            'Consultations et visites médicales : remboursées dans la limite d’un plafond de 2 500 Dhs par personne et par an.',
-            'Actes médicaux et actes fournis par les auxiliaires médicaux : remboursés à hauteur d’un plafond de 1 500 Dhs par personne et par an.',
-            'Pharmacie : médicaments prescrits par ordonnance médicale et pris en charge par l’AMO-CNOPS, avec un plafond de remboursement fixé à 2 500 Dhs par personne et par an.'
+            'Consultations et visites médicales : remboursées dans la limite d’un plafond de 2 500 Dhs par personne et par an.',
+            'Actes médicaux et actes fournis par les auxiliaires médicaux : remboursés à hauteur d’un plafond de 1 500 Dhs par personne et par an.',
+            'Pharmacie : médicaments prescrits par ordonnance médicale et pris en charge par l’AMO-CNOPS, avec un plafond de remboursement fixé à 2 500 Dhs par personne et par an.'
           ]
         },
         {
           title: 'Hospitalisations chirurgicales et/ou médicales',
           assured: 'Hospitalisations chirurgicales et/ou médicales.',
           benefits: [
-            'Hospitalisation médicale ou chirurgicale au Maroc : sur présentation de la facture et des pièces justificatives, remboursement au taux contractuel de la différence entre les frais engagés à concurrence du barème de la convention FMSAR / Association Nationale des Cliniques Privées, et le règlement effectué ou à effectuer par l’AMO-CNOPS.',
-            'Hospitalisation médicale ou chirurgicale à l’étranger : sur présentation de la facture et des pièces justificatives, remboursement au taux contractuel de la différence entre les frais engagés à concurrence du barème de la convention FMSAR / Association Nationale des Cliniques Privées, et le règlement effectué ou à effectuer par l’AMO-CNOPS.'
+            'Hospitalisation médicale ou chirurgicale au Maroc : sur présentation de la facture et des pièces justificatives, remboursement au taux contractuel de la différence entre les frais engagés à concurrence du barème de la convention FMSAR / Association Nationale des Cliniques Privées, et le règlement effectué ou à effectuer par l’AMO-CNOPS.',
+            'Hospitalisation médicale ou chirurgicale à l’étranger : sur présentation de la facture et des pièces justificatives, remboursement au taux contractuel de la différence entre les frais engagés à concurrence du barème de la convention FMSAR / Association Nationale des Cliniques Privées, et le règlement effectué ou à effectuer par l’AMO-CNOPS.'
           ]
         }
       ],
@@ -397,10 +397,10 @@ const amcDetailFr = {
           title: 'Soins ambulatoires hors ALD/ALC',
           assured: 'Soins ambulatoires ne concernant pas des affections ALD/ALC. Le remboursement de ces soins s’effectue dans la limite de 150% du Tarif National de Référence, sans aucun plafond par prestation.',
           benefits: [
-            'Consultations et visites médicales : remboursement des frais de consultations et visites de médecins effectuées le jour, la nuit, y compris les jours fériés.',
-            'Actes médicaux et actes fournis par les auxiliaires médicaux : les actes médicaux courants et ceux fournis par les auxiliaires médicaux donnent droit au remboursement.',
-            'Pharmacie : médicaments prescrits par ordonnance médicale et pris en charge par l’AMO-CNOPS, sur la base du prix des génériques ou princeps.',
-            'Actes de radiologie et d’imagerie : remboursement complémentaire des actes de radiologie et d’imagerie réalisés par les auxiliaires médicaux.'
+            'Consultations et visites médicales : remboursement des frais de consultations et visites de médecins effectuées le jour, la nuit, y compris les jours fériés.',
+            'Actes médicaux et actes fournis par les auxiliaires médicaux : les actes médicaux courants et ceux fournis par les auxiliaires médicaux donnent droit au remboursement.',
+            'Pharmacie : médicaments prescrits par ordonnance médicale et pris en charge par l’AMO-CNOPS, sur la base du prix des génériques ou princeps.',
+            'Actes de radiologie et d’imagerie : remboursement complémentaire des actes de radiologie et d’imagerie réalisés par les auxiliaires médicaux.'
           ]
         }
       ],
@@ -417,7 +417,7 @@ const amcDetailFr = {
       ]
     }
   ],
-  note: 'N.B : Les déclarations de maladie ou d’accident doivent parvenir chez Sanlam Maroc à travers ses agents gestionnaires AMC dans un délai maximal de 90 jours suivant la date de survenance du sinistre.'
+  note: 'N.B : Les déclarations de maladie ou d’accident doivent parvenir chez Sanlam Maroc à travers ses agents gestionnaires AMC dans un délai maximal de 90 jours suivant la date de survenance du sinistre.'
 };
 
 const amcDetailAr = {
@@ -572,9 +572,9 @@ const amcDetailZgh = {
     {
       icon: 'fa-people-roof',
       title: 'ⵉⵎⵙⵜⴼⴰⴷⴰⵏ',
-      body: ['ⵜⴰⴼⵔⵏⵜ 1 : ⵉⵙⵙⵓⴷⵓⵙ ⴽⵓⵍⵍⵓ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ ⵜⵙⴷⴰⵡⵉⵜ, ⵏⵉⵜⵏⵉ :'],
+      body: ['ⵜⴰⴼⵔⵏⵜ 1 : ⵉⵙⵙⵓⴷⵓⵙ ⴽⵓⵍⵍⵓ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ ⵜⵙⴷⴰⵡⵉⵜ, ⵏⵉⵜⵏⵉ :'],
       bullets: ['ⴰⵎⵏⵅⵔⴰⵟ ⴰⵎⵙⵜⴰⵎⵏ (ⴰⵎⵙⵡⵓⵔⵉ ⴷ ⵓⵎⴷⴽⴽⵯⴰⵍ) ⴱⵍⴰ ⵜⵉⵍⵉⵙⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ.', 'ⴰⵡⵜⵎ ⵏⵖ ⵜⴰⵡⵜⵎⵜ (ⵉⵡⵜⵎⴰⵏ) ⴱⵍⴰ ⵜⵉⵍⵉⵙⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ.', 'ⵜⵉⴷⴰⵢⵏ ⴷ ⵉⴳⵓⵊⵉⵍⵏ ⵏ ⵉⵎⵙⵡⵓⵔⵉⵢⵏ ⵉⵎⵎⵓⵜⵏ, ⴰⵔ ⴰⵙⴳⴳⵯⴰⵙ ⵡⵉⵙⵙ 26 ⵉⵎⵎⴷⵏ.', 'ⵜⴰⵔⵡⴰ ⵉⵍⵍⴰⵏ ⵖⴼ ⵓⵎⵏⵅⵔⴰⵟ ⴰⵔ ⴰⵙⴳⴳⵯⴰⵙ ⵡⵉⵙⵙ 26 ⵉⵎⵎⴷⵏ.', 'ⵜⴰⵔⵡⴰ ⵙ ⵓⵏⴳⴰⵡ ⴱⵍⴰ ⵜⵉⵍⵉⵙⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ.'],
-      bodyAfter: ['ⵜⴰⴼⵔⵏⵜ 2 : ⵉⵙⵙⵓⴷⵓⵙ ⴽⵓⵍⵍⵓ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ ⵜⵙⴷⴰⵡⵉⵜ ⵉⵙⵙⴽⵛⵎⵏ ⴳ ⵓⴼⵔⴰⵏ ⴰⴷ ⵙ ⵓⵙⵙⵉⵍⵍⴻⵖ ⵏ ⵜⵡⵙⵉⵡⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ ⵏ 115 DH.']
+      bodyAfter: ['ⵜⴰⴼⵔⵏⵜ 2 : ⵉⵙⵙⵓⴷⵓⵙ ⴽⵓⵍⵍⵓ ⵉⵎⵏⵅⵔⴰⵟⵏ ⵏ ⵜⵙⴷⴰⵡⵉⵜ ⵉⵙⵙⴽⵛⵎⵏ ⴳ ⵓⴼⵔⴰⵏ ⴰⴷ ⵙ ⵓⵙⵙⵉⵍⵍⴻⵖ ⵏ ⵜⵡⵙⵉⵡⵜ ⵏ ⵓⵙⴳⴳⵯⴰⵙ ⵏ 115 DH.']
     },
     {
       icon: 'fa-clock',
@@ -643,7 +643,7 @@ const amtsDetailFr = {
   badge: 'AMTS',
   subtitle: [
     'La FOS-Agri soutient ses adhérents pendant les moments difficiles à travers le service d’Assistance Médicale et Transport Sanitaire contracté avec la compagnie Wafa IMA Assistance.',
-    'Cette assistance porte sur une large gamme de garanties en cas d’événements imprévisibles et urgents : accident, maladie, décès, voyages à l’étranger, évacuation sanitaire pour les pathologies non traitables au Maroc et conciergerie médicale.'
+    'Cette assistance porte sur une large gamme de garanties en cas d’événements imprévisibles et urgents : accident, maladie, décès, voyages à l’étranger, évacuation sanitaire pour les pathologies non traitables au Maroc et conciergerie médicale.'
   ],
   beneficiariesTitle: 'Bénéficiaires',
   prestationsTitle: 'Prestations garanties',
@@ -656,7 +656,7 @@ const amtsDetailFr = {
   beneficiaries: [
     ['01', 'L’adhérent et son ou ses conjoints.'],
     ['02', 'Ses enfants déclarés, à charge de l’assuré, âgés de moins de 21 ans ou au plus 26 ans s’ils poursuivent leurs études.'],
-    ['03', 'Les enfants handicapés sans limite d’âge, ainsi que les ayants droit : orphelins des adhérents décédés, veuve ou veuf.'],
+    ['03', 'Les enfants handicapés sans limite d’âge, ainsi que les ayants droit : orphelins des adhérents décédés, veuve ou veuf.'],
     ['04', 'Le couple d’ascendants pour lequel la surprime de 65 DH a été payée à Wafa IMA Assistance par l’adhérent concerné.']
   ],
   groups: [
@@ -670,8 +670,8 @@ const amtsDetailFr = {
         ['Transport répétitif pour chimiothérapie, radiothérapie et curiethérapie', 'Wafa IMA Assistance couvre les évacuations répétitives pour effectuer les séances de chimiothérapie, radiothérapie, curiethérapie ou autres actes liés au cancer, à condition que le transport soit dûment justifié médicalement, dans la limite de douze fois par année.'],
         ['Hospitalisation et admission', ['Avance pour admission dans une unité hospitalière au Maroc à hauteur de 10 000 DH, à restituer par l’adhérent.', 'Prise de rendez-vous dans une structure hospitalière en France.']],
         ['Assistance médicale à domicile', ['Visite médicale à domicile 24h/24 et 7j/7 dans 68 villes du Royaume à 120 DH.', 'Envoi de médicaments suite à la visite médicale, avec frais des médicaments à la charge de l’adhérent.', 'Visite d’infirmier, avec coût des médicaments et du matériel à la charge de l’adhérent.', 'Orientation vers la pharmacie la plus proche du lieu de résidence.']],
-        ['Évacuation et transport sanitaire', ['Évacuation sanitaire du Maroc vers l’étranger pour les pathologies non traitables au Maroc.', 'Garantie des frais médicaux en cas d’évacuation sanitaire avec un plafond de 80 000 DH, à restituer par l’adhérent.', 'Prise en charge du proche parent accompagnateur ou présence auprès de la personne assurée hospitalisée non accompagnée au Maroc et à l’étranger, à demander au préalable.', 'Titre de transport aller-retour.', 'Au Maroc : 500 DH par nuit pendant 8 nuits.', 'À l’étranger : 900 DH par nuit pendant 7 nuits.']],
-        ['Post-hospitalisation', ['Prise en charge de l’évacuation pour contrôle et suivi médical post-hospitalisation au Maroc, au maximum à 2 reprises dans un délai de 24 mois.', 'Frais de prolongation du séjour après hospitalisation : au Maroc 500 DH par nuit pendant 8 nuits au maximum, à l’étranger 900 DH par nuit pendant 7 nuits au maximum.', 'Retour au domicile après hospitalisation de la personne assurée à l’étranger.']],
+        ['Évacuation et transport sanitaire', ['Évacuation sanitaire du Maroc vers l’étranger pour les pathologies non traitables au Maroc.', 'Garantie des frais médicaux en cas d’évacuation sanitaire avec un plafond de 80 000 DH, à restituer par l’adhérent.', 'Prise en charge du proche parent accompagnateur ou présence auprès de la personne assurée hospitalisée non accompagnée au Maroc et à l’étranger, à demander au préalable.', 'Titre de transport aller-retour.', 'Au Maroc : 500 DH par nuit pendant 8 nuits.', 'À l’étranger : 900 DH par nuit pendant 7 nuits.']],
+        ['Post-hospitalisation', ['Prise en charge de l’évacuation pour contrôle et suivi médical post-hospitalisation au Maroc, au maximum à 2 reprises dans un délai de 24 mois.', 'Frais de prolongation du séjour après hospitalisation : au Maroc 500 DH par nuit pendant 8 nuits au maximum, à l’étranger 900 DH par nuit pendant 7 nuits au maximum.', 'Retour au domicile après hospitalisation de la personne assurée à l’étranger.']],
         ['Prime de naissance', ['En cas de naissance d’un nouveau-né, le bénéficiaire doit déposer les documents dans un délai de 90 jours à compter de la date de naissance afin de bénéficier d’une prime de 350 DH.', 'Avis ou certificat de naissance.', 'Extrait d’acte de naissance original.', 'Relevé d’Identité Bancaire de l’adhérent.', 'Copie de la Carte Nationale d’Identité de l’adhérent.', 'Copie de la carte d’adhésion à la FOS-Agri.']]
       ]
     },
@@ -685,7 +685,7 @@ const amtsDetailFr = {
     }
   ],
   funeralCards: [
-    ['Décès de l’adhérent', ['Acte de décès.', 'Copie d’acte de mariage.', 'RIB du conjoint survivant.', 'Copie CIN et copie carte d’adhérent.', 'En cas d’absence de conjoint : attestation de lien de parenté avec le défunt, acte d’hérédité et RIB du bénéficiaire.']],
+    ['Décès de l’adhérent', ['Acte de décès.', 'Copie d’acte de mariage.', 'RIB du conjoint survivant.', 'Copie CIN et copie carte d’adhérent.', 'En cas d’absence de conjoint : attestation de lien de parenté avec le défunt, acte d’hérédité et RIB du bénéficiaire.']],
     ['Décès du conjoint', ['Acte de décès.', 'Copie d’acte de mariage.', 'CIN du conjoint survivant.', 'RIB du conjoint survivant.']],
     ['Décès de l’enfant', ['Acte de décès du défunt.', 'Acte de naissance du défunt.', 'RIB du bénéficiaire.', 'Copie CIN et copie carte d’adhérent.']],
     ['Contribution financière', ['7 000 DH en cas de décès de l’adhérent.', '2 500 DH en cas de décès du conjoint.', '1 000 DH en cas de décès d’un enfant.']]
@@ -803,7 +803,7 @@ const prevoyanceExtraFr = [
     navIndex: 3,
     badge: 'CENTRE MEDICO-SOCIAL',
     title: 'CENTRE MEDICO-SOCIAL',
-    intro: ['La FOS-Agri assure via son centre médico-social :', 'Les consultations données par une équipe médicale spécialisée et performante', 'L’accompagnement et le suivi des adhérents en situation de pré ou post hospitalisation', 'Le conseil et l’orientation des adhérents.'],
+    intro: ['La FOS-Agri assure via son centre médico-social :', 'Les consultations données par une équipe médicale spécialisée et performante', 'L’accompagnement et le suivi des adhérents en situation de pré ou post hospitalisation', 'Le conseil et l’orientation des adhérents.'],
     beneficiariesTitle: 'Bénéficiaires',
     beneficiaries: [{ number: '01', text: "L'adhérent" }, { number: '02', text: "Le(s) conjoint(s) de l'adhérent" }, { number: '03', text: 'Leurs enfants.' }],
     blocks: [
@@ -1027,7 +1027,7 @@ const services = {
             seeMore: true,
             body: [
               'La FOS-Agri soutient ses adhérents face aux aléas de la santé à travers l’Assurance Maladie Complémentaire permettant le bénéfice d’une large couverture familiale des soins de santé.',
-              'La convention conclue avec la compagnie SANLAM garantit aux adhérents :'
+              'La convention conclue avec la compagnie SANLAM garantit aux adhérents :'
             ],
             bullets: [
               'Le remboursement ou la prise en charge de santé de 100% du ticket modérateur, et ce, en complément des régimes de base (AMO/Mutuelle).',
@@ -1059,7 +1059,7 @@ const services = {
             title: 'CONVENTIONS ET PARTENARIATS MEDICALES',
             seeMore: true,
             body: [
-              'Consultez le réseau des partenaires médicaux conventionnés : laboratoires, médecins, cabinets, cliniques, opticiens, pharmacies et centres de soins, avec un accès par région et par catégorie.'
+              'Consultez le réseau des partenaires médicaux conventionnés : laboratoires, médecins, cabinets, cliniques, opticiens, pharmacies et centres de soins, avec un accès par région et par catégorie.'
             ]
           }
         ]
@@ -1322,7 +1322,7 @@ const services = {
       highlights: ['Organismes de financement à taux préférentiels.', 'Assurances auto à tarifs préférentiels.', 'Organismes d’ameublement à taux de remise avantageux.', 'Organismes de transport à tarifs préférentiels.'],
       features: [['Organismes de financement', 'Conventions bancaires à taux préférentiels pour le financement des projets personnels.'], ['Assurance automobile', 'Conventions d’assurance automobile à tarifs avantageux.'], ['Organismes d’ameublement', 'Partenariats offrant des taux de remise sur l’ameublement.'], ['Organismes de transport', 'Conventions tarifaires préférentielles avec l’ONCF et Supratours.']],
       partners: ['Banque Populaire', 'Wafa Salaf', 'Crédit du Maroc', 'CFG Bank', 'Salafin', 'Eqdom', 'Attijari Wafa Bank', 'MAMDA', 'SNTL', 'Kitea', 'Biougnach', 'Mobilia Triangle d’Or', 'ONCF', 'Supratours'],
-      steps: [['Besoin', 'Identifier le service concerné : financement, assurance, ameublement ou transport.'], ['Partenaire', 'Choisir l’organisme conventionné adapté.'], ['Carte d’adhésion', 'Se présenter muni de la carte d’adhésion à la FOS-Agri.'], ['Offre', 'Télécharger la fiche de l’offre correspondante.']]
+      steps: [['Besoin', 'Identifier le service concerné : financement, assurance, ameublement ou transport.'], ['Partenaire', 'Choisir l’organisme conventionné adapté.'], ['Carte d’adhésion', 'Se présenter muni de la carte d’adhésion à la FOS-Agri.'], ['Offre', 'Télécharger la fiche de l’offre correspondante.']]
     },
     ar: {
       title: 'دعم المشاريع الشخصية',
@@ -1641,7 +1641,7 @@ const logementExtra = {
       blocks: [{ icon: 'fa-clipboard-list', title: '', items: [{ title: "Inscription et modalités", icon: 'fa-clipboard-check', bullets: ["L'inscription à cette prestation s'effectue à travers l'Espace Adhérent de la FOS-Agri.", "La sélection des bénéficiaires est réalisée selon un système de scoring reposant sur des critères objectifs et transparents définis par la Fondation, garantissant l'équité dans l'attribution de la prestation.", "Les adhérents retenus sont informés des résultats de la sélection via leur Espace Adhérent ainsi que par les canaux de communication de la Fondation."] }] }] },
     { navIndex: 2, type: 'bankOffers', category: 'immobilier', icon: 'fa-building-columns', badge: 'Crédits immobiliers', title: 'Offres bancaires — crédits immobiliers', intro: 'Crédits immobiliers négociés avec des banques partenaires. Téléchargez la fiche de chaque banque pour consulter l’offre et l’âge limite de crédit.' },
     { navIndex: 3, type: 'culturePartners', icon: 'fa-building', badge: 'Promoteurs immobiliers', title: 'Promoteurs immobiliers',
-      intro: ['La FOS-Agri développe des partenariats avec plusieurs promoteurs immobiliers afin de contribuer, grâce à des taux préférentiels, à la concrétisation de projets d’acquisition d’un logement neuf ou ancien, de construction, d’aménagement ou d’achat d’un terrain à bâtir.', 'Voici le détail des offres proposées :'],
+      intro: ['La FOS-Agri développe des partenariats avec plusieurs promoteurs immobiliers afin de contribuer, grâce à des taux préférentiels, à la concrétisation de projets d’acquisition d’un logement neuf ou ancien, de construction, d’aménagement ou d’achat d’un terrain à bâtir.', 'Voici le détail des offres proposées :'],
       groups: [{ title: 'Promoteurs immobiliers partenaires', items: logementPromoteursItemsFor('Télécharger l’offre', 'Liste des projets') }] },
     { navIndex: 4, icon: 'fa-helmet-safety', badge: 'Projets de logement FOS-Agri', title: 'Mise en place de projets de logement par la FOS-Agri',
       intro: ['Dans le cadre de la poursuite de ses efforts de prospection de nouveaux projets en faveur de ses adhérents, la FOS-Agri a entrepris les démarches administratives nécessaires à l’acquisition de terrains destinés à la construction de logements sociaux sur des biens domaniaux relevant du Département de l’Agriculture.'] }
@@ -1799,7 +1799,7 @@ const formationExtra = {
         { icon: 'fa-clipboard-list', title: '', items: [{ title: "Inscription et modalités", icon: 'fa-clipboard-check', bullets: ["L'inscription à cette prestation s'effectue à travers l'Espace Adhérent de la FOS-Agri.", "Toutes les demandes éligibles sont acceptées.", "Les adhérents sélectionnés sont informés des résultats de la sélection via leur Espace Adhérent ainsi que par les canaux de communication de la Fondation."] }] }
       ] },
     { navIndex: 5, type: 'culturePartners', icon: 'fa-handshake', badge: 'Conventions éducatives', title: 'Conventions éducatives',
-      intro: ['Soucieuse de favoriser les conditions propices pour développer le capital linguistique et culturel aussi bien des adhérents que de leurs conjoints et enfants, et de faire de la diversité une source d’enrichissement, la FOS-Agri a conclu des conventions avec des centres culturels et de langues reconnus, notamment :'],
+      intro: ['Soucieuse de favoriser les conditions propices pour développer le capital linguistique et culturel aussi bien des adhérents que de leurs conjoints et enfants, et de faire de la diversité une source d’enrichissement, la FOS-Agri a conclu des conventions avec des centres culturels et de langues reconnus, notamment :'],
       beneficiaries: [{ number: '01', text: 'Les adhérents, leurs conjoints et enfants.' }],
       groups: [{ title: 'Centres culturels et de langues partenaires', items: formationConventionsItemsFor('Télécharger l’offre', 'Télécharger la note') }] }
   ],
@@ -2062,7 +2062,7 @@ const quotidienExtra = {
   fr: [
     { navIndex: 1, icon: 'fa-utensils', badge: 'Restauration collective', title: 'Restauration collective',
       intro: [
-        'La FOS-Agri assure un service de restauration collective au profit du personnel des directions centrales, régionales et provinciales lors de leurs déplacements à Rabat, au niveau de quatre restaurants : celui de la station Dbagh, celui du club de l’Agriculture, celui du siège de l’ONSSA et celui du siège du ministère.',
+        'La FOS-Agri assure un service de restauration collective au profit du personnel des directions centrales, régionales et provinciales lors de leurs déplacements à Rabat, au niveau de quatre restaurants : celui de la station Dbagh, celui du club de l’Agriculture, celui du siège de l’ONSSA et celui du siège du ministère.',
         'Les repas servis sont subventionnés par la Fondation. La prestation est assurée dans le respect des normes d’hygiène et de qualité, sous le contrôle d’un organisme habilité. Pour garantir la fluidité de l’accès, les restaurants sont équipés de dispositifs d’identification nécessitant une carte d’accès.'
       ],
       beneficiariesTitle: 'Bénéficiaires',
@@ -2086,7 +2086,7 @@ const quotidienExtra = {
   zgh: [
     { navIndex: 1, icon: 'fa-utensils', badge: 'ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ', title: 'ⴰⵙⵓⵎⵎⵓ ⴰⵎⵓⵏ',
       intro: [
-        'ⵜⵙⴽⴰ FOS-Agri ⴰⵙⵓⵎⵎⵓ ⴰⴳⵔⴰⵡⴰⵏ ⵉ ⵉⵎⵣⵡⴰⵔⴰ ⵏ ⵜⵎⵙⵙⵓⵔⵉⵏ ⵜⵉⵏⴰⵎⵎⴰⵙⵉⵏ ⴷ ⵜⵉⵏⴰⵎⵓⵔⵉⵏ ⴳ ⵜⵉⵔⵣⴰ ⵏⵏⵙⵏ ⵖⵔ ⵕⵕⴱⴰⵟ, ⴳ ⴽⴽⵓⵥ ⵉⵙⵓⵎⵎⵓⵜⵏ : ⵡⵉⵏ ⵜⵙⵜⴰⵙⵢⵓⵏ ⵏ ⴷⴱⴰⵖ, ⵡⵉⵏ ⴽⵍⵓⴱ ⵏ ⵜⴼⵍⴰⵃⵜ, ⵡⵉⵏ ⵓⵙⵉⵔⴰ ⵏ ONSSA ⴷ ⵡⵉⵏ ⵓⵙⵉⵔⴰ ⵏ ⵜⵎⴰⵡⴰⵙⵜ.',
+        'ⵜⵙⴽⴰ FOS-Agri ⴰⵙⵓⵎⵎⵓ ⴰⴳⵔⴰⵡⴰⵏ ⵉ ⵉⵎⵣⵡⴰⵔⴰ ⵏ ⵜⵎⵙⵙⵓⵔⵉⵏ ⵜⵉⵏⴰⵎⵎⴰⵙⵉⵏ ⴷ ⵜⵉⵏⴰⵎⵓⵔⵉⵏ ⴳ ⵜⵉⵔⵣⴰ ⵏⵏⵙⵏ ⵖⵔ ⵕⵕⴱⴰⵟ, ⴳ ⴽⴽⵓⵥ ⵉⵙⵓⵎⵎⵓⵜⵏ : ⵡⵉⵏ ⵜⵙⵜⴰⵙⵢⵓⵏ ⵏ ⴷⴱⴰⵖ, ⵡⵉⵏ ⴽⵍⵓⴱ ⵏ ⵜⴼⵍⴰⵃⵜ, ⵡⵉⵏ ⵓⵙⵉⵔⴰ ⵏ ONSSA ⴷ ⵡⵉⵏ ⵓⵙⵉⵔⴰ ⵏ ⵜⵎⴰⵡⴰⵙⵜ.',
         'ⵜⵉⵎⴻⵏⵙⵉⵡⵉⵏ ⵜⵜⵓⴷⵄⵎⵏⵜ ⵙ ⵜⵎⴰⵡⴰⵙⵜ.'
       ],
       beneficiariesTitle: 'ⵉⵎⵙⵜⴼⵉⴷⵏ',
@@ -2188,7 +2188,7 @@ const cultureExtra = [
       ] }
     ] },
   { navIndex: 9, type: 'culturePartners', icon: 'fa-handshake', badge: 'Partenariats', title: 'Partenariats',
-    intro: ['Pour les prestations : Veuillez consulter le fichier joint.'],
+    intro: ['Pour les prestations : Veuillez consulter le fichier joint.'],
     groups: [
       { title: 'Assurances voyage', items: [
         { name: 'Wafa IMA Assistance', logo: 'assets/partenaires/wafainjad.png', pdf: 'assets/culture/partenariats/assurance-voyage-wafa-ima.pdf' }
@@ -2338,7 +2338,7 @@ const cultureTranslations = {
       partenariats: {
         badge: 'Partenariats',
         title: 'Partenariats',
-        intro: ['Pour les prestations : Veuillez consulter le fichier joint.'],
+        intro: ['Pour les prestations : Veuillez consulter le fichier joint.'],
         groupTitles: ['Assurances voyage', 'Hôtels et complexes touristiques', 'Établissements de loisirs conventionnés']
       }
     }

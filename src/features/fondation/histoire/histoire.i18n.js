@@ -78,7 +78,7 @@ export const histoireI18n = {
     'timeline.2025.3': 'Organisation d\'un Camp Ado au profit des enfants des adhérents.',
     'timeline.2025.4': 'Déploiement de cours de soutien scolaire à distance.',
     'timeline.2025.5': 'Instauration d\'une subvention pour l\'accès aux infrastructures sportives de SONARGES.',
-    'timeline.2025.6': 'Création d\'une nouvelle prestation : la « Bourse sociale ».',
+    'timeline.2025.6': 'Création d\'une nouvelle prestation : la « Bourse sociale ».',
     'timeline.2025.7': 'Restructurations du schéma directeur.',
     'timeline.2025.8': 'Mise à jour du manuel de procédures et de la cartographie des risques.',
 
@@ -269,7 +269,7 @@ export const histoireI18n = {
     'timeline.2025.3': 'ⴰⵙⵓⴷⵙ ⵏ ⵓⵎⵅⵉⵢⵎ ⵏ ⵉⵎⵥⵥⵢⴰⵏⵏ ⵉ ⵜⴰⵔⵡⴰ ⵏ ⵉⵎⵏⵅⵔⴰⵟⵏ.',
     'timeline.2025.4': 'ⴰⵙⵎⵔⵙ ⵏ ⵜⵖⵓⵔⵉ ⵏ ⵓⵎⵓⴷⴷⵓ ⴰⵙⵍⵎⴰⴷ ⵙ ⵓⴳⴳⵓⴳ.',
     'timeline.2025.5': 'ⴰⵙⵔⵙ ⵏ ⵜⵡⵉⵙⵉ ⵜⴰⴷⵔⵉⵎⵜ ⵉ ⵓⴽⵛⵛⵓⵎ ⵖⵔ ⵉⵙⵓⵔⴰ ⵏ ⵓⴷⴰⴷⴷⵓⵙ ⵏ SONARGES.',
-    'timeline.2025.6': 'ⴰⵙⵏⵓⵍⴼⵓ ⵏ ⵜⵏⴼⵍⵉⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ : « ⵜⴰⵎⵓⴷⴰ ⵜⴰⵏⴰⵎⵓⵏⵜ ».',
+    'timeline.2025.6': 'ⴰⵙⵏⵓⵍⴼⵓ ⵏ ⵜⵏⴼⵍⵉⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ : « ⵜⴰⵎⵓⴷⴰ ⵜⴰⵏⴰⵎⵓⵏⵜ ».',
     'timeline.2025.7': 'ⴰⵙⵎⵓⵜⵜⴳ ⵏ ⵓⵙⵖⵡⵙ ⴰⵎⵏⴰⵖ.',
     'timeline.2025.8': 'ⴰⵙⵎⴰⵢⵏⵓ ⵏ ⵓⴷⵍⵉⵙ ⵏ ⵜⵎⵙⵙⴰⵔⵉⵏ ⴷ ⵜⴽⴰⵕⴹⴰ ⵏ ⵉⵎⵙⵓⴳⴳⵔⵏ.',
 
