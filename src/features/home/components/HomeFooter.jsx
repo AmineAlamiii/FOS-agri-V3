@@ -26,6 +26,7 @@ export default function HomeFooter() {
           <h3>{t('footer.usefulTitle')}</h3>
           <ul className="footer-links">
             <li><a href="#news">{t('footer.useful1')}</a></li>
+            <li><a href={url('recrutement-carrieres.html')}>{t('footer.useful4')}</a></li>
             <li><a href={url('contact.html')}>{t('footer.useful2')}</a></li>
             <li><a href={`mailto:${CONTACT.email}`}>{t('footer.useful3')}</a></li>
           </ul>

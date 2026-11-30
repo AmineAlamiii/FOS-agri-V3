@@ -30,7 +30,8 @@ export const SEARCH_INDEX = [
   { key: 'coordinates',   url: 'contact.html#coordonnees',              icon: 'fa-map-location-dot' },
   { key: 'regional',      url: 'contact.html#relais-regionaux',         icon: 'fa-map-pin' },
   { key: 'social',        url: 'contact.html#reseaux-sociaux',          icon: 'fa-share-nodes' },
-  { key: 'member',        url: 'espace-adherent.html',                  icon: 'fa-user-shield' }
+  { key: 'member',        url: 'espace-adherent.html',                  icon: 'fa-user-shield' },
+  { key: 'recruit',       url: 'recrutement-carrieres.html',            icon: 'fa-briefcase' }
 ];
 
 export const SEARCH_KEYWORDS = {
@@ -65,7 +66,8 @@ export const SEARCH_KEYWORDS = {
   coordinates: 'coordonnees adresse telephone email localisation carte',
   regional: 'relais regionaux regions coordination proximite contact',
   social: 'reseaux sociaux facebook linkedin youtube partage contact',
-  member: 'espace adherent portail agent compte services accompagnement suivi'
+  member: 'espace adherent portail agent compte services accompagnement suivi',
+  recruit: 'recrutement carrieres emploi candidature offre avis concours poste metier rh ressources humaines appel d offres'
 };
 
 // La page de recherche indexe aussi « blog / article » pour les actualités.

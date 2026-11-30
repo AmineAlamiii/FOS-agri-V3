@@ -19,6 +19,7 @@ export default function SiteFooter() {
           <h3>{t('usefulTitle')}</h3>
           <ul className="footer-links">
             <li><a href={url('index.html#news')}>{t('useful1')}</a></li>
+            <li><a href={url('recrutement-carrieres.html')}>{t('useful4')}</a></li>
             <li><a href={url('contact.html')}>{t('useful2')}</a></li>
             <li><a href={`mailto:${CONTACT.email}`}>{t('useful3')}</a></li>
           </ul>

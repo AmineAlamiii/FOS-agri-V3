@@ -260,6 +260,16 @@ export const ROUTES = [
     page: () => import('@/features/espace-documentaire/EspaceDocumentairePage')
   },
   {
+    path: '/recrutement-carrieres',
+    legacy: 'recrutement-carrieres.html',
+    title: "FOS-Agri | Recrutement et carrières",
+    description: "Recrutement et carrières à la FOS-Agri : offres d'emploi disponibles et avis de recrutement à télécharger.",
+    bodyClass: 'secondary-page service-page',
+    bodyData: { page: 'recrutement-carrieres' },
+    styles: () => import('@/styles/pages/prestations.css?inline'),
+    page: () => import('@/features/recrutement/RecrutementPage')
+  },
+  {
     path: '/contact',
     legacy: 'contact.html',
     title: "FOS-Agri | Contact",

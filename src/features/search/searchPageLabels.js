@@ -21,7 +21,8 @@ export const searchPageLabels = {
     education: 'Éducation et culture', mediatheque: 'Médiathèque',
     media2017: 'Galerie 2017', media2018: 'Galerie 2018', media2019: 'Galerie 2019', media2020: 'Galerie 2020',
     news: 'Actualités', events: 'Agenda solidaire', contact: 'Contact', coordinates: 'Coordonnées',
-    regional: 'Relais régionaux', social: 'Réseaux sociaux', member: 'Espace adhérent'
+    regional: 'Relais régionaux', social: 'Réseaux sociaux', member: 'Espace adhérent',
+    recruit: 'Recrutement et carrières'
   },
   ar: {
     'search.kicker': 'بحث',
@@ -44,7 +45,8 @@ export const searchPageLabels = {
     education: 'التربية والثقافة', mediatheque: 'الوسائط',
     media2017: 'معرض 2017', media2018: 'معرض 2018', media2019: 'معرض 2019', media2020: 'معرض 2020',
     news: 'المستجدات', events: 'الأجندة التضامنية', contact: 'اتصل بنا', coordinates: 'الإحداثيات',
-    regional: 'المنسقون الجهويون', social: 'الشبكات الاجتماعية', member: 'فضاء المنخرط'
+    regional: 'المنسقون الجهويون', social: 'الشبكات الاجتماعية', member: 'فضاء المنخرط',
+    recruit: 'التوظيف والمسارات المهنية'
   },
   zgh: {
     'search.kicker': 'ⴰⵔⵣⵣⵓ',
@@ -68,6 +70,7 @@ export const searchPageLabels = {
     education: 'ⴰⵙⵍⵎⴷ ⴷ ⵜⴰⴷⵍⵙⴰ', mediatheque: 'ⵜⴰⵎⴷⵢⴰⵜⵉⴽ', media2017: 'ⵜⴰⴳⴰⵍⵉⵔⵉⵜ 2017',
     media2018: 'ⵜⴰⴳⴰⵍⵉⵔⵉⵜ 2018', media2019: 'ⵜⴰⴳⴰⵍⵉⵔⵉⵜ 2019', media2020: 'ⵜⴰⴳⴰⵍⵉⵔⵉⵜ 2020',
     news: 'ⵉⵙⴰⵍⵏ', events: 'ⴰⴳⴻⵏⴷⴰ', contact: 'ⴰⵎⵢⴰⵡⴰⴹ', coordinates: 'ⵉⵙⴰⵍⵏ ⵏ ⵓⵎⵢⴰⵡⴰⴹ',
-    regional: 'ⵉⵎⵙⵏⴰⵡⵏ ⵉⵎⵏⴰⴹⵏ', social: 'ⵉⵥⴹⵡⴰⵏ ⵉⵏⴰⵎⵓⵏⵏ', member: 'ⴰⵎⵙⴽⴰⵔ ⵏ ⵓⵎⵓⵏ'
+    regional: 'ⵉⵎⵙⵏⴰⵡⵏ ⵉⵎⵏⴰⴹⵏ', social: 'ⵉⵥⴹⵡⴰⵏ ⵉⵏⴰⵎⵓⵏⵏ', member: 'ⴰⵎⵙⴽⴰⵔ ⵏ ⵓⵎⵓⵏ',
+    recruit: 'ⴰⵙⴽⵛⵎ ⵖⵔ ⵜⵡⵓⵔⵉ ⴷ ⵉⴱⵔⵉⴷⵏ ⵏ ⵜⵡⵓⵔⵉ'
   }
 };
