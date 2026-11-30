@@ -1,4 +1,4 @@
-import { CONTACT, PUBLIC_SOCIAL_LINKS } from '@/config/navigation';
+import { CONTACT, SOCIAL_LINKS } from '@/config/navigation';
 import { isolateNumbersInHtml } from '@/lib/arabicNumbers';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { useSiteT } from '@/i18n/useSiteT';
@@ -70,7 +70,7 @@ export default function HomeFooter() {
           <p className="footer-credit" dangerouslySetInnerHTML={{ __html: isolateNumbersInHtml(t('footer.credit') || '', lang) }}></p>
         </div>
         <div className="footer-social">
-          {PUBLIC_SOCIAL_LINKS.map((link) => (
+          {SOCIAL_LINKS.map((link) => (
             <a key={link.label} href={link.href} target="_blank" className="footer-social-link" aria-label={link.label}><i className={`fa-brands ${link.icon}`}></i></a>
           ))}
         </div>

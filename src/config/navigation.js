@@ -55,12 +55,8 @@ export const MAIN_NAV = [
 export const SOCIAL_LINKS = [
   { label: 'Facebook', href: 'https://www.facebook.com/FOS.Agri', icon: 'fa-facebook-f' },
   { label: 'Instagram', href: 'https://www.instagram.com/fos.agri/', icon: 'fa-instagram' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/fosagri/', icon: 'fa-linkedin-in' },
   { label: 'YouTube', href: 'https://www.youtube.com/@FOSAgri', icon: 'fa-youtube' }
 ];
-
-/** Réseaux affichés sur le site (LinkedIn retiré à la demande du client). */
-export const PUBLIC_SOCIAL_LINKS = SOCIAL_LINKS.filter((link) => link.label !== 'LinkedIn');
 
 export const CONTACT = {
   email: 'fos-agri@fos-agri.ma',

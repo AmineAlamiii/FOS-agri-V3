@@ -65,7 +65,7 @@ export const SEARCH_KEYWORDS = {
   contact: 'contact coordonnees adresse telephone email localisation relais regionaux reseaux sociaux',
   coordinates: 'coordonnees adresse telephone email localisation carte',
   regional: 'relais regionaux regions coordination proximite contact',
-  social: 'reseaux sociaux facebook linkedin youtube partage contact',
+  social: 'reseaux sociaux facebook instagram youtube partage contact',
   member: 'espace adherent portail agent compte services accompagnement suivi',
   recruit: 'recrutement carrieres emploi candidature offre avis concours poste metier rh ressources humaines appel d offres appels التوظيف المسارات المهنية الترشيح طلبات العروض ⴰⵙⴽⵛⵎ ⵖⵔ ⵜⵡⵓⵔⵉ ⵉⴱⵔⵉⴷⵏ ⵏ'
 };
