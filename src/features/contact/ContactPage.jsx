@@ -1,5 +1,5 @@
 import SecondaryLayout from '@/components/layout/SecondaryLayout';
-import { SOCIAL_LINKS } from '@/config/navigation';
+import { PUBLIC_SOCIAL_LINKS } from '@/config/navigation';
 import { useSecondaryT } from '@/i18n/useSecondaryT';
 
 // Le JSX est créé au rendu (pas au chargement du module) pour suivre la langue active.
@@ -57,7 +57,7 @@ function ContactContent() {
             <h2>{t('ctc_socialTitle')}</h2>
             <p>{t('ctc_socialBody')}</p>
             <p style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap', marginTop: '1rem' }}>
-              {SOCIAL_LINKS.map((link) => (
+              {PUBLIC_SOCIAL_LINKS.map((link) => (
                 <a key={link.label} className="btn btn-primary" href={link.href} target="_blank" rel="noopener">
                   <i className={`fa-brands ${link.icon}`} style={{ marginRight: '.5rem' }}></i>{link.label}
                 </a>
