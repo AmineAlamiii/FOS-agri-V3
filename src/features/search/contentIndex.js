@@ -23,7 +23,11 @@ import { histoireI18n } from '@/features/fondation/histoire/histoire.i18n';
 import { ministerI18n } from '@/features/fondation/messages/minister.i18n';
 import { presidentI18n } from '@/features/fondation/messages/president.i18n';
 import { valuesI18n } from '@/features/fondation/valeurs/values.i18n';
+import { RECRUITMENT_OFFERS } from '@/data/recruitment';
+import { espaceI18n } from '@/features/espace-adherent/espace.i18n';
 import { serviceText, services } from '@/features/prestations/data/prestations.content';
+import { translateShared } from '@/i18n/useSecondaryT';
+import { translateSite } from '@/i18n/useSiteT';
 
 const LANGS = ['fr', 'ar', 'zgh'];
 
@@ -136,7 +140,7 @@ function collectDocuments(value, found) {
 }
 
 /** Une entrée par document téléchargeable (partenaires, banques, promoteurs, actualités). */
-function documentEntries() {
+function documentEntries(lang) {
   const found = new Map();
   Object.keys(services).forEach((serviceKey) => {
     LANGS.forEach((lang) => collectDocuments(serviceFor(serviceKey, lang), found));
@@ -145,20 +149,22 @@ function documentEntries() {
     if (bank.pdf) found.set(bank.pdf, { name: bank.name, label: '' });
   });
   (siteData.news || []).forEach((item) => {
-    (item.attachments || []).forEach((attachment) => {
-      if (attachment?.type !== 'pdf' || !attachment.path) return;
-      const title = item.fr?.title || item.slug || '';
-      found.set(attachment.path, { name: title, label: '' });
+    const pdfs = (item.attachments || []).filter((attachment) => attachment?.type === 'pdf' && attachment.path);
+    pdfs.forEach((attachment, index) => {
+      // Titre de l'actualité dans la langue affichée ; numéro si plusieurs PDF.
+      const title = item[lang]?.title || item.fr?.title || item.slug || '';
+      const allTitles = LANGS.map((l) => item[l]?.title || '');
+      found.set(attachment.path, { name: title, label: pdfs.length > 1 ? `${index + 1}/${pdfs.length}` : '', extra: allTitles });
     });
   });
 
-  return [...found.entries()].map(([path, { name, label }]) => ({
+  return [...found.entries()].map(([path, { name, label, extra = [] }]) => ({
     key: `document-${path}`,
     url: path,
     icon: 'fa-file-pdf',
     label: joinText([name, label && `— ${label}`]) || path.split('/').pop(),
     kind: 'document',
-    searchText: joinText([name, label, path.replace(/[/_-]+/g, ' ')])
+    searchText: joinText([name, label, ...extra, path.replace(/[/_-]+/g, ' ')])
   }));
 }
 
@@ -178,9 +184,67 @@ const ADHESION_KEYS = {
   cotisations: 'cotisations'
 };
 
+/* Pages secondaires : clés de traduction partagées affichées par chaque page/section. */
+const MEDIA_KEYS = {
+  media2017: ['media2017', 'med_2017_1', 'med_2017_2', 'med_2017_3'],
+  media2018: ['media2018', 'med_2018_1', 'med_2018_2', 'med_2018_3', 'med_2018_4', 'med_2018_5', 'med_2018_6'],
+  media2019: ['media2019', 'med_2019_1', 'med_2019_2', 'med_2019_3', 'med_2019_4', 'med_2019_5', 'med_2019_6'],
+  media2020: ['media2020', 'med_2020_1', 'med_2020_2']
+};
+const SHARED_PAGE_KEYS = {
+  contact: ['contactKicker', 'contactTitle', 'contactBody', 'ctc_demandesTitle', 'ctc_demandesBody'],
+  coordinates: ['ctc_emailTitle', 'ctc_phoneTitle', 'ctc_addressTitle', 'ctc_address'],
+  regional: ['ctc_relaisTitle', 'ctc_relaisBody', 'ctc_relais1', 'ctc_relais2', 'ctc_relais3'],
+  social: ['ctc_socialTitle', 'ctc_socialBody'],
+  events: ['agendaKicker', 'agendaTitle', 'agendaBody', 'ag_1Title', 'ag_1Body', 'ag_2Title', 'ag_2Body', 'ag_3Title', 'ag_3Body',
+    'ag_upcomingTitle', 'ag_upcomingBody', 'ag_archivesTitle', 'ag_archivesBody'],
+  mediatheque: ['mediathequeKicker', 'mediathequeTitle', 'mediathequeBody', 'med_orgTitle', 'med_orgBody', ...Object.values(MEDIA_KEYS).flat()],
+  ...MEDIA_KEYS,
+  docSpace: ['docSpace', 'docSpaceBody'],
+  recruit: ['recruit', 'recruitBody']
+};
+
+/* Textes affichés en dur (non traduits : adresses, réseaux). */
+const LITERAL_PAGE_TEXT = {
+  coordinates: 'fos-agri@fos-agri.ma +212 537 77 47 48',
+  social: 'Facebook Instagram YouTube'
+};
+
+/** Texte des pages secondaires (contact, agenda, médiathèque, documents, recrutement, espace adhérent). */
+function secondaryPageText(text) {
+  Object.entries(SHARED_PAGE_KEYS).forEach(([key, keys]) => {
+    text[key] = joinText([
+      text[key],
+      ...LANGS.flatMap((lang) => keys.map((k) => translateShared(lang, k))),
+      LITERAL_PAGE_TEXT[key]
+    ]);
+  });
+  text.recruit = joinText([text.recruit, ...RECRUITMENT_OFFERS.flatMap((offer) => [
+    offer.reference, offer.location, ...LANGS.map((lang) => joinText(collectText(offer[lang])))
+  ])]);
+  // Espace adhérent : textes visibles de la page, sans les messages d'erreur du formulaire.
+  text.member = joinText([text.member, ...LANGS.map((lang) => joinText(collectText(
+    Object.fromEntries(Object.entries(espaceI18n[lang] || {}).filter(([k]) => !/^(error|placeholder)/.test(k)))
+  )))]);
+}
+
+/** Page Club Agri (absente de SEARCH_INDEX) : une entrée dans la langue affichée. */
+function clubEntry(lang) {
+  const club = (l) => siteData.translations?.[l]?.pages?.club;
+  return {
+    key: 'page-club-agri',
+    url: 'club-agri.html',
+    icon: 'fa-handshake',
+    label: translateSite(lang, 'pages.club.kicker') || 'Club Agri',
+    summary: translateSite(lang, 'pages.club.title') || '',
+    searchText: joinText(LANGS.map((l) => joinText(collectText(club(l)))))
+  };
+}
+
 /** Texte de recherche supplémentaire, par clé de SEARCH_INDEX. */
 function pageSearchText() {
   const text = {};
+  secondaryPageText(text);
   Object.entries(FONDATION_SOURCES).forEach(([key, sources]) => {
     text[key] = joinText(sources.flatMap((source) => LANGS.map((lang) => joinText(collectText(source[lang])))));
   });
@@ -208,7 +272,7 @@ const cachedEntries = new Map();
 /** Entrées supplémentaires de la recherche pour une langue (calculées une seule fois). */
 export function getContentEntries(lang = 'fr') {
   if (!cachedEntries.has(lang)) {
-    cachedEntries.set(lang, [...prestationEntries(lang), ...documentEntries()]);
+    cachedEntries.set(lang, [...prestationEntries(lang), clubEntry(lang), ...documentEntries(lang)]);
   }
   return cachedEntries.get(lang);
 }
