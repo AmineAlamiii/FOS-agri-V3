@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { getLoadedContentEntries, loadContentIndex, quickSearch } from '@/features/search/searchEngine';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { withoutNumberIsolation } from '@/lib/arabicNumbers';
+import { withSearchHighlight } from '@/hooks/useSearchHighlight';
 import { url } from '@/lib/paths';
 import { useLayout } from './LayoutContext';
 
@@ -64,7 +65,7 @@ export default function SearchModal({ t, index, isolateNumbers = true }) {
           {hits === null && <p className="search-results-empty" data-state="initial">{t('searchStart')}</p>}
           {hits?.length === 0 && <p className="search-results-empty" data-state="empty">{t('searchEmpty')}</p>}
           {hits?.map(({ entry, label }) => (
-            <a key={entry.key} className="search-result-item" href={url(entry.url)}>
+            <a key={entry.key} className="search-result-item" href={withSearchHighlight(url(entry.url), query)}>
               <span className="search-result-icon"><i className={`fa-solid ${entry.icon}`} aria-hidden="true"></i></span>
               <span className="search-result-text">{label}</span>
               <i className="fa-solid fa-arrow-right search-result-arrow" aria-hidden="true"></i>

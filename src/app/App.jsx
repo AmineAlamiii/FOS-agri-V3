@@ -2,6 +2,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import RouteShell from './RouteShell';
 import { ROUTES } from './routes';
 import { useInternalNavigation } from './useInternalNavigation';
+import { useSearchHighlight } from '@/hooks/useSearchHighlight';
 
 /** Ancienne adresse .html → nouvelle adresse (en gardant ?… et #…). */
 function LegacyRedirect({ to }) {
@@ -13,6 +14,7 @@ function LegacyRedirect({ to }) {
 export default function App() {
   const { pathname } = useLocation();
   useInternalNavigation();
+  useSearchHighlight();
   return (
     <Routes>
       {ROUTES.map((route) => (

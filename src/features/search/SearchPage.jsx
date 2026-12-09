@@ -3,6 +3,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom';
 import SecondaryLayout from '@/components/layout/SecondaryLayout';
 import PageHero from '@/components/ui/PageHero';
 import { useLanguage } from '@/i18n/LanguageProvider';
+import { withSearchHighlight } from '@/hooks/useSearchHighlight';
 import { url } from '@/lib/paths';
 import { getLoadedContentEntries, getLoadedPageSearchText, getNewsSearchEntries, loadContentIndex, searchEntries } from './searchEngine';
 import { SEARCH_INDEX, SEARCH_PAGE_KEYWORDS } from './searchIndex';
@@ -63,7 +64,7 @@ function SearchContent() {
             {!q && <div className="search-page-empty">{t('search.emptyStart')}</div>}
             {q && !hits.length && <div className="search-page-empty">{t('search.empty')}</div>}
             {hits.map((entry) => (
-              <a key={entry.key} className="search-page-result" href={url(entry.url)}>
+              <a key={entry.key} className="search-page-result" href={withSearchHighlight(url(entry.url), query)}>
                 <span className="search-page-result-icon"><i className={`fa-solid ${entry.icon}`} aria-hidden="true"></i></span>
                 <span>
                   <h2>{entry.label || t(entry.key)}</h2>
