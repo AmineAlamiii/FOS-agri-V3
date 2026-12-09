@@ -17,7 +17,7 @@
  */
 import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { tmpdir, cpus } from 'node:os';
 import path from 'node:path';
@@ -29,10 +29,14 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const ASSETS_DIR = path.join(PUBLIC_DIR, 'assets');
 const OUTPUT = path.join(ROOT, 'src/data/pdfText.json');
+// Position des mots reconnus par OCR (pages scannées), un fichier par PDF,
+// chargé seulement par la visionneuse pour surligner le mot recherché.
+const BOXES_DIR = path.join(PUBLIC_DIR, 'search-boxes');
+const BOX_SCALE = 10000; // coordonnées en dix-millièmes de la page
 const OCR_LANGS = 'fra+ara';
 const MIN_PAGE_CHARS = 40; // en dessous : page considérée comme scannée → OCR
 const MAX_PAGE_CHARS = 6000; // limite par page, pour garder un index léger
-const EXTRACTOR_VERSION = 3; // à incrémenter si la méthode change (tout est réextrait)
+const EXTRACTOR_VERSION = 4; // à incrémenter si la méthode change (tout est réextrait)
 const MIN_QUALITY = 0.8; // part de « vrais mots » sous laquelle la couche texte est jugée illisible
 const CONCURRENCY = Math.max(1, Math.min(4, cpus().length - 1));
 
@@ -77,14 +81,38 @@ async function textLayer(file, page) {
   }
 }
 
+/** Mots de la sortie TSV de tesseract : [texte, x, y, largeur, hauteur] en fractions de page. */
+function parseTsvWords(tsv) {
+  const rows = tsv.split('\n').map((line) => line.split('\t'));
+  const pageRow = rows.find((row) => row[0] === '1');
+  const width = Number(pageRow?.[8]) || 1;
+  const height = Number(pageRow?.[9]) || 1;
+  return rows
+    .filter((row) => row[0] === '5' && row[11] && row[11].trim() && Number(row[10]) >= 0)
+    .map((row) => {
+      const [left, top, w, h] = row.slice(6, 10).map(Number);
+      return [
+        clean(row[11]),
+        Math.round((left / width) * BOX_SCALE),
+        Math.round((top / height) * BOX_SCALE),
+        Math.round((w / width) * BOX_SCALE),
+        Math.round((h / height) * BOX_SCALE)
+      ];
+    })
+    .filter((word) => word[0]);
+}
+
 async function ocrPage(file, page, workDir) {
   const prefix = path.join(workDir, `p${page}`);
   try {
     await run('pdftoppm', ['-q', '-f', String(page), '-l', String(page), '-r', '200', '-gray', '-png', '-singlefile', file, prefix]);
-    const { stdout } = await run('tesseract', [`${prefix}.png`, 'stdout', '-l', OCR_LANGS, '--psm', '3'], { maxBuffer: 32 * 1024 * 1024 });
-    return clean(stdout);
+    // Une seule passe OCR : texte (.txt) + position des mots (.tsv).
+    await run('tesseract', [`${prefix}.png`, prefix, '-l', OCR_LANGS, '--psm', '3', 'txt', 'tsv'], { maxBuffer: 32 * 1024 * 1024 });
+    const text = clean(await readFile(`${prefix}.txt`, 'utf8'));
+    const words = parseTsvWords(await readFile(`${prefix}.tsv`, 'utf8'));
+    return { text, words };
   } catch {
-    return '';
+    return { text: '', words: [] };
   }
 }
 
@@ -92,20 +120,25 @@ async function extract(file) {
   const workDir = await mkdtemp(path.join(tmpdir(), 'fos-pdf-'));
   try {
     const pages = [];
+    const boxes = {};
     let ocr = 0;
     const total = await pageCount(file);
     for (let page = 1; page <= total; page += 1) {
       let text = await textLayer(file, page);
       if (text.replace(/\s/g, '').length < MIN_PAGE_CHARS || quality(text) < MIN_QUALITY) {
-        const scanned = await ocrPage(file, page, workDir);
+        const { text: scanned, words } = await ocrPage(file, page, workDir);
         const better = text.replace(/\s/g, '').length < MIN_PAGE_CHARS
           ? scanned.length > text.length
           : quality(scanned) > quality(text);
-        if (better) { text = scanned; ocr += 1; }
+        if (better) {
+          text = scanned;
+          boxes[page] = words;
+          ocr += 1;
+        }
       }
       pages.push(text);
     }
-    return { pages, ocr };
+    return { pages, boxes, ocr };
   } finally {
     await rm(workDir, { recursive: true, force: true });
   }
@@ -118,6 +151,7 @@ async function main() {
   let done = 0;
   let reused = 0;
   let ocrPages = 0;
+  const keptBoxes = new Set();
 
   const queue = [...files];
   const worker = async () => {
@@ -126,19 +160,38 @@ async function main() {
       const key = path.relative(PUBLIC_DIR, file).split(path.sep).join('/');
       const hash = createHash('sha1').update(await readFile(file)).digest('hex').slice(0, 16);
       const cached = previous.files?.[key];
-      if (cached && cached.hash === hash && previous.version === EXTRACTOR_VERSION) {
-        result[key] = { hash, pages: cached.pages.map(clean) };
+      const boxFile = path.join(BOXES_DIR, `${key}.json`);
+      const boxesReady = !cached?.ocr?.length || existsSync(boxFile);
+      if (cached && cached.hash === hash && previous.version === EXTRACTOR_VERSION && boxesReady) {
+        result[key] = { ...cached, pages: cached.pages.map(clean) };
         reused += 1;
       } else {
-        const { pages, ocr } = await extract(file);
-        result[key] = { hash, pages };
+        const { pages, boxes, ocr } = await extract(file);
+        const ocrList = Object.keys(boxes).map(Number);
+        result[key] = { hash, pages, ...(ocrList.length ? { ocr: ocrList } : {}) };
+        if (ocrList.length) {
+          await mkdir(path.dirname(boxFile), { recursive: true });
+          await writeFile(boxFile, JSON.stringify({ version: 1, scale: BOX_SCALE, pages: boxes }));
+        }
         ocrPages += ocr;
       }
+      if (result[key].ocr?.length) keptBoxes.add(boxFile);
       done += 1;
       process.stdout.write(`\r${done}/${files.length} PDF (${reused} réutilisés, ${ocrPages} pages OCR)   `);
     }
   };
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+
+  // Fichiers de positions devenus inutiles (PDF supprimé ou sans OCR) : supprimés.
+  const removeStale = async (dir) => {
+    if (!existsSync(dir)) return;
+    for (const entry of await readdir(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) await removeStale(full);
+      else if (!keptBoxes.has(full)) await rm(full);
+    }
+  };
+  await removeStale(BOXES_DIR);
 
   const sorted = Object.fromEntries(Object.keys(result).sort().map((key) => [key, result[key]]));
   await writeFile(OUTPUT, `${JSON.stringify({ version: EXTRACTOR_VERSION, files: sorted })}\n`);

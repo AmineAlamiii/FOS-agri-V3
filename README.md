@@ -67,7 +67,9 @@ Les anciennes adresses en `.html` redirigent automatiquement vers les nouvelles.
 - **Nouveaux PDF (recherche)** : la recherche lit aussi le texte des PDF, extrait à
   l'avance dans `src/data/pdfText.json`. Après l'ajout ou le remplacement de PDF dans
   `public/assets/`, relancer `node scripts/search/extract-pdf-text.mjs` (seuls les
-  nouveaux PDF sont traités) puis committer `pdfText.json`. Outils requis (macOS) :
+  nouveaux PDF sont traités) puis committer `pdfText.json` et `public/search-boxes/`
+  (position des mots des pages scannées, utilisée par la visionneuse `/document` pour
+  surligner le mot recherché dans le PDF). Outils requis (macOS) :
   `brew install poppler tesseract tesseract-lang` (OCR français + arabe des PDF scannés).
 - **Nouvelle page** : créer son composant dans `src/features/<espace>/` (copier par exemple
   `features/contact/ContactPage.jsx`) puis ajouter une entrée dans `src/app/routes.js`.

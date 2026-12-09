@@ -88,9 +88,17 @@ export function documentMatch(entry, query) {
   return null;
 }
 
-/** Adresse d'un PDF ouverte à la page du passage trouvé. */
-export function documentHref(href, match) {
-  return match ? `${href.split('#')[0]}#page=${match.page}` : href;
+/**
+ * Lien d'un résultat PDF : la visionneuse du site, ouverte à la page du passage
+ * trouvé avec le mot surligné (adresse « .html » à passer à url()).
+ */
+export function documentHref(entry, query, label) {
+  const match = documentMatch(entry, query);
+  const params = new URLSearchParams({ fichier: (entry.url || '').replace(/^\.?\//, '') });
+  if (match) params.set('page', String(match.page));
+  if (query.trim()) params.set('recherche', query.trim());
+  if (label) params.set('titre', label);
+  return `document.html?${params.toString()}`;
 }
 
 /** Mots de la requête : normalisés, d'au moins 2 caractères. */

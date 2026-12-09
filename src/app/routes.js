@@ -289,6 +289,16 @@ export const ROUTES = [
     page: () => import('@/features/search/SearchPage')
   },
   {
+    path: '/document',
+    legacy: 'document.html',
+    title: "FOS-Agri | Document",
+    description: "Consultation d'un document PDF de FOS-Agri, avec le mot recherché surligné.",
+    bodyClass: 'secondary-page service-page document-viewer-page',
+    bodyData: { page: 'document' },
+    styles: () => import('@/styles/pages/document-viewer.css?inline'),
+    page: () => import('@/features/document-viewer/DocumentViewerPage')
+  },
+  {
     path: '/espace-adherent',
     legacy: 'espace-adherent.html',
     title: "FOS-Agri | Espace adhérent",

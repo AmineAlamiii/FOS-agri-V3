@@ -1,0 +1,5 @@
+/* Styles de la page, dans le même ordre que les autres pages secondaires. */
+@import '../styles.css';
+@import '../secondary-pages.css';
+@import '../nav-submenu.css';
+@import '../document-viewer.css';

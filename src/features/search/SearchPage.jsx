@@ -67,7 +67,7 @@ function SearchContent() {
             {!q && <div className="search-page-empty">{t('search.emptyStart')}</div>}
             {q && !hits.length && <div className="search-page-empty">{t('search.empty')}</div>}
             {hits.map((entry) => (
-              <a key={entry.key} className="search-page-result" href={entry.kind === 'document' ? documentHref(url(entry.url), documentMatch(entry, query)) : withSearchHighlight(url(entry.url), query)}>
+              <a key={entry.key} className="search-page-result" href={entry.kind === 'document' ? url(documentHref(entry, query, entry.label)) : withSearchHighlight(url(entry.url), query)}>
                 <span className="search-page-result-icon"><i className={`fa-solid ${entry.icon}`} aria-hidden="true"></i></span>
                 <span>
                   <h2>{entry.label || t(entry.key)}</h2>

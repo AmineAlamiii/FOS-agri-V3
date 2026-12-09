@@ -138,7 +138,8 @@ export function useSearchHighlight() {
   useEffect(() => {
     const query = new URLSearchParams(search).get(SEARCH_HIGHLIGHT_PARAM);
     // Accueil validé par le client : aucun effet visuel ajouté.
-    if (!query || !query.trim() || pathname === '/') return undefined;
+    // Visionneuse PDF : elle surligne elle-même dans le document.
+    if (!query || !query.trim() || pathname === '/' || pathname === '/document') return undefined;
     let tries = 0;
     let timer = 0;
     let cancelled = false;
