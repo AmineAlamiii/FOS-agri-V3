@@ -47,6 +47,7 @@ src/
   styles/                   Feuilles de style d'origine, inchangées
     pages/                  Une feuille par type de page (ordre de chargement d'origine)
 scripts/migration/          Outil de comparaison ancien site / version React
+scripts/search/             Extraction du texte des PDF pour la recherche
 docs/                       Règles et documentation du projet
 archive/                    Anciens fichiers non utilisés (conservés pour mémoire)
 ```
@@ -63,6 +64,11 @@ Les anciennes adresses en `.html` redirigent automatiquement vers les nouvelles.
 - **Textes d'une page** : fichier `*.i18n.js` de l'espace (mêmes clés en `fr`, `ar`, `zgh`).
 - **Menu / pied de page** : `src/config/navigation.js` et `src/i18n/secondaryStrings.js`.
 - **Actualités** : `src/data/news.js`.
+- **Nouveaux PDF (recherche)** : la recherche lit aussi le texte des PDF, extrait à
+  l'avance dans `src/data/pdfText.json`. Après l'ajout ou le remplacement de PDF dans
+  `public/assets/`, relancer `node scripts/search/extract-pdf-text.mjs` (seuls les
+  nouveaux PDF sont traités) puis committer `pdfText.json`. Outils requis (macOS) :
+  `brew install poppler tesseract tesseract-lang` (OCR français + arabe des PDF scannés).
 - **Nouvelle page** : créer son composant dans `src/features/<espace>/` (copier par exemple
   `features/contact/ContactPage.jsx`) puis ajouter une entrée dans `src/app/routes.js`.
 - **Backend** : chaque page est un composant ; les appels à l'API se font depuis la page

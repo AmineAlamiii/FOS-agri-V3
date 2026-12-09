@@ -14,6 +14,7 @@
  * pas alourdir le chargement initial des pages.
  */
 import { banquesLogementConsommation, banquesLogementImmobilier } from '@/data/banquesLogement';
+import pdfText from '@/data/pdfText.json';
 import { siteData } from '@/data/siteData';
 import { ADHESION_SECTIONS } from '@/features/adhesion/adhesion.data';
 import { fondationI18n } from '@/features/fondation/fondation.i18n';
@@ -143,7 +144,8 @@ function collectDocuments(value, found) {
 function documentEntries(lang) {
   const found = new Map();
   Object.keys(services).forEach((serviceKey) => {
-    LANGS.forEach((lang) => collectDocuments(serviceFor(serviceKey, lang), found));
+    // La langue affichée en dernier : c'est son nom de document qui est gardé.
+    [...LANGS.filter((other) => other !== lang), lang].forEach((current) => collectDocuments(serviceFor(serviceKey, current), found));
   });
   [...banquesLogementImmobilier, ...banquesLogementConsommation].forEach((bank) => {
     if (bank.pdf) found.set(bank.pdf, { name: bank.name, label: '' });
@@ -158,14 +160,19 @@ function documentEntries(lang) {
     });
   });
 
-  return [...found.entries()].map(([path, { name, label, extra = [] }]) => ({
-    key: `document-${path}`,
-    url: path,
-    icon: 'fa-file-pdf',
-    label: joinText([name, label && `— ${label}`]) || path.split('/').pop(),
-    kind: 'document',
-    searchText: joinText([name, label, ...extra, path.replace(/[/_-]+/g, ' ')])
-  }));
+  return [...found.entries()].map(([path, { name, label, extra = [] }]) => {
+    // Texte du PDF, page par page (extrait à l'avance : scripts/search/extract-pdf-text.mjs).
+    const pages = pdfText.files?.[path.replace(/^\.?\//, '')]?.pages || [];
+    return {
+      key: `document-${path}`,
+      url: path,
+      icon: 'fa-file-pdf',
+      label: joinText([name, label && `— ${label}`]) || path.split('/').pop(),
+      kind: 'document',
+      pages,
+      searchText: joinText([name, label, ...extra, path.replace(/[/_-]+/g, ' '), ...pages])
+    };
+  });
 }
 
 /* Pages déjà listées dans SEARCH_INDEX : on enrichit leur texte, sans doublon. */

@@ -56,6 +56,43 @@ export function getLoadedPageSearchText() {
   return contentModule ? contentModule.getPageSearchText() : {};
 }
 
+/* Texte de recherche normalisé, mis en cache par entrée (les PDF sont volumineux). */
+const normalizedCache = new WeakMap();
+function normalizedSearchText(entry) {
+  if (!normalizedCache.has(entry)) normalizedCache.set(entry, normalize(entry.searchText || ''));
+  return normalizedCache.get(entry);
+}
+
+const SNIPPET_RADIUS = 70;
+
+/**
+ * Passage d'un PDF qui contient la recherche : numéro de page et extrait.
+ * null si le mot n'est que dans le titre (ou si le PDF n'a pas de texte).
+ */
+export function documentMatch(entry, query) {
+  const pages = entry?.pages || [];
+  const phrase = normalize(query).trim().replace(/\s+/g, ' ');
+  const words = queryWords(query).sort((a, b) => b.length - a.length);
+  for (const needle of [phrase, ...words]) {
+    if (!needle) continue;
+    for (let index = 0; index < pages.length; index += 1) {
+      const at = normalize(pages[index]).indexOf(needle);
+      if (at === -1) continue;
+      const text = pages[index];
+      const start = Math.max(0, at - SNIPPET_RADIUS);
+      const end = Math.min(text.length, at + needle.length + SNIPPET_RADIUS);
+      const snippet = `${start > 0 ? '…' : ''}${text.slice(start, end).trim()}${end < text.length ? '…' : ''}`;
+      return { page: index + 1, snippet };
+    }
+  }
+  return null;
+}
+
+/** Adresse d'un PDF ouverte à la page du passage trouvé. */
+export function documentHref(href, match) {
+  return match ? `${href.split('#')[0]}#page=${match.page}` : href;
+}
+
 /** Mots de la requête : normalisés, d'au moins 2 caractères. */
 export function queryWords(query) {
   return normalize(query).trim().split(/\s+/).filter((word) => word.length >= 2);
@@ -74,7 +111,7 @@ export function searchEntries(query, entries, translate, keywords = SEARCH_KEYWO
       const label = entry.label || translate(entry.key) || entry.key;
       const labelText = normalize([label, entry.altLabels || ''].join(' '));
       const keywordText = normalize(keywords[entry.key] || '');
-      const bodyText = normalize([entry.searchText || '', pageText[entry.key] || ''].join(' '));
+      const bodyText = `${normalizedSearchText(entry)} ${normalize(pageText[entry.key] || '')}`;
       const all = `${labelText} ${keywordText} ${bodyText}`;
       if (!words.every((word) => all.includes(word))) return null;
       const rank = words.every((word) => labelText.includes(word))

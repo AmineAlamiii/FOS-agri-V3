@@ -5,7 +5,7 @@ import PageHero from '@/components/ui/PageHero';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import { withSearchHighlight } from '@/hooks/useSearchHighlight';
 import { url } from '@/lib/paths';
-import { getLoadedContentEntries, getLoadedPageSearchText, getNewsSearchEntries, loadContentIndex, searchEntries } from './searchEngine';
+import { documentHref, documentMatch, getLoadedContentEntries, getLoadedPageSearchText, getNewsSearchEntries, loadContentIndex, searchEntries } from './searchEngine';
 import { SEARCH_INDEX, SEARCH_PAGE_KEYWORDS } from './searchIndex';
 import { searchPageLabels } from './searchPageLabels';
 
@@ -40,7 +40,10 @@ function SearchContent() {
   // Sous-titre lisible : résumé, sinon fil d'Ariane (Accueil › Rubrique › Page).
   const describe = (entry) => {
     if (entry.summary) return entry.summary;
-    if (entry.kind === 'document') return t('search.document');
+    if (entry.kind === 'document') {
+      const match = documentMatch(entry, query);
+      return match ? `${t('search.document')} · ${t('search.page')} ${match.page} — ${match.snippet}` : t('search.document');
+    }
     const trail = [entry.key !== 'home' && t('home'), entry.parent && t(entry.parent), entry.label || t(entry.key)];
     return trail.filter(Boolean).join(' › ');
   };
@@ -64,7 +67,7 @@ function SearchContent() {
             {!q && <div className="search-page-empty">{t('search.emptyStart')}</div>}
             {q && !hits.length && <div className="search-page-empty">{t('search.empty')}</div>}
             {hits.map((entry) => (
-              <a key={entry.key} className="search-page-result" href={withSearchHighlight(url(entry.url), query)}>
+              <a key={entry.key} className="search-page-result" href={entry.kind === 'document' ? documentHref(url(entry.url), documentMatch(entry, query)) : withSearchHighlight(url(entry.url), query)}>
                 <span className="search-page-result-icon"><i className={`fa-solid ${entry.icon}`} aria-hidden="true"></i></span>
                 <span>
                   <h2>{entry.label || t(entry.key)}</h2>
