@@ -157,7 +157,7 @@ function documentEntries() {
     url: path,
     icon: 'fa-file-pdf',
     label: joinText([name, label && `— ${label}`]) || path.split('/').pop(),
-    summary: path,
+    kind: 'document',
     searchText: joinText([name, label, path.replace(/[/_-]+/g, ' ')])
   }));
 }

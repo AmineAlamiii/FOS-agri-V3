@@ -36,6 +36,13 @@ function SearchContent() {
   const results = query ? searchEntries(query, entries, t, SEARCH_PAGE_KEYWORDS, getLoadedPageSearchText()) : [];
   const hits = results.map(({ entry, label }) => ({ ...entry, label }));
   const q = query;
+  // Sous-titre lisible : résumé, sinon fil d'Ariane (Accueil › Rubrique › Page).
+  const describe = (entry) => {
+    if (entry.summary) return entry.summary;
+    if (entry.kind === 'document') return t('search.document');
+    const trail = [entry.key !== 'home' && t('home'), entry.parent && t(entry.parent), entry.label || t(entry.key)];
+    return trail.filter(Boolean).join(' › ');
+  };
 
   return (
     <main>
@@ -60,7 +67,7 @@ function SearchContent() {
                 <span className="search-page-result-icon"><i className={`fa-solid ${entry.icon}`} aria-hidden="true"></i></span>
                 <span>
                   <h2>{entry.label || t(entry.key)}</h2>
-                  <p>{entry.summary || entry.url}</p>
+                  <p>{describe(entry)}</p>
                 </span>
                 <i className="fa-solid fa-arrow-right search-page-result-arrow" aria-hidden="true"></i>
               </a>

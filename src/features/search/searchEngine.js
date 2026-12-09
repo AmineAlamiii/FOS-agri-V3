@@ -72,7 +72,7 @@ export function searchEntries(query, entries, translate, keywords = SEARCH_KEYWO
   return entries
     .map((entry) => {
       const label = entry.label || translate(entry.key) || entry.key;
-      const labelText = normalize([label, entry.altLabels || '', entry.key, entry.url].join(' '));
+      const labelText = normalize([label, entry.altLabels || ''].join(' '));
       const keywordText = normalize(keywords[entry.key] || '');
       const bodyText = normalize([entry.searchText || '', pageText[entry.key] || ''].join(' '));
       const all = `${labelText} ${keywordText} ${bodyText}`;
