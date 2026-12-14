@@ -67,7 +67,15 @@ export default defineConfig({
     rollupOptions: {
       output: {
         // React et les bibliothèques dans un fichier commun, mis en cache entre les pages.
-        manualChunks: (id) => (id.includes('node_modules') ? 'vendor' : undefined)
+        // pdf.js (volumineux) reste à part : chargé seulement par la visionneuse /document.
+        manualChunks: (id) => {
+          if (!id.includes('node_modules')) return undefined;
+          return id.includes('pdfjs-dist') ? 'pdfjs' : 'vendor';
+        },
+        // Worker de pdf.js publié en .js : nginx (VPS) ne connaît pas toujours le type .mjs.
+        assetFileNames: (asset) => (
+          asset.names?.some((name) => name.endsWith('.mjs')) ? 'static/[name]-[hash].js' : 'static/[name]-[hash][extname]'
+        )
       }
     }
   }
