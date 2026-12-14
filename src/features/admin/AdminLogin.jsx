@@ -59,7 +59,7 @@ export default function AdminLogin({ onSuccess }) {
   };
 
   return (
-    <div className="cms-login">
+    <div className="cms-login" lang="fr" dir="ltr">
       <form className="cms-login-card" onSubmit={submit}>
         <img src={url('assets/images/logo.png')} alt="" width="64" height="50" />
         <h1>Espace de gestion</h1>

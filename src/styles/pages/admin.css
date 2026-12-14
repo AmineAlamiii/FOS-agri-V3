@@ -155,3 +155,5 @@ body.cms-page { margin: 0; background: var(--cms-bg); color: var(--cms-text); fo
 .cms-login-back { align-self: center; font-size: .85rem; color: var(--cms-muted); text-decoration: none; }
 .cms-login-back:hover { color: inherit; }
 .cms-logout { font-size: .85rem; }
+/* Site en arabe : les nombres isolés (<span class="ar-number-ltr">) gardent le style de leur texte. */
+.cms .ar-number-ltr { display: inline; color: inherit; font-size: inherit; }

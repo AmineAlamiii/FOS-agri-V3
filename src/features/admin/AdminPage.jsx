@@ -330,7 +330,8 @@ function AdminSpace({ onLogout }) {
   };
 
   return (
-    <div className="cms">
+    // Espace en français : toujours de gauche à droite, même si le site est affiché en arabe.
+    <div className="cms" lang="fr" dir="ltr">
       <header className="cms-topbar">
         <a className="cms-brand" href={url('index.html')}>
           <img src={url('assets/images/logo.png')} alt="" width="46" height="36" />
