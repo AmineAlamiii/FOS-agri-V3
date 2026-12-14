@@ -30,6 +30,10 @@ Sur Windows, utiliser `deploy-vps.bat`. Les deux scripts construisent le site av
 nouvelle version. `VPS_HOST` et `VPS_APP` permettent de remplacer l'hôte et le dossier
 par défaut dans le script shell.
 
+La démonstration « mon espace » (adhérent fictif) n'est pas publiée sur le VPS : les deux
+scripts construisent le site avec `VITE_MEMBER_DEMO=off`. Elle reste active en local et sur
+GitHub Pages.
+
 ## Organisation des dossiers
 
 ```text

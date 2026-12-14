@@ -19,7 +19,9 @@ function staticRoutesPlugin() {
     closeBundle() {
       const dist = join(root, 'dist');
       const source = readFileSync(join(root, 'src/app/routes.js'), 'utf8');
-      const paths = [...source.matchAll(/path: '([^']+)'/g)].map((match) => match[1]).filter((path) => path !== '/');
+      const paths = [...source.matchAll(/path: '([^']+)'/g)].map((match) => match[1]).filter((path) => path !== '/')
+        // Démonstration adhérent retirée du VPS (voir src/config/memberDemo.js).
+        .filter((path) => process.env.VITE_MEMBER_DEMO !== 'off' || path !== '/espace-adherent/mon-espace');
       paths.forEach((path) => {
         const file = join(dist, `${path}.html`);
         mkdirSync(join(file, '..'), { recursive: true });

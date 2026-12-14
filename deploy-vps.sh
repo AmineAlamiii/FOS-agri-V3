@@ -18,7 +18,8 @@ trap 'rm -f "$archive"' EXIT
 
 echo "Building commit $(git rev-parse --short HEAD) for $vps_host"
 npm ci
-BASE_PATH=/ npm run build
+# La démonstration « mon espace » n'est pas publiée sur le VPS.
+VITE_MEMBER_DEMO=off BASE_PATH=/ npm run build
 test -f dist/index.html
 test -f dist/contact/index.html
 tar -cf "$archive" -C dist .

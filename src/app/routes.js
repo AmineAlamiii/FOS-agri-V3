@@ -1,3 +1,5 @@
+import { MEMBER_DEMO } from '@/config/memberDemo';
+
 /**
  * Toutes les pages du site, déclarées en JavaScript.
  *
@@ -308,7 +310,8 @@ export const ROUTES = [
     styles: () => import('@/styles/pages/espace-adherent.css?inline'),
     page: () => import('@/features/espace-adherent/EspaceAdherentPage')
   },
-  {
+  // Démonstration d'un adhérent fictif : absente du VPS (voir config/memberDemo.js).
+  ...(MEMBER_DEMO ? [{
     path: '/espace-adherent/mon-espace',
     legacy: 'espace-adherent/mon-espace.html',
     title: "FOS-Agri | Mon espace adhérent",
@@ -317,7 +320,7 @@ export const ROUTES = [
     bodyData: { page: 'espace-adherent' },
     styles: () => import('@/styles/pages/member-space.css?inline'),
     page: () => import('@/features/espace-adherent/member/MemberSpacePage')
-  },
+  }] : []),
   {
     path: '/club-agri',
     legacy: 'club-agri.html',

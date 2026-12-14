@@ -74,6 +74,7 @@ echo [INFO] Building the public React site...
 call npm ci
 if errorlevel 1 goto :build_failed
 set "BASE_PATH=/"
+set "VITE_MEMBER_DEMO=off"
 call npm run build
 if errorlevel 1 goto :build_failed
 
